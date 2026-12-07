@@ -1,0 +1,194 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>প্রতিদিনের প্রস্তুতি</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: one reading column; date masthead opens the day's overview, then a timed test, then a file shelf for solutions. */
+:root{--bg:#eef3f5;--panel:#ffffff;--ink:#14212b;--mute:#586a77;--line:#d3dde3;--accent:#0b5d6b;--accent-ink:#ffffff;--soft:#dcecef;--ok:#d9f2e3;--okb:#1d8a4e;--no:#fde0e0;--nob:#c23030;--warn:#b45309;--sel:#e3f0ff;--selb:#2563eb;
+--font:"Hind Siliguri","Noto Sans Bengali","Kalpurush","FreeSans",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f171c;--panel:#18232a;--ink:#e8eef2;--mute:#9bb0bd;--line:#2b3a44;--accent:#6cc6d4;--accent-ink:#06242a;--soft:#1d3138;--ok:#143a27;--okb:#4ade80;--no:#43191b;--nob:#f87171;--warn:#fbbf24;--sel:#17304f;--selb:#60a5fa;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f171c;--panel:#18232a;--ink:#e8eef2;--mute:#9bb0bd;--line:#2b3a44;--accent:#6cc6d4;--accent-ink:#06242a;--soft:#1d3138;--ok:#143a27;--okb:#4ade80;--no:#43191b;--nob:#f87171;--warn:#fbbf24;--sel:#17304f;--selb:#60a5fa;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.7;padding-block:0 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:780px;margin:0 auto}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,summary:focus-visible,input:focus-visible,label:focus-within{outline:3px solid var(--selb);outline-offset:2px}
+h1{font-size:1.05rem;font-weight:600;color:var(--mute);margin:22px 0 10px;letter-spacing:.02em}
+h2{font-size:1.35rem;margin:0 0 4px;text-wrap:balance}
+.lead{color:var(--mute);margin:0 0 14px;font-size:.95rem}
+section{margin-top:34px}
+/* date masthead */
+.date{width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;background:var(--accent);color:var(--accent-ink);border:0;border-radius:14px;padding:18px 20px}
+.date .d1{font-size:1.7rem;font-weight:700;line-height:1.25}
+.date .d2{font-size:.95rem;opacity:.9}
+.date .hint{font-size:.9rem;font-weight:600;white-space:nowrap;border:1.5px solid currentColor;border-radius:99px;padding:3px 12px}
+.date[aria-expanded=true] .hint::after{content:" ▲"}.date[aria-expanded=false] .hint::after{content:" ▼"}
+#overview{margin-top:12px}
+.sec{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin:10px 0;padding:2px 16px}
+.sec summary{cursor:pointer;font-weight:700;padding:12px 0;list-style:none;display:flex;justify-content:space-between;gap:10px}
+.sec summary::-webkit-details-marker{display:none}
+.sec summary span.n{font-weight:500;color:var(--mute);font-size:.88rem}
+.sec ul{margin:0 0 12px;padding-left:1.2em}.sec li{margin:6px 0}
+.sec li b{color:var(--accent)}
+/* test */
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+.btn{background:var(--accent);color:var(--accent-ink);border:0;border-radius:10px;padding:10px 20px;font-weight:600;min-height:44px}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn[disabled]{opacity:.5;cursor:default}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.tbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.timer{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums;min-width:4.6ch}
+.timer.low{color:var(--nob)}
+.prog{flex:1;min-width:110px;height:8px;border-radius:9px;background:var(--line);overflow:hidden}.prog i{display:block;height:100%;width:0;background:var(--accent)}
+.q{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:12px 0}
+.q .tag{font-size:.78rem;color:var(--mute);border:1px solid var(--line);border-radius:99px;padding:0 9px}
+.q .qt{font-weight:600;margin:6px 0 8px;white-space:pre-line}
+.opt{display:block;width:100%;text-align:left;background:var(--panel);border:1.5px solid var(--line);border-radius:10px;padding:9px 12px;margin:6px 0;min-height:44px}
+.opt:hover:not([disabled]){border-color:var(--accent)}
+.opt.sel{background:var(--sel);border-color:var(--selb)}
+.opt.ok{background:var(--ok);border-color:var(--okb);font-weight:600}
+.opt.no{background:var(--no);border-color:var(--nob)}
+.opt[disabled]{cursor:default}
+.exp{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--soft);font-size:.92rem}
+.score{font-size:1.4rem;font-weight:700}
+.note{color:var(--mute);font-size:.92rem}
+/* shelf */
+.drop{border:2px dashed var(--line);border-radius:12px;padding:18px;text-align:center;background:var(--panel)}
+.drop.over{border-color:var(--accent);background:var(--soft)}
+.file{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}
+.file .nm{min-width:0;overflow-wrap:anywhere;font-weight:600}
+.file .meta{color:var(--mute);font-size:.85rem}
+.file .acts{display:flex;gap:8px;flex-wrap:wrap}
+.file a,.file button{font-size:.9rem;border:1.5px solid var(--line);border-radius:8px;padding:5px 12px;background:transparent;color:var(--ink);text-decoration:none;min-height:36px}
+.file button.del{color:var(--nob)}
+.msg{margin:8px 0;font-size:.92rem}.msg.err{color:var(--nob)}
+@media (max-width:480px){.date{flex-direction:column;align-items:flex-start}.date .d1{font-size:1.45rem}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+<h1>প্রতিদিনের প্রস্তুতি · প্রথম আলো থেকে বিসিএস পাঠ</h1>
+
+<button class="date" id="dateBtn" aria-expanded="false" aria-controls="overview">
+  <span><span class="d1">সোমবার, ৭ ডিসেম্বর ২০২৬</span><br><span class="d2">২২ অগ্রহায়ণ ১৪৩৩ · প্রথম আলো, নগর সংস্করণ</span></span>
+  <span class="hint">আজকের ঘটনা</span>
+</button>
+<div id="overview" hidden></div>
+
+<section id="test">
+  <h2>এমসিকিউ যাচাই</h2>
+  <p class="lead">৫০টি প্রশ্ন, সময় ৩০ মিনিট। জমা দেওয়ার আগে উত্তর দেখা যাবে না; সময় শেষ হলে নিজে থেকে জমা হবে।</p>
+  <div id="start" class="panel row"><button class="btn" id="startBtn">পরীক্ষা শুরু করুন</button><span class="note">শুরু করলে ঘড়ি চলতে থাকবে।</span></div>
+  <div id="run" hidden>
+    <div class="tbar"><span class="timer" id="tm">৩০:০০</span><div class="prog"><i id="pg"></i></div><span class="note" id="cnt"></span><button class="btn" id="submitBtn">জমা দিন</button></div>
+    <div id="qs"></div>
+  </div>
+  <div id="result" hidden></div>
+</section>
+
+<section id="shelf">
+  <h2>সমাধানের PDF</h2>
+  <p class="lead">নিজের সমাধান বা নোটের PDF এখানে তুলে রাখুন। পরে যেকোনো সময় খুলে দেখা বা ডাউনলোড করা যাবে।</p>
+  <div class="drop" id="drop">
+    <p style="margin:0 0 10px">PDF এখানে টেনে আনুন, অথবা</p>
+    <label class="btn" style="display:inline-flex;align-items:center;cursor:pointer">PDF বেছে নিন<input id="pick" type="file" accept="application/pdf,.pdf" multiple hidden></label>
+  </div>
+  <div id="shmsg" class="msg" role="status"></div>
+  <div id="files"></div>
+</section>
+</div>
+
+<script>
+const DATA={"dateKey": "2026-12-07", "overview": [{"title": "প্রথম পাতা", "items": [["১৯৭১-এর ৭ ডিসেম্বর:", "জাতিসংঘ সাধারণ পরিষদে ১০৪–১১ ভোটে যুদ্ধবিরতির প্রস্তাব পাস। পক্ষে যুক্তরাষ্ট্র ও চীন; বিপক্ষে ভারত, ভুটান ও সোভিয়েত ব্লক; যুক্তরাজ্য, ফ্রান্সসহ ১০ দেশ ভোটদানে বিরত। এদিন বেলা ১১টায় মিত্রবাহিনী যশোরে ঢোকে।"], ["কেএনএফ জিম্মি সংকট:", "এক বিজিবি সদস্যসহ তিনজন জিম্মি। বিজিবি হুঁশিয়ার করেছে, ক্ষতি হলে পরিণতি ভয়াবহ হবে। আলোচনা শুরু হলেও সমঝোতা হয়নি।"], ["হরমুজে ট্যাংকার হামলা:", "প্রায় প্রতি দুই দিনে একটি হামলা। আইআরজিসি পাঁচ ট্যাংকারে বিস্ফোরণের কথা জানিয়েছে; মার্কিন বাহিনী ইরানের বন্দরে নৌ অবরোধ রেখেছে।"], ["ইউপি নির্বাচন:", "পাঁচ ধাপে—২১ জানুয়ারি, ৪ ফেব্রুয়ারি, ২৯ এপ্রিল, ১৩ মে, ২৭ মে। জামায়াতের নেতৃত্বাধীন ১১-দলীয় ঐক্য জোটগতভাবে অংশ নিচ্ছে না।"], ["রোজার পণ্য:", "বাণিজ্য মন্ত্রণালয়ের টাস্কফোর্সের ১২তম সভায় সরবরাহ পরিস্থিতিতে সন্তোষ। রমজান ফেব্রুয়ারির প্রথম দিকে শুরু হতে পারে; ব্যবসায়ীরা আইনশৃঙ্খলা ও চাঁদাবাজি নিয়ে উদ্বিগ্ন।"], ["যমুনার ভাঙন:", "২৫ বছরে ১৭ প্রকল্পে ১,৭০০ কোটি টাকার বেশি ব্যয়, তবু ভাঙন থামেনি। ১,৫১৬ কোটি টাকার নতুন প্রকল্প একনেকের অপেক্ষায়।"], ["হাফিজ উদ্দিন আহমদ ও হামিদ মির:", "স্পিকার ১৯৭১-এর ভুল স্বীকারে পাকিস্তানকে আহ্বান জানান এবং পাকিস্তান সৃষ্টিতে বাঙালির ভূমিকা মনে করিয়ে দেন।"]]}, {"title": "সম্পাদকীয়", "items": [["এলপিজির দাম:", "তিন মাসে ১২ কেজির সিলিন্ডার ১,৫৮৫ থেকে ২,১৩৫ টাকা (৫৫০ টাকা, প্রায় ৩৫%)। নভেম্বরের মূল্যবৃদ্ধির প্রায় ৬৩% স্থানীয় চার্জের কারণে। বিইআরসিকে ব্যয় যাচাই ও তদারকির আহ্বান।"], ["বাজার কাঠামো:", "মোট আমদানির প্রায় ৭১% পাঁচ প্রতিষ্ঠানের হাতে; সরকারি সরবরাহ বাজারের প্রায় ১%।"], ["দ্য ডন (পাকিস্তান):", "যুক্তরাষ্ট্রের উচিত সংঘাত থেকে সরে এসে ইরান ও আঞ্চলিক দেশগুলোর পারস্পরিক অনাক্রমণ চুক্তির পথ তৈরি করা।"]]}, {"title": "মতামত", "items": [["শিক্ষা ঢেলে সাজাতে পাঁচ উদ্যোগ:", "এসএসসি ২০২৬-এ পাস ৬২.২৫%, ১৯ বছরে সর্বনিম্ন; জিপিএ-৫ ৬.৩৮%।"], ["প্রাথমিক স্তর:", "২০১৬-র অষ্টম শ্রেণির সিদ্ধান্ত বাতিল হয়েছিল; লেখক আপাতত ষষ্ঠ শ্রেণি পর্যন্ত করার প্রস্তাব দেন।"], ["জাতীয়করণ নীতিমালা ২০২৬ (খসড়া):", "প্রতিষ্ঠানের বয়স অন্তত ২৫ বছর হওয়ার শর্ত বাতিলের দাবি।"]]}, {"title": "আন্তর্জাতিক", "items": [["যুক্তরাষ্ট্র:", "নিদাল হাসানের মৃত্যুদণ্ড ফায়ারিং স্কোয়াডে কার্যকর; আপিল নাকচ হয়েছিল। মার্কিন সিনেটে ডেমোক্র্যাট নেতা চাক শুমার ২০২৮ সালে অবসরে যাবেন (সিএনএন)।"], ["ভারত:", "বিজেপি ২০২৯ সালে লোকসভা ও সব রাজ্যের নির্বাচন একসঙ্গে চায় (এক দেশ, এক নির্বাচন); বিরোধী শিবির বিপক্ষে।"], ["ইসরায়েল:", "গাদি আইজেনকটের নেতৃত্বাধীন শিবির নিয়ে সরকার গঠনের আলোচনা।"], ["কূটনীতি:", "রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর জর্ডানের রাজার আমন্ত্রণে আম্মান যাচ্ছেন; ফ্লাইটে জাতিসংঘ মহাসচিবের সঙ্গে সাক্ষাৎ।"]]}, {"title": "অর্থ-বাণিজ্য", "items": [["শেয়ারবাজার:", "ডিএসইতে লেনদেন আজ থেকে ২০ মিনিট বাড়ল—সকাল ১০টা থেকে বেলা ২টা ২০ পর্যন্ত; মোট ৪ ঘণ্টা ২০ মিনিট।"], ["এইচএসবিসি এক্সপোর্ট এক্সিলেন্স ২০২৬:", "চার শ্রেণিতে চার প্রতিষ্ঠানকে ‘এক্সপোর্টার অব দ্য ইয়ার’ সম্মাননা।"], ["খিচুড়ি সূচক (বিআইডিএস–ব্র্যাক):", "দিনমজুরের মজুরিতে তিন বেলা খিচুড়ির সংস্থানও হয় না। রিকশাচালকের দৈনিক আয় ন্যূনতম ৭১০ টাকা দরকার। প্লেটপ্রতি খরচ নারায়ণগঞ্জে ৩৮, নওগাঁয় ২৬ টাকা।"], ["শিক্ষিত বেকারত্ব:", "উচ্চশিক্ষিতদের বেকারত্ব ২০১৩-র ৬.৭% থেকে ২০২৪-এ ১৩.৫%—এক দশকে প্রায় দ্বিগুণ।"]]}], "mcq": [{"sec": "প্রথম পাতা", "q": "১৯৭১ সালের ৭ ডিসেম্বর জাতিসংঘ সাধারণ পরিষদের যুদ্ধবিরতি প্রস্তাব সম্পর্কে নিচের তথ্যগুলো বিবেচনা করো:\ni. প্রস্তাবটি ১০৪–১১ ভোটে পাস হয়\nii. যুক্তরাজ্য ও ফ্রান্স প্রস্তাবের পক্ষে ভোট দেয়\niii. ভারত ও ভুটান প্রস্তাবের বিপক্ষে ভোট দেয়\nকোনটি সঠিক?", "opts": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"], "ans": 1, "exp": "যুক্তরাজ্য, ফ্রান্সসহ ১০টি দেশ ভোটদানে বিরত ছিল—পক্ষে নয়। তাই ii ভুল।"}, {"sec": "প্রথম পাতা", "q": "১৯৭১ সালের ৭ ডিসেম্বরের জাতিসংঘ ভোটে পক্ষ-বিপক্ষের ব্যবধান কত ছিল?", "opts": ["৮৩", "৯৪", "৯৩", "১১৫"], "ans": 2, "exp": "১০৪ − ১১ = ৯৩।"}, {"sec": "প্রথম পাতা", "q": "জাতিসংঘ সাধারণ পরিষদের ওই ভোটের একটি লক্ষণীয় বৈশিষ্ট্য কোনটি?", "opts": ["যুক্তরাষ্ট্র ও সোভিয়েত ইউনিয়ন একই পক্ষে ভোট দেয়", "চীন ও ভারত একই পক্ষে ভোট দেয়", "যুক্তরাষ্ট্র ও ভারত একই পক্ষে ভোট দেয়", "যুক্তরাষ্ট্র ও চীন প্রস্তাবের পক্ষে ভোট দেয়, সোভিয়েত ব্লক বিপক্ষে থাকে"], "ans": 3, "exp": "পক্ষে যুক্তরাষ্ট্র ও চীন; বিপক্ষে ভারত, ভুটান ও সোভিয়েত ব্লক।"}, {"sec": "প্রথম পাতা", "q": "প্রস্তাবের বিরোধিতায় ভারত কোন যুক্তি তুলে ধরে?", "opts": ["আগে বাংলাদেশকে সব দেশের স্বীকৃতি দিতে হবে", "পূর্ব বাংলার মানুষের ইচ্ছা অনুযায়ী রাজনৈতিক সমাধান ছাড়া যুদ্ধবিরতি অর্থহীন", "যুদ্ধ চলাকালে সাধারণ পরিষদের এখতিয়ার নেই", "শান্তিরক্ষী বাহিনী পাঠানো আগে প্রয়োজন"], "ans": 1, "exp": "ভারতের যুক্তি ছিল রাজনৈতিক সমাধান ছাড়া যুদ্ধবিরতি নয়।"}, {"sec": "প্রথম পাতা", "q": "১৯৭১ সালের ৭ ডিসেম্বর বেলা ১১টায় মিত্রবাহিনী যশোরে প্রবেশের আগে পাকিস্তানি ব্রিগেড শহর ছেড়েছিল কখন?", "opts": ["ওই দিন সন্ধ্যায়", "তিন দিন আগে", "আগের দিন বিকেলে", "ওই দিন ভোরে"], "ans": 2, "exp": "পাকিস্তানি ব্রিগেড আগের দিন বিকেলেই শহর ছেড়েছিল।"}, {"sec": "প্রথম পাতা", "q": "১৯৭১ সালের ৩০ মার্চ যশোর সেনানিবাসে প্রথম ইস্ট বেঙ্গল রেজিমেন্টকে নিরস্ত্র করার নির্দেশ পায় কোন দুটি ইউনিট?", "opts": ["১৮ পাঞ্জাব ও ২৫ বালুচ", "২৫ বালুচ ও ২২ ফ্রন্টিয়ার ফোর্স", "২২ বালুচ ও ২৫ ফ্রন্টিয়ার ফোর্স", "২২ বালুচ ও ২০ লান্সার"], "ans": 1, "exp": "ইউনিটের নম্বর ও নাম মনে রাখা জরুরি: ২৫ বালুচ ও ২২ ফ্রন্টিয়ার ফোর্স।"}, {"sec": "প্রথম পাতা", "q": "ক্যাপ্টেন হাফিজ উদ্দিন আহমদ সম্পর্কে বিবেচনা করো:\ni. পরে তিনি মেজর হন\nii. পাকিস্তানের জাতীয় ফুটবল দলের অধিনায়ক ছিলেন\niii. ১৯৭১ সালে অষ্টম ইস্ট বেঙ্গল রেজিমেন্টে ছিলেন\nকোনটি সঠিক?", "opts": ["i ও ii", "ii ও iii", "i ও iii", "i, ii ও iii"], "ans": 0, "exp": "তিনি প্রথম ইস্ট বেঙ্গল রেজিমেন্টে ছিলেন; অষ্টম ইস্ট বেঙ্গলের কর্মকর্তা ছিলেন জিয়াউর রহমান।"}, {"sec": "প্রথম পাতা", "q": "১৯৭১ সালে জিয়াউর রহমান কোন রেজিমেন্টের কর্মকর্তা ছিলেন?", "opts": ["দ্বিতীয় ইস্ট বেঙ্গল রেজিমেন্ট", "চতুর্থ ইস্ট বেঙ্গল রেজিমেন্ট", "অষ্টম ইস্ট বেঙ্গল রেজিমেন্ট", "প্রথম ইস্ট বেঙ্গল রেজিমেন্ট"], "ans": 2, "exp": "জিয়া ২৬ মার্চ নিজ অধিনায়ককে গ্রেপ্তার করেন, ঘোষণা দেন এবং পরে মুক্তিবাহিনীতে যোগ দেন।"}, {"sec": "প্রথম পাতা", "q": "২৬ মার্চ ১৯৭১ জিয়াউর রহমান তাঁর অধিনায়ক কোন কর্মকর্তাকে গ্রেপ্তার করেন?", "opts": ["লেফটেন্যান্ট কর্নেল মাসুদ জানজুয়া", "ব্রিগেডিয়ার আবদুর রহমান", "মেজর রশিদ আহমদ", "লেফটেন্যান্ট কর্নেল আবদুর রশিদ জানজুয়া"], "ans": 3, "exp": "পরে তাঁকে গুলি করে হত্যা করা হয়।"}, {"sec": "প্রথম পাতা", "q": "হাফিজ উদ্দিন আহমদের উদ্ধৃত ইতিহাস অনুযায়ী নিখিল ভারত মুসলিম লীগ কোথায় ও কবে প্রতিষ্ঠিত হয়?", "opts": ["লাহোর, ১৯৪০", "ঢাকা, ১৯০৬", "কলকাতা, ১৯০৬", "ঢাকা, ১৯১১"], "ans": 1, "exp": "তিনি বলেন, পাকিস্তান সৃষ্টি করেছিলেন বাঙালিরা; মুসলিম লীগ ঢাকায় প্রতিষ্ঠিত হয়েছিল।"}, {"sec": "প্রথম পাতা", "q": "নিবন্ধে মুক্তিবাহিনীর নেতৃত্বে থাকা ব্যক্তির পরিচয় কীভাবে এসেছে?", "opts": ["কর্নেল এম এ রব", "মেজর জিয়াউর রহমান", "কর্নেল (অব.) মুহাম্মদ আতাউল গণি ওসমানী", "ব্রিগেডিয়ার সফিউল্লাহ"], "ans": 2, "exp": "তাঁর নেতৃত্বে গঠিত মুক্তিবাহিনীতে জিয়া ও হাফিজ উদ্দিন যোগ দেন।"}, {"sec": "প্রথম পাতা", "q": "৩ ডিসেম্বরের কেএনএফ হামলায় কতজন নিহত ও কতজন জিম্মি হন?", "opts": ["নিহত ৩; জিম্মি ৪", "নিহত ৫; জিম্মি ৩", "নিহত ৪; জিম্মি ২", "নিহত ৪ (১ সেনা, ৩ বিজিবি); জিম্মি ৩"], "ans": 3, "exp": "জিম্মি: এক বিজিবি সদস্য (ল্যান্স নায়েক) ও দুই বেসামরিক গাড়িচালক।"}, {"sec": "প্রথম পাতা", "q": "কেএনএফ-সংক্রান্ত নিচের তথ্যগুলো বিবেচনা করো:\ni. কেএনএফ একটি সশস্ত্র গোষ্ঠী\nii. হামলা হয় বান্দরবান-রাঙামাটি সীমান্তের হাতিছড়াপাড়ায়\niii. সরকারের সঙ্গে সমঝোতা হয়ে জিম্মিরা মুক্তি পেয়েছেন\nকোনটি সঠিক?", "opts": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"], "ans": 0, "exp": "আলোচনা শুরু হলেও এখনো সমঝোতা হয়নি।"}, {"sec": "প্রথম পাতা", "q": "আইআরজিসির নৌবাহিনীর বিবৃতি অনুযায়ী হরমুজে বিস্ফোরণের শিকার ট্যাংকারগুলো কোন অভিযোগে অভিযুক্ত?", "opts": ["নিষিদ্ধ রাসায়নিক পরিবহন", "অবৈধভাবে অপরিশোধিত তেল পরিবহন ও অনুমোদনহীন নৌপথ ব্যবহার", "ইরানি জলসীমায় মাছ ধরা", "যুদ্ধাস্ত্র বহন"], "ans": 1, "exp": "আইআরজিসির দাবি, ট্যাংকারগুলো অবস্থান শনাক্তকরণব্যবস্থা বন্ধ করে দক্ষিণের নৌপথ ব্যবহার করছিল।"}, {"sec": "প্রথম পাতা", "q": "ইউকেএমটিও জানায়, আমিরাতের কোন উপকূলের প্রায় ২৪ কিলোমিটার পূর্বে ট্যাংকারে হামলা হয়েছে?", "opts": ["রাস আল-খাইমাহ", "ফুজাইরা", "জেবেল আলী", "খোর ফাক্কান"], "ans": 3, "exp": "ইউকেএমটিও যুক্তরাজ্যের মেরিটাইম ট্রেড অপারেশনস।"}, {"sec": "প্রথম পাতা", "q": "হরমুজ প্রণালির কাছে ছবিতে উল্লিখিত হামলার একটি এলাকা ওমানের কোন উপকূল?", "opts": ["দুকম", "সোহার", "মুসান্দাম", "সালালাহ"], "ans": 2, "exp": "মুসান্দাম উপদ্বীপ হরমুজ প্রণালির দক্ষিণ তীরে।"}, {"sec": "প্রথম পাতা", "q": "গত ২৫ বছরে যমুনার ভাঙন ঠেকাতে ১৭টি প্রকল্পে ১,৭০০ কোটি টাকার বেশি ব্যয় হলে প্রকল্পপ্রতি গড় ব্যয় কমপক্ষে কত?", "opts": ["৫০ কোটি টাকা", "১৭০ কোটি টাকা", "১০০ কোটি টাকা", "২০০ কোটি টাকা"], "ans": 2, "exp": "১,৭০০ ÷ ১৭ = ১০০ কোটি।"}, {"sec": "প্রথম পাতা", "q": "যমুনার ভাঙন ঠেকাতে ১,৫১৬ কোটি টাকার যে প্রকল্প একনেকে অনুমোদনের অপেক্ষায়, সেই একনেকের সভাপতি কে?", "opts": ["অর্থমন্ত্রী", "রাষ্ট্রপতি", "পরিকল্পনা সচিব", "প্রধানমন্ত্রী"], "ans": 3, "exp": "একনেকের সভাপতি প্রধানমন্ত্রী; প্রকল্পটি পাউবো প্রস্তাব করেছে।"}, {"sec": "প্রথম পাতা", "q": "ট্যারিফ কমিশনের উপস্থাপনা অনুযায়ী টাস্কফোর্সের ১২তম সভায় কোন সময়ের পণ্যের তথ্য তুলে ধরা হয়?", "opts": ["১ সেপ্টেম্বর–৩০ নভেম্বর", "১ অক্টোবর–৩১ ডিসেম্বর", "১ আগস্ট–৩১ অক্টোবর", "১ জুলাই–৩০ সেপ্টেম্বর"], "ans": 0, "exp": "তিন মাসে দেশে আমদানি বেড়েছে, ঋণপত্রও বাড়তি।"}, {"sec": "প্রথম পাতা", "q": "ইউপি নির্বাচনের পাঁচ ধাপের মধ্যে সবচেয়ে বেশি ব্যবধান কোন দুই ধাপের মধ্যে?", "opts": ["৪ ফেব্রুয়ারি ও ২৯ এপ্রিল (৮৪ দিন)", "১৩ মে ও ২৭ মে", "২১ জানুয়ারি ও ৪ ফেব্রুয়ারি", "২৯ এপ্রিল ও ১৩ মে"], "ans": 0, "exp": "বাকি তিন ব্যবধান ১৪ দিন করে।"}, {"sec": "প্রথম পাতা", "q": "ইউপি নির্বাচনে জোটগতভাবে অংশ না নেওয়া ১১-দলীয় ঐক্যের নেতৃত্বে আছে কোন দল?", "opts": ["গণঅধিকার পরিষদ", "জামায়াতে ইসলামী", "এনসিপি", "ইসলামী আন্দোলন"], "ans": 1, "exp": "কেন্দ্রীয়ভাবে সমঝোতার সুযোগ কম; শরিকরা আলাদা প্রার্থী দিচ্ছে।"}, {"sec": "প্রথম পাতা", "q": "বর্তমান রাষ্ট্রপতি ও প্রধানমন্ত্রী কে কে?", "opts": ["হাফিজ উদ্দিন আহমদ ও তারেক রহমান", "মির্জা ফখরুল ইসলাম আলমগীর ও তারেক রহমান", "মির্জা ফখরুল ইসলাম আলমগীর ও খালেদা জিয়া", "মো. সাহাবুদ্দিন ও তারেক রহমান"], "ans": 1, "exp": "পেপারে রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর ও প্রধানমন্ত্রী তারেক রহমানের উল্লেখ আছে।"}, {"sec": "সম্পাদকীয়", "q": "১২ কেজির এলপিজি সিলিন্ডারের নতুন নির্ধারিত দাম (২,১৩৫ টাকা) অনুযায়ী প্রতি কেজি এলপিজির দাম প্রায় কত?", "opts": ["প্রায় ২১৩ টাকা", "প্রায় ১৫৮ টাকা", "প্রায় ১৯৮ টাকা", "প্রায় ১৭৮ টাকা"], "ans": 3, "exp": "২,১৩৫ ÷ ১২ ≈ ১৭৮; আগে ছিল ১,৫৮৫ ÷ ১২ ≈ ১৩২।"}, {"sec": "সম্পাদকীয়", "q": "তিন মাসে ১,৫৮৫ থেকে ২,১৩৫ টাকা হওয়ায় সিলিন্ডারের দাম শতকরা কত বেড়েছে?", "opts": ["প্রায় ৩৫%", "প্রায় ৪৫%", "প্রায় ২৫%", "প্রায় ৫৫%"], "ans": 0, "exp": "৫৫০ ÷ ১,৫৮৫ ≈ ৩৪.৭%।"}, {"sec": "সম্পাদকীয়", "q": "সম্পাদকীয় অনুযায়ী নভেম্বরের মূল্যবৃদ্ধির প্রায় ৬৩ শতাংশের কারণ কোনটি?", "opts": ["আন্তর্জাতিক বাজারে দাম বৃদ্ধি", "বোতলজাতকরণ, পরিবেশক ও খুচরা বিক্রেতার চার্জ বৃদ্ধি", "পরিবহন ব্যয় বৃদ্ধি", "ডলারের বিনিময় হার বৃদ্ধি"], "ans": 1, "exp": "তাই আন্তর্জাতিক বাজারের যুক্তিতে পুরো বৃদ্ধি ব্যাখ্যা করা যায় না।"}, {"sec": "সম্পাদকীয়", "q": "এলপিজি-সংক্রান্ত সম্পাদকীয়র তথ্যগুলো বিবেচনা করো:\ni. মোট আমদানির প্রায় ৭১% পাঁচটি প্রতিষ্ঠানের হাতে\nii. সরকারি সরবরাহ মোট বাজারের প্রায় ১%\niii. বিপিসির মাধ্যমে আমদানি এখন কার্যকর বিকল্প\nকোনটি সঠিক?", "opts": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"], "ans": 0, "exp": "সরকারি সরবরাহ মাত্র ১% হওয়ায় বিপিসির আমদানি বর্তমানে কার্যকর বিকল্প নয়।"}, {"sec": "সম্পাদকীয়", "q": "কোনটি এলপিজি-সংক্রান্ত সম্পাদকীয়র বক্তব্য নয়?", "opts": ["আমদানির উৎসে বৈচিত্র্য আনতে হবে", "ব্যয় যাচাই না করে ভোক্তার ওপর চাপানো গ্রহণযোগ্য নয়", "মূল্যতালিকা প্রদর্শন ও রসিদ বাধ্যতামূলক করতে হবে", "আন্তর্জাতিক বাজারদর দিয়েই এলপিজির মূল্যবৃদ্ধি পুরোপুরি ব্যাখ্যা করা যায়"], "ans": 3, "exp": "সম্পাদকীয়র মতে স্থানীয় চার্জই বড় কারণ।"}, {"sec": "সম্পাদকীয়", "q": "ইসিও (ECO) সম্পর্কে কোনটি সঠিক?", "opts": ["১৯৬৪ সালে প্রতিষ্ঠিত; সদর দপ্তর আঙ্কারা", "১৯৮৫ সালে ইরান, পাকিস্তান ও তুরস্ক প্রতিষ্ঠা করে; সদর দপ্তর তেহরান", "১৯৮৫ সালে প্রতিষ্ঠিত; সদর দপ্তর ইস্তাম্বুল", "১৯৯২ সালে প্রতিষ্ঠিত; সদর দপ্তর ইসলামাবাদ"], "ans": 1, "exp": "দ্য ডনের সম্পাদকীয় তেহরানে ইসিও সম্মেলনকে ঘিরে।"}, {"sec": "মতামত", "q": "এসএসসি ২০২৬-এর পাসের হার কত, যা ১৯ বছরে সর্বনিম্ন বলে নিবন্ধে উল্লেখ?", "opts": ["৬৫.২২%", "৬২.২৫%", "৬২.৫২%", "৬৩.২৫%"], "ans": 1, "exp": "গতবারের চেয়ে ৪ শতাংশ কম।"}, {"sec": "মতামত", "q": "এসএসসি ২০২৬ নিয়ে বিবেচনা করো:\ni. পাসের হার ১৯ বছরে সর্বনিম্ন\nii. জিপিএ-৫ পেয়েছে মোট পরীক্ষার্থীর ৬.৩৮%\niii. ইংরেজি ও গণিতে ফল ভালো হওয়ায় পাসের হার বেড়েছে\nকোনটি সঠিক?", "opts": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"], "ans": 0, "exp": "ইংরেজি ও গণিতে দুর্বলতাই ফলের জন্য বহুলাংশে দায়ী।"}, {"sec": "মতামত", "q": "২০১৬ সালে প্রস্তুতি ছাড়া প্রজ্ঞাপন দিয়ে প্রাথমিক বিদ্যালয় কোন শ্রেণি পর্যন্ত করার সিদ্ধান্ত হয়েছিল, যা কদিন পর বাতিল হয়?", "opts": ["দশম", "ষষ্ঠ", "সপ্তম", "অষ্টম"], "ans": 3, "exp": "লেখক আপাতত ষষ্ঠ শ্রেণি পর্যন্ত করার প্রস্তাব দিয়েছেন (চীন, জাপান, থাইল্যান্ড, ইন্দোনেশিয়ার উদাহরণসহ)।"}, {"sec": "মতামত", "q": "বেসরকারি শিক্ষাপ্রতিষ্ঠান জাতীয়করণ নীতিমালা ২০২৬-এর খসড়ায় কোন শর্তকে লেখক ‘ভয়ংকর’ ও বাতিলযোগ্য বলেছেন?", "opts": ["জাতীয়করণে প্রতিষ্ঠানের বয়স অন্তত ২৫ বছর হওয়া", "প্রতিষ্ঠানের বয়স অন্তত ১০ বছর হওয়া", "ন্যূনতম ৫০০ শিক্ষার্থী", "পাবলিক পরীক্ষায় শতভাগ পাস"], "ans": 0, "exp": "পাঁচ বছর আগে প্রতিষ্ঠিত ভালো ফল করা বিদ্যালয়কেও আরও ২০ বছর অপেক্ষা করতে হবে।"}, {"sec": "অর্থ-বাণিজ্য", "q": "ডিএসইতে লেনদেনের সময় ২৪০ মিনিট থেকে ২৬০ মিনিট হওয়ায় সময় শতকরা কত বাড়ল?", "opts": ["প্রায় ৮.৩%", "প্রায় ৫%", "প্রায় ১০%", "প্রায় ২০%"], "ans": 0, "exp": "২০ ÷ ২৪০ ≈ ৮.৩%।"}, {"sec": "অর্থ-বাণিজ্য", "q": "ডিএসইর নতুন পোস্ট ক্লোজিং সেশন কখন?", "opts": ["বেলা ২টা ১০ থেকে ২টা ৩০", "বেলা ২টা থেকে ২টা ১০", "বেলা ২টা ৩০ থেকে ৩টা", "বেলা ২টা ২০ থেকে আড়াইটা"], "ans": 3, "exp": "আগে এ সেশন ছিল ২টা থেকে ২টা ১০।"}, {"sec": "অর্থ-বাণিজ্য", "q": "এইচএসবিসি এক্সপোর্ট এক্সিলেন্স অ্যাওয়ার্ড ২০২৬-এর শ্রেণি নয় কোনটি?", "opts": ["তৈরি পোশাক", "চামড়া ও পাদুকা", "উদীয়মান ও অপ্রচলিত পণ্য উৎপাদন", "পোশাক খাতের সংযোগ শিল্প"], "ans": 1, "exp": "চারটি শ্রেণি: তৈরি পোশাক, সংযোগ শিল্প, উদীয়মান ও অপ্রচলিত পণ্য এবং সেবা।"}, {"sec": "অর্থ-বাণিজ্য", "q": "খিচুড়ি সূচকে এক প্লেট খিচুড়ির খরচ নারায়ণগঞ্জে ৩৮ টাকা ও নওগাঁয় ২৬ টাকা হলে ব্যবধান কত?", "opts": ["৬৪ টাকা", "১০ টাকা", "১৪ টাকা", "১২ টাকা"], "ans": 3, "exp": "৩৮ − ২৬ = ১২।"}, {"sec": "অর্থ-বাণিজ্য", "q": "নারায়ণগঞ্জে (৩৮ টাকা) এক প্লেট খিচুড়ির খরচ নওগাঁর (২৬ টাকা) প্রায় কত গুণ?", "opts": ["প্রায় ১.৫ গুণ", "প্রায় ১.২ গুণ", "প্রায় ২ গুণ", "প্রায় ১.৮ গুণ"], "ans": 0, "exp": "৩৮ ÷ ২৬ ≈ ১.৪৬।"}, {"sec": "অর্থ-বাণিজ্য", "q": "খিচুড়ি সূচক অনুযায়ী খাদ্যবহির্ভূত প্রয়োজনীয় ব্যয় মেটানোর পর একজন দিনমজুরের দৈনিক মজুরিতে পরিবারের জন্য কী সংস্থান হয়?", "opts": ["তিন বেলা শুধু খিচুড়ি", "তিন বেলা পূর্ণ খাবার", "মোটামুটি দুই বেলা খাবার", "এক বেলা খাবার"], "ans": 2, "exp": "এমনকি তিন বেলা শুধু খিচুড়ি খাওয়ার সামর্থ্যও নেই।"}, {"sec": "অর্থ-বাণিজ্য", "q": "২০১৩ থেকে ২০২৪ সালে উচ্চশিক্ষিতদের বেকারত্ব ৬.৭% থেকে ১৩.৫% হলে বৃদ্ধি কত?", "opts": ["৭.২ শতাংশ পয়েন্ট", "৫.৮ শতাংশ পয়েন্ট", "৬.৮ শতাংশ পয়েন্ট", "১৩.৫ শতাংশ পয়েন্ট"], "ans": 2, "exp": "১৩.৫ − ৬.৭ = ৬.৮; অর্থাৎ প্রায় দ্বিগুণ (জাতীয় বেকারত্ব অথচ কমেছে)।"}, {"sec": "অর্থ-বাণিজ্য", "q": "বিআইডিএসের সম্মেলনে শিক্ষিত বেকারত্ব-সংক্রান্ত গবেষণাপত্র কে উপস্থাপন করেন?", "opts": ["এ কে এনামুল হক", "রুশিদান ইসলাম রহমান", "এস এম জুলফিকার আলী", "মোহাম্মদ আলতাফ-উল-আলম"], "ans": 2, "exp": "তিনি বিআইডিএসের গবেষণা পরিচালক; তথ্য বিবিএসের শ্রমশক্তি জরিপ (২০১৩–২০২৪) থেকে।"}, {"sec": "অর্থ-বাণিজ্য", "q": "বিআইডিএসের বর্তমান মহাপরিচালক কে?", "opts": ["এস এম জুলফিকার আলী", "জহির উদ্দিন স্বপন", "এ কে এনামুল হক", "মাহবুব উল্লাহ"], "ans": 2, "exp": "তিনি উদ্বোধনী অধিবেশনে উপস্থিত ছিলেন; প্রধান অতিথি অর্থ ও পরিকল্পনামন্ত্রী আমির খসরু মাহমুদ চৌধুরী।"}, {"sec": "অর্থ-বাণিজ্য", "q": "আজ সোমবার আনোয়ার গ্যালভানাইজিংয়ের শেয়ারের লেনদেন বন্ধ থাকার কারণ কী?", "opts": ["রেকর্ড তারিখ", "বোর্ড সভা", "সার্কিট ব্রেকার", "ট্রেডিং হল্ট"], "ans": 0, "exp": "রেকর্ড তারিখের কারণে লেনদেন বন্ধ; বেস্ট হোল্ডিংস আজ লেনদেনে ফিরছে।"}, {"sec": "আন্তর্জাতিক", "q": "নিদাল হাসান কোন ঘটনার দোষী হিসেবে মৃত্যুদণ্ড পান এবং ঘটনায় কতজন নিহত হন?", "opts": ["২০০৯ সালের ফোর্ট ব্র্যাগ; নিহত ১৩", "২০১০ সালের ফোর্ট হুড; নিহত ১২", "২০১৩ সালের নেভি ইয়ার্ড; নিহত ১২", "২০০৯ সালের ফোর্ট হুড গুলির ঘটনা; নিহত ১৩"], "ans": 3, "exp": "ঘটনাটি টেক্সাসের ফোর্ট হুডে।"}, {"sec": "আন্তর্জাতিক", "q": "নিদাল হাসান সম্পর্কে বিবেচনা করো:\ni. জন্ম যুক্তরাষ্ট্রে\nii. মা-বাবা ফিলিস্তিনি\niii. আপিল মঞ্জুর হয়েছিল\nকোনটি সঠিক?", "opts": ["i ও ii", "i ও iii", "ii ও iii", "i, ii ও iii"], "ans": 0, "exp": "আপিল নাকচ হওয়ার পরই দণ্ড কার্যকর হয়।"}, {"sec": "আন্তর্জাতিক", "q": "গাদি আইজেনকট ইসরায়েলের কোন পদে ছিলেন?", "opts": ["সাবেক সেনাপ্রধান (চিফ অব স্টাফ)", "সাবেক মোসাদ প্রধান", "সাবেক প্রতিরক্ষামন্ত্রী", "সাবেক শিন বেত প্রধান"], "ans": 0, "exp": "তিনি একটি রাজনৈতিক শিবিরের নেতা হিসেবে পেপারে এসেছেন।"}, {"sec": "আন্তর্জাতিক", "q": "ভারতে ‘এক দেশ, এক নির্বাচন’ বাস্তবায়নে মূলত কী প্রয়োজন?", "opts": ["সংবিধান সংশোধন", "রাষ্ট্রপতির অধ্যাদেশ", "নির্বাচন কমিশনের বিজ্ঞপ্তি", "শুধু সুপ্রিম কোর্টের আদেশ"], "ans": 0, "exp": "বিজেপি ২০২৯ সালে লোকসভা ও সব রাজ্যের নির্বাচন একসঙ্গে চায়।"}, {"sec": "আন্তর্জাতিক", "q": "ভারতের লোকসভার বর্তমান আসনসংখ্যা কত?", "opts": ["৫৪৩", "৫২৩", "৫৫০", "৫৪৫"], "ans": 0, "exp": "পেপারে আসন বাড়িয়ে প্রায় ৮৫০ করার আলোচনার প্রসঙ্গ এসেছে।"}, {"sec": "আন্তর্জাতিক", "q": "মার্কিন সিনেটে ডেমোক্রেটিক পার্টির নেতা চাক শুমার (২০২৮ সালে অবসরে যাবেন) কোন রাজ্যের সিনেটর?", "opts": ["ম্যাসাচুসেটস", "ইলিনয়", "নিউইয়র্ক", "ক্যালিফোর্নিয়া"], "ans": 2, "exp": "খবরটি সিএনএনের বরাতে।"}, {"sec": "আন্তর্জাতিক", "q": "জাতিসংঘ মহাসচিব আন্তোনিও গুতেরেস কোন দেশের সাবেক প্রধানমন্ত্রী?", "opts": ["ইতালি", "ব্রাজিল", "পর্তুগাল", "স্পেন"], "ans": 2, "exp": "রাষ্ট্রপতির সঙ্গে তাঁর সাক্ষাৎ হয় দোহা থেকে আম্মানগামী কাতার এয়ারওয়েজের ফ্লাইটে।"}, {"sec": "আন্তর্জাতিক", "q": "জর্ডানের যে রাজার আমন্ত্রণে রাষ্ট্রপতি নৈশভোজে যোগ দেবেন, তিনি কে?", "opts": ["সালমান", "হামাদ", "দ্বিতীয় আবদুল্লাহ", "প্রথম হুসেন"], "ans": 2, "exp": "আম্মান জর্ডানের রাজধানী।"}]};
+const bn=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
+const $=id=>document.getElementById(id);
+const L=['ক','খ','গ','ঘ'];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---- overview ---- */
+const ov=$('overview');
+DATA.overview.forEach((s,i)=>{const d=document.createElement('details');d.className='sec';if(i===0)d.open=true;
+  d.innerHTML='<summary>'+esc(s.title)+'<span class="n">'+bn(s.items.length)+'টি খবর</span></summary><ul>'+s.items.map(t=>'<li><b>'+esc(t[0])+'</b> '+esc(t[1])+'</li>').join('')+'</ul>';ov.appendChild(d)});
+$('dateBtn').onclick=()=>{const b=$('dateBtn');const o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));ov.hidden=o};
+
+/* ---- test ---- */
+const TOTAL=30*60;let endAt=0,timerId=null,answers={},submitted=false;
+function renderQs(review){
+  const box=$('qs');box.innerHTML='';
+  DATA.mcq.forEach((q,n)=>{
+    const c=document.createElement('div');c.className='q';
+    c.innerHTML='<span class="tag">'+esc(q.sec)+'</span><div class="qt">'+bn(n+1)+'. '+esc(q.q)+'</div>';
+    q.opts.forEach((t,i)=>{const b=document.createElement('button');b.className='opt';b.textContent=L[i]+') '+t;
+      if(review){b.disabled=true;if(i===q.ans)b.classList.add('ok');else if(answers[n]===i)b.classList.add('no')}
+      else{if(answers[n]===i)b.classList.add('sel');b.onclick=()=>{answers[n]=i;c.querySelectorAll('.opt').forEach((x,j)=>x.classList.toggle('sel',j===i));upd()}}
+      c.appendChild(b)});
+    if(review){const e=document.createElement('div');e.className='exp';
+      e.textContent=(answers[n]===undefined?'উত্তর দেওয়া হয়নি। ':answers[n]===q.ans?'সঠিক। ':'ভুল। ')+'সঠিক উত্তর: '+L[q.ans]+') '+q.opts[q.ans]+' — '+q.exp;c.appendChild(e)}
+    box.appendChild(c)});
+}
+function upd(){const a=Object.keys(answers).length;$('cnt').textContent=bn(a)+'/'+bn(DATA.mcq.length)+' উত্তর';$('pg').style.width=(a/DATA.mcq.length*100)+'%'}
+function tick(){const left=Math.max(0,Math.round((endAt-Date.now())/1000));
+  const m=Math.floor(left/60),s=left%60;$('tm').textContent=bn(String(m).padStart(2,'0'))+':'+bn(String(s).padStart(2,'0'));
+  $('tm').classList.toggle('low',left<=300);if(left===0)finish(true)}
+$('startBtn').onclick=()=>{answers={};submitted=false;endAt=Date.now()+TOTAL*1000;
+  $('start').hidden=true;$('result').hidden=true;$('run').hidden=false;renderQs(false);upd();tick();timerId=setInterval(tick,500);
+  $('run').scrollIntoView({behavior:'smooth'})};
+$('submitBtn').onclick=()=>{const un=DATA.mcq.length-Object.keys(answers).length;
+  if(un>0&&!$('submitBtn').dataset.sure){$('submitBtn').dataset.sure='1';$('submitBtn').textContent=bn(un)+'টি বাকি—নিশ্চিত?';setTimeout(()=>{delete $('submitBtn').dataset.sure;$('submitBtn').textContent='জমা দিন'},4000);return}
+  finish(false)};
+function finish(timeUp){if(submitted)return;submitted=true;clearInterval(timerId);
+  let ok=0,wrong=0;DATA.mcq.forEach((q,n)=>{if(answers[n]===undefined)return;answers[n]===q.ans?ok++:wrong++});
+  const skip=DATA.mcq.length-ok-wrong;const used=Math.min(TOTAL,Math.round(TOTAL-(endAt-Date.now())/1000));
+  $('run').querySelector('.tbar').hidden=true;
+  const r=$('result');r.hidden=false;
+  r.innerHTML='<div class="panel"><div class="score">'+bn(ok)+' / '+bn(DATA.mcq.length)+'</div><p style="margin:4px 0">'+(timeUp?'সময় শেষ, উত্তর জমা হয়েছে। ':'')+'সঠিক '+bn(ok)+', ভুল '+bn(wrong)+', বাদ '+bn(skip)+' · ব্যবহৃত সময় '+bn(Math.floor(used/60))+' মিনিট '+bn(used%60)+' সেকেন্ড</p><div class="row"><button class="btn" id="again">আবার দিন</button></div></div>';
+  $('again').onclick=()=>{$('run').hidden=true;$('run').querySelector('.tbar').hidden=false;$('result').hidden=true;$('start').hidden=false;$('test').scrollIntoView()};
+  renderQs(true);r.scrollIntoView({behavior:'smooth'})}
+
+/* ---- solutions shelf ---- */
+const KEY='sol-'+DATA.dateKey;
+let assetsApi=null,dbApi=null,dlApi=null,rows=[];
+function setMsg(t,err){const m=$('shmsg');m.textContent=t||'';m.className='msg'+(err?' err':'')}
+function fmtSize(b){return b>1048576?bn((b/1048576).toFixed(1))+' MB':bn(Math.max(1,Math.round(b/1024)))+' KB'}
+function fmtDate(iso){try{return new Date(iso).toLocaleString('bn-BD',{dateStyle:'medium',timeStyle:'short'})}catch(e){return ''}}
+function renderFiles(){
+  const box=$('files');box.innerHTML='';
+  if(!rows.length){box.innerHTML='<p class="note">এখনো কোনো PDF তোলা হয়নি।</p>';return}
+  rows.forEach(f=>{const d=document.createElement('div');d.className='file';
+    d.innerHTML='<div style="min-width:0"><div class="nm">'+esc(f.name)+'</div><div class="meta">'+esc(fmtSize(f.size))+' · '+esc(fmtDate(f.at))+'</div></div><div class="acts"></div>';
+    const a=d.querySelector('.acts');
+    const open=document.createElement('a');open.textContent='খুলুন';open.href=f.url;open.target='_blank';open.rel='noopener';a.appendChild(open);
+    if(dlApi){const b=document.createElement('button');b.textContent='ডাউনলোড';b.onclick=async()=>{try{const r=await fetch(f.url);const buf=await r.arrayBuffer();await dlApi.save({filename:f.name,data:buf})}catch(e){setMsg('ডাউনলোড হয়নি। "খুলুন" চেপে ব্রাউজার থেকে সংরক্ষণ করুন।',true)}};a.appendChild(b)}
+    const x=document.createElement('button');x.className='del';x.textContent='মুছুন';x.onclick=()=>{if(x.dataset.s){del(f)}else{x.dataset.s='1';x.textContent='নিশ্চিত?';setTimeout(()=>{delete x.dataset.s;x.textContent='মুছুন'},3500)}};a.appendChild(x);
+    box.appendChild(d)})}
+async function del(f){try{if(dbApi&&f.docId)await dbApi.collection(KEY).doc(f.docId).delete();await assetsApi.delete(f.id);if(!dbApi)rows=rows.filter(r=>r.id!==f.id),renderFiles()}catch(e){setMsg('মোছা যায়নি।',true)}}
+async function upload(list){
+  if(!assetsApi){setMsg('এই ভিউতে আপলোড চালু নেই। পেজের মালিক হিসেবে সাইন-ইন করে খুলুন।',true);return}
+  for(const file of list){
+    if(!/pdf$/i.test(file.type)&&!/\.pdf$/i.test(file.name)){setMsg('শুধু PDF ফাইল তোলা যাবে: '+file.name,true);continue}
+    setMsg('আপলোড হচ্ছে: '+file.name);
+    try{const r=await assetsApi.upload(file);
+      const rec={id:r.id,url:r.url,name:file.name,size:r.sizeBytes,at:new Date().toISOString()};
+      if(dbApi){await dbApi.collection(KEY).add(rec)}else{rows.unshift(rec);renderFiles()}
+      setMsg('আপলোড হয়েছে: '+file.name)}
+    catch(e){setMsg('আপলোড হয়নি'+(e&&e.code==='too_large'?' (ফাইল ২০ MB-এর বেশি)':'')+': '+file.name,true)}}
+}
+$('pick').onchange=e=>{upload([...e.target.files]);e.target.value=''};
+const dz=$('drop');['dragenter','dragover'].forEach(t=>dz.addEventListener(t,e=>{e.preventDefault();dz.classList.add('over')}));
+['dragleave','drop'].forEach(t=>dz.addEventListener(t,e=>{e.preventDefault();dz.classList.remove('over')}));
+dz.addEventListener('drop',e=>upload([...e.dataTransfer.files]));
+renderFiles();
+(async()=>{
+  try{assetsApi=await claude.use('assets')}catch(e){}
+  try{dlApi=await claude.use('downloads')}catch(e){}
+  try{dbApi=await claude.use('db')}catch(e){}
+  if(dbApi){
+    const timer=setTimeout(()=>setMsg('তালিকা লোড হতে দেরি হচ্ছে।',true),10000);
+    dbApi.collection(KEY).orderBy('at','desc').onSnapshot(s=>{clearTimeout(timer);rows=s.docs.map(d=>({docId:d.id,...d.data()}));renderFiles()},()=>{clearTimeout(timer);setMsg('তালিকা লোড করা যায়নি।',true)});
+  }else if(assetsApi){
+    try{const l=await assetsApi.list();rows=l.assets.filter(a=>/pdf/.test(a.contentType)).map(a=>({id:a.id,url:a.url,name:'সমাধান '+fmtDate(a.createdAt),size:a.sizeBytes,at:a.createdAt}));renderFiles()}catch(e){}
+  }
+  if(!assetsApi)setMsg('আপলোড অংশটি শুধু সাইন-ইন করা মালিক বা সম্পাদক ব্যবহার করতে পারবেন।');
+})();
+</script>
+</html>
