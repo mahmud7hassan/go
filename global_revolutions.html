@@ -1,0 +1,2040 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>বৈশ্বিক ইতিহাস: প্রধান বিপ্লবসমূহ (১ম অধ্যায় — সম্পূর্ণ)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --success: #16a34a;
+      --success-bg: #dcfce7;
+      --danger: #dc2626;
+      --danger-bg: #fee2e2;
+      --warning: #d97706;
+      --warning-bg: #fef3c7;
+      --shadow: 0 2px 12px rgba(15, 23, 42, 0.05);
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Hind Siliguri', 'Noto Sans Bengali', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      padding: 14px 12px 64px;
+    }
+
+    .container {
+      max-width: 1260px;
+      margin: 0 auto;
+    }
+
+    /* Top Pill Navigation */
+    .top-nav {
+      background: var(--surface);
+      border-radius: 18px;
+      padding: 8px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      margin-bottom: 18px;
+      position: sticky;
+      top: 10px;
+      z-index: 100;
+    }
+
+    .nav-btn {
+      flex: 1;
+      min-width: 175px;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.96rem;
+      font-weight: 600;
+      padding: 11px 14px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      text-align: center;
+    }
+
+    .nav-btn:hover {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .nav-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.28);
+    }
+
+    .tab-section {
+      display: none;
+      animation: fadeIn 0.22s ease;
+    }
+
+    .tab-section.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Banner & Cards */
+    .summary-banner {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--primary);
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+
+    .summary-banner h1 {
+      font-size: 1.38rem;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .summary-banner p {
+      color: var(--text-muted);
+      font-size: 0.96rem;
+      margin-bottom: 14px;
+    }
+
+    .banner-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Buttons */
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 9px 16px;
+      border-radius: 10px;
+      border: 1.5px solid var(--primary);
+      background: #ffffff;
+      color: var(--primary);
+      font-family: inherit;
+      font-size: 0.94rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-outline:hover {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      border: none;
+      background: var(--primary);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 0.94rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+    }
+
+    .btn-success {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 16px;
+      border-radius: 10px;
+      border: 1.5px solid var(--success);
+      background: #f0fdf4;
+      color: var(--success);
+      font-family: inherit;
+      font-size: 0.93rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-success.known {
+      background: var(--success);
+      color: #ffffff;
+    }
+
+    .btn-danger {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 15px;
+      border-radius: 10px;
+      border: none;
+      background: var(--danger);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 0.2s;
+    }
+
+    .btn-danger:hover {
+      opacity: 0.9;
+    }
+
+    /* Filter Bar */
+    .filter-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+
+    .search-wrap {
+      flex: 1;
+      min-width: 230px;
+      position: relative;
+    }
+
+    .search-wrap span {
+      position: absolute;
+      left: 13px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 1rem;
+      pointer-events: none;
+    }
+
+    .search-input, .select-input {
+      width: 100%;
+      font-family: inherit;
+      font-size: 0.95rem;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .search-input {
+      padding-left: 38px;
+    }
+
+    .search-input:focus, .select-input:focus {
+      border-color: var(--primary);
+      background: #ffffff;
+    }
+
+    .select-wrap {
+      min-width: 230px;
+    }
+
+    /* Notes Grid */
+    .notes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(540px, 1fr));
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    .note-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 22px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .note-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .note-title {
+      font-size: 1.24rem;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.35;
+    }
+
+    .badge {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 8px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .badge-hot {
+      background: var(--warning-bg);
+      color: var(--warning);
+    }
+
+    .badge-imp {
+      background: #e0f2fe;
+      color: #0369a1;
+    }
+
+    .bcs-highlight {
+      background: #fef9c3;
+      border: 1px solid #fde047;
+      color: #854d0e;
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .note-body {
+      flex: 1;
+      font-size: 0.94rem;
+      color: #1e293b;
+    }
+
+    .note-body p {
+      margin-bottom: 10px;
+    }
+
+    .note-section-title {
+      font-weight: 700;
+      color: #0f172a;
+      margin: 14px 0 7px;
+      font-size: 0.98rem;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .note-list {
+      list-style: disc;
+      padding-left: 20px;
+      margin-bottom: 10px;
+    }
+
+    .note-list li {
+      margin-bottom: 5px;
+    }
+
+    .callout-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 13px 15px;
+      margin: 12px 0;
+    }
+
+    .callout-title {
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 6px;
+      font-size: 0.98rem;
+    }
+
+    .two-col-sub {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin: 12px 0;
+    }
+
+    .sub-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 0.9rem;
+    }
+
+    .sub-card h4 {
+      color: var(--primary);
+      font-size: 0.96rem;
+      margin-bottom: 6px;
+      border-bottom: 1px dashed var(--border);
+      padding-bottom: 4px;
+    }
+
+    /* Tables */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 10px 0 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.91rem;
+      background: #ffffff;
+    }
+
+    th, td {
+      padding: 9px 12px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: #eff6ff;
+      color: #1e3a8a;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    tbody tr:hover {
+      background: #f8fafc;
+    }
+
+    .note-footer {
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .note-footer .btn-outline {
+      width: 100%;
+    }
+
+    /* Tab 2: Comparative Charts */
+    .charts-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .chart-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 20px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    .chart-card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .chart-card-head h2 {
+      font-size: 1.15rem;
+      color: var(--primary);
+    }
+
+    /* Tab 3: Flashcards */
+    .flashcard-controls {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .fc-stage {
+      max-width: 700px;
+      margin: 0 auto 22px;
+      perspective: 1200px;
+    }
+
+    .fc-card {
+      width: 100%;
+      min-height: 300px;
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 0.52s cubic-bezier(0.22, 1, 0.36, 1);
+      cursor: pointer;
+    }
+
+    .fc-card.flipped {
+      transform: rotateY(180deg);
+    }
+
+    .fc-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      background: var(--surface);
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
+      padding: 32px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .fc-back {
+      transform: rotateY(180deg);
+      background: linear-gradient(135deg, #eff6ff 0%, #ffffff 100%);
+      border-color: #bfdbfe;
+    }
+
+    .fc-tag {
+      position: absolute;
+      top: 16px;
+      left: 18px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      background: var(--primary-soft);
+      color: var(--primary);
+      padding: 4px 10px;
+      border-radius: 8px;
+    }
+
+    .fc-hint {
+      position: absolute;
+      bottom: 14px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .fc-q {
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .fc-a {
+      font-size: 1.24rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 10px;
+    }
+
+    .fc-exp {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      max-width: 580px;
+    }
+
+    .fc-nav {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Tab 4: MCQ Engine */
+    .stats-bar {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .stat-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .stat-pill {
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      border: 1.5px solid var(--border);
+      background: #f8fafc;
+      color: var(--text);
+    }
+
+    .stat-pill.correct {
+      border-color: var(--success);
+      color: var(--success);
+      background: #f0fdf4;
+    }
+
+    .stat-pill.wrong {
+      border-color: var(--danger);
+      color: var(--danger);
+      background: #fef2f2;
+    }
+
+    .stat-pill.score {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .stats-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .bookmark-toggle {
+      padding: 8px 14px;
+      border-radius: 10px;
+      border: 1.5px solid var(--primary);
+      background: #ffffff;
+      color: var(--primary);
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .bookmark-toggle.active {
+      background: var(--warning-bg);
+      border-color: var(--warning);
+      color: #b45309;
+    }
+
+    .checkbox-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.93rem;
+      font-weight: 600;
+      color: var(--text);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .checkbox-label input {
+      width: 17px;
+      height: 17px;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    .mcq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .mcq-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    .mcq-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 13px;
+    }
+
+    .mcq-q-text {
+      font-size: 1.04rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .mcq-source {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      background: #f1f5f9;
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-left: 6px;
+    }
+
+    .star-btn {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      width: 36px;
+      height: 36px;
+      font-size: 1.15rem;
+      cursor: pointer;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s;
+      color: #94a3b8;
+    }
+
+    .star-btn.bookmarked {
+      background: var(--warning-bg);
+      border-color: #fcd34d;
+      color: #d97706;
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .opt-btn {
+      text-align: left;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 500;
+      padding: 11px 14px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: #f8fafc;
+      color: var(--text);
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .opt-btn:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .opt-btn.selected {
+      border-color: var(--primary);
+      background: #dbeafe;
+      color: var(--primary-dark);
+      font-weight: 600;
+    }
+
+    .opt-btn.correct-ans {
+      border-color: var(--success);
+      background: var(--success-bg);
+      color: #14532d;
+      font-weight: 700;
+    }
+
+    .opt-btn.wrong-ans {
+      border-color: var(--danger);
+      background: var(--danger-bg);
+      color: #7f1d1d;
+      font-weight: 700;
+    }
+
+    .mcq-exp {
+      margin-top: 13px;
+      padding: 11px 14px;
+      border-radius: 10px;
+      background: #f0f9ff;
+      border-left: 4px solid #0284c7;
+      font-size: 0.92rem;
+      color: #0c4a6e;
+      display: none;
+    }
+
+    .mcq-exp.show {
+      display: block;
+    }
+
+    .exam-submit-bar {
+      position: sticky;
+      bottom: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+      border-radius: 14px;
+      padding: 14px 20px;
+      margin-top: 20px;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      z-index: 50;
+    }
+
+    .exam-submit-bar.show {
+      display: flex;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 36px 20px;
+      background: var(--surface);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 820px) {
+      .notes-grid {
+        grid-template-columns: 1fr;
+      }
+      .two-col-sub {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .options-grid {
+        grid-template-columns: 1fr;
+      }
+      .nav-btn {
+        min-width: 140px;
+        font-size: 0.88rem;
+        padding: 9px 10px;
+      }
+      .fc-q {
+        font-size: 1.12rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Top Pill Navigation (4 Tabs) -->
+    <nav class="top-nav" aria-label="প্রধান নেভিগেশন">
+      <button class="nav-btn active" data-tab="notes">📚 বিপ্লব নোটস (সম্পূর্ণ)</button>
+      <button class="nav-btn" data-tab="charts">📊 তুলনামূলক চার্ট ও ছক (৫টি ছক)</button>
+      <button class="nav-btn" data-tab="flashcards">🎴 ফ্ল্যাশকার্ড রিভিশন (৩৫টি)</button>
+      <button class="nav-btn" data-tab="mcq">📝 MCQ প্র্যাকটিস ও পরীক্ষা (১০৩টি)</button>
+    </nav>
+
+    <!-- ========================================== -->
+    <!-- TAB 1: বিপ্লব নোটস (সম্পূর্ণ ৮টি কার্ড)     -->
+    <!-- ========================================== -->
+    <section id="tab-notes" class="tab-section active">
+      <div class="summary-banner">
+        <h1>বৈশ্বিক ইতিহাস: প্রধান বিপ্লবসমূহ (১ম অধ্যায় — সম্পূর্ণ)</h1>
+        <p>
+          বিসিএস, ব্যাংক ও সকল সরকারি চাকরির পরীক্ষার জন্য Basic View আন্তর্জাতিক বিষয়াবলির ১ম অধ্যায়ের (পৃষ্ঠা ২৯–৩৮) প্রতিটি লাইন, বক্স, গ্রন্থ, উক্তি, তুলনামূলক ছক এবং বিগত সালের ১০৩টি MCQ ব্যাখ্যাসহ একসাথে সাজানো হয়েছে।
+        </p>
+        <div class="banner-actions">
+          <button class="btn-primary" id="jump-all-mcq">📝 সকল ১০৩টি MCQ প্র্যাকটিস করুন →</button>
+          <button class="btn-outline" id="jump-charts">📊 ৫টি তুলনামূলক ছক দেখুন →</button>
+        </div>
+      </div>
+
+      <div class="filter-card">
+        <div class="search-wrap">
+          <span>🔍</span>
+          <input type="text" id="note-search" class="search-input" placeholder="নোটের যেকোনো তথ্য খুঁজুন (যেমন: অগাস্তে ব্যাংকি, গিলোটিন, ইসক্রা, বুয়াজিজি, সিমন বলিভার, 5IR)..." />
+        </div>
+        <div class="select-wrap">
+          <select id="note-category" class="select-input">
+            <option value="all">সকল বিপ্লব নোট (৮টি কার্ড)</option>
+            <option value="industrial">১. শিল্পবিপ্লব (Industrial Revolution)</option>
+            <option value="french">২. ফরাসি বিপ্লব (French Revolution)</option>
+            <option value="russian">৩. রুশ বিপ্লব (October Revolution)</option>
+            <option value="chinese">৪. চীনের বিপ্লব (Chinese Revolution)</option>
+            <option value="arab">৫. গণতান্ত্রিক আরব বসন্ত (Arab Spring)</option>
+            <option value="bolivarian">৬. বলিভারিয়ান বিপ্লব ও সিমন বলিভার</option>
+            <option value="color">৭. ইরানি, ইন্তিফাদা ও রঙিন বিপ্লবসমূহ</option>
+            <option value="green">৮. সবুজ বিপ্লব (Green Revolution)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="notes-grid" id="notes-grid"></div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TAB 2: তুলনামূলক চার্ট ও ছক (৫টি ছক)       -->
+    <!-- ========================================== -->
+    <section id="tab-charts" class="tab-section">
+      <div class="summary-banner">
+        <h1>তুলনামূলক চার্ট ও ছকসমূহ (পৃষ্ঠা ৩৬–৩৭)</h1>
+        <p>পরীক্ষার আগে দ্রুত রিভিশনের জন্য বিশ্ব ইতিহাসের গুরুত্বপূর্ণ বিপ্লব, শেষ রাজা/স্বৈরশাসক, আলোচিত নেতা, দীর্ঘমেয়াদি শাসক এবং সিমন বলিভারের জীবনী—মোট ৫টি পূর্ণাঙ্গ ছক।</p>
+      </div>
+
+      <div class="filter-card">
+        <div class="search-wrap">
+          <span>🔍</span>
+          <input type="text" id="chart-search" class="search-input" placeholder="৫টি ছকের যেকোনো নাম, দেশ বা সাল লিখে ফিল্টার করুন (যেমন: বাতিস্তা, গাদ্দাফি, কিউবা, বর্ষা, বলিভার)..." />
+        </div>
+      </div>
+
+      <div class="charts-stack" id="charts-container"></div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TAB 3: ফ্ল্যাশকার্ড রিভিশন (৩৫টি)          -->
+    <!-- ========================================== -->
+    <section id="tab-flashcards" class="tab-section">
+      <div class="flashcard-controls">
+        <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+          <select id="fc-topic" class="select-input" style="width:auto; min-width:220px;">
+            <option value="all">সকল টপিক (৩৫টি কার্ড)</option>
+            <option value="industrial">শিল্পবিপ্লব</option>
+            <option value="french">ফরাসি বিপ্লব</option>
+            <option value="russian">রুশ বিপ্লব</option>
+            <option value="chinese">চীনের বিপ্লব</option>
+            <option value="arab">আরব বসন্ত</option>
+            <option value="others">বলিভারিয়ান, ইরানি, ইন্তিফাদা, রঙিন ও সবুজ বিপ্লব</option>
+          </select>
+          <span class="stat-pill" id="fc-counter">১ / ৩৫</span>
+          <span class="stat-pill correct">জানা আছে: <span id="fc-known-count">০</span></span>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="btn-outline" id="fc-shuffle">🔀 এলোমেলো</button>
+        </div>
+      </div>
+
+      <div class="fc-stage">
+        <div class="fc-card" id="fc-card" title="উত্তর দেখতে ক্লিক করুন বা Space চাপুন">
+          <div class="fc-face fc-front">
+            <span class="fc-tag" id="fc-tag">টপিক</span>
+            <div class="fc-q" id="fc-q">লোড হচ্ছে...</div>
+            <div class="fc-hint">👆 উত্তর দেখতে কার্ডে ক্লিক করুন (কীবোর্ড: Space / ← →)</div>
+          </div>
+          <div class="fc-face fc-back">
+            <span class="fc-tag" id="fc-tag-back">উত্তর</span>
+            <div class="fc-a" id="fc-a">উত্তর</div>
+            <div class="fc-exp" id="fc-exp">ব্যাখ্যা</div>
+            <div class="fc-hint">👆 প্রশ্নে ফিরে যেতে ক্লিক করুন</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fc-nav">
+        <button class="btn-outline" id="fc-prev">⬅️ পূর্ববর্তী</button>
+        <button class="btn-primary" id="fc-flip-btn">🔄 উল্টে দেখুন</button>
+        <button class="btn-success" id="fc-known-btn">✅ জানা আছে</button>
+        <button class="btn-outline" id="fc-next">পরবর্তী ➡️</button>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TAB 4: MCQ প্র্যাকটিস ও পরীক্ষা (১০৩টি)     -->
+    <!-- ========================================== -->
+    <section id="tab-mcq" class="tab-section">
+      <div class="stats-bar">
+        <div class="stat-pills">
+          <span class="stat-pill">মোট প্রশ্ন: <span id="stat-total">১০৩</span></span>
+          <span class="stat-pill correct">সঠিক: <span id="stat-correct">০</span></span>
+          <span class="stat-pill wrong">ভুল: <span id="stat-wrong">০</span></span>
+          <span class="stat-pill score">প্রাপ্ত নম্বর: <span id="stat-score">০</span></span>
+        </div>
+        <div class="stats-actions">
+          <select id="mcq-mode" class="select-input" style="width:auto; min-width:225px;">
+            <option value="practice">📖 প্র্যাকটিস মোড (তাৎক্ষণিক উত্তর)</option>
+            <option value="exam">⏱️ পরীক্ষা মোড (শেষে ফলাফল)</option>
+          </select>
+          <button class="bookmark-toggle" id="bookmark-filter-btn">⭐ বুকমার্ক (<span id="bookmark-count">০</span>)</button>
+          <button class="btn-danger" id="mcq-reset-btn">🔄 রিসেট</button>
+        </div>
+      </div>
+
+      <div class="filter-card">
+        <div class="select-wrap" style="min-width:270px;">
+          <select id="mcq-topic" class="select-input">
+            <option value="all">📚 সব প্রশ্ন (১০৩টি)</option>
+            <option value="industrial">১. শিল্পবিপ্লব (১৫টি)</option>
+            <option value="french">২. ফরাসি বিপ্লব (৩৮টি)</option>
+            <option value="russian">৩. রুশ বিপ্লব (১২টি)</option>
+            <option value="chinese">৪. চীনের বিপ্লব (১২টি)</option>
+            <option value="arab">৫. আরব বসন্ত (৬টি)</option>
+            <option value="others">৬. ইন্তিফাদা, রঙিন ও সবুজ বিপ্লব (২০টি)</option>
+          </select>
+        </div>
+        <div class="search-wrap" style="min-width:200px;">
+          <span>🔍</span>
+          <input type="text" id="mcq-search" class="search-input" placeholder="প্রশ্ন, অপশন বা ব্যাখ্যা খুঁজুন..." />
+        </div>
+        <label class="checkbox-label">
+          <input type="checkbox" id="mcq-shuffle" /> এলোমেলো (Shuffle)
+        </label>
+        <label class="checkbox-label">
+          <input type="checkbox" id="mcq-negative" /> নেগেটিভ মার্কিং (-০.৫)
+        </label>
+      </div>
+
+      <div class="mcq-list" id="mcq-list"></div>
+
+      <div class="exam-submit-bar" id="exam-submit-bar">
+        <div style="font-weight:600; color:var(--text);">
+          ⏱️ পরীক্ষা মোড চালু আছে — সব প্রশ্নের উত্তর নির্বাচন করে জমা দিন।
+        </div>
+        <button class="btn-primary" id="exam-submit-btn">✅ পরীক্ষা জমা দিন ও ফলাফল দেখুন</button>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. ALL 8 COMPLETE NOTE CARDS (ZERO OMISSIONS)
+    // =========================================================================
+    const notesData = [
+      {
+        id: 'industrial',
+        mcqTopic: 'industrial',
+        mcqCount: 15,
+        title: '১. শিল্পবিপ্লব (Industrial Revolution)',
+        badge: '★★★ হট',
+        badgeClass: 'badge-hot',
+        html: `
+          <div class="note-section-title">📌 সূচনা ও মূল চালিকাশক্তি</div>
+          <ul class="note-list">
+            <li><strong>সূত্রপাত:</strong> ইংল্যান্ডে।</li>
+            <li><strong>‘শিল্পবিপ্লব’ শব্দটি প্রথম ব্যবহার করেন:</strong> ফরাসি সমাজবিদ ও দার্শনিক <strong>অগাস্তে ব্যাংকি (১৮৩৭)</strong>।</li>
+            <li><strong>মূল চালিকাশক্তি ৪টি:</strong> বস্ত্র, লোহা, বাষ্পীয় শক্তি ও সস্তা শ্রমশক্তি।</li>
+          </ul>
+
+          <div class="note-section-title">📊 ৪টি পর্যায়ে শিল্পবিপ্লব</div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>প্রথম শিল্পবিপ্লব</th>
+                  <th>দ্বিতীয় শিল্পবিপ্লব</th>
+                  <th>তৃতীয় শিল্পবিপ্লব</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>সময়কাল:</strong> ১৭৫০–১৮৫০<br><strong>উদ্ভব হয়:</strong> পুঁজিবাদের<br><strong>আবিষ্কার হয়:</strong> বাষ্পীয় ইঞ্জিন (১৭৬৪), কয়লা খনি ও ইস্পাতের</td>
+                  <td><strong>সময়কাল:</strong> ১৮৭০ থেকে ১৯১৪<br><strong>আবিষ্কার:</strong> বিদ্যুৎ</td>
+                  <td><strong>সময়কাল:</strong> ১৯৬০–১৯৯০<br><strong>আবিষ্কার:</strong> ট্রানজিস্টর ও ইন্টারনেট<br><strong>অন্য নাম:</strong> কম্পিউটার বিপ্লব</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="callout-box">
+            <div class="callout-title">🚀 চতুর্থ শিল্প বিপ্লব (4IR) [***]</div>
+            <ul class="note-list" style="margin-bottom:0;">
+              <li><strong>শব্দটির প্রথম ব্যবহার করেন:</strong> বিশ্ব অর্থনৈতিক ফোরামের (WEF) প্রতিষ্ঠাতা ও নির্বাহী <strong>ক্লাউস শোয়াব (Schwab)</strong> ২০১৬ সালে <em>‘Foreign Affairs’</em> আর্টিকেলে এবং <em>‘The Fourth Industrial Revolution’</em> গ্রন্থে।</li>
+              <li><strong>বিষয়বস্তু:</strong> ডিজিটাল প্রযুক্তির উদ্ভাবনের ফলে ‘উৎপাদন ব্যবস্থার আধুনিকায়ন’।</li>
+              <li><strong>অপর নাম:</strong> ডিজিটাল বিপ্লব।</li>
+              <li><strong>উদাহরণ:</strong> স্মার্ট ফোন, ন্যানো-টেকনোলজি, কোয়ান্টাম কম্পিউটিং, বায়োটেকনোলজি, ইন্টারনেট অব থিংকস (IoT), ডিসেন্ট্রালাইজড কনসেনসাস, ফিফথ-জেনারেশন ওয়্যারলেস টেকনোলজি, ৫জি।</li>
+            </ul>
+          </div>
+
+          <div class="callout-box" style="border-left-color:#16a34a;">
+            <div class="callout-title" style="color:#15803d;">🌐 পঞ্চম শিল্প বিপ্লব (5IR) [২০২০–বর্তমান] [***]</div>
+            <ul class="note-list" style="margin-bottom:0;">
+              <li><strong>ধারণা:</strong> যেখানে প্রযুক্তি এবং মানুষের সহযোগিতা আরও ঘনিষ্ঠভাবে কাজ করবে।</li>
+              <li><strong>মূল লক্ষ্য:</strong> মানবকেন্দ্রিক প্রযুক্তি, কৃত্রিম বুদ্ধিমত্তা, রোবটিক্স, জেনেটিক ইঞ্জিনিয়ারিং এবং টেকসই উন্নয়ন।</li>
+              <li><strong>মূল বৈশিষ্ট্য:</strong> মানুষ এবং মেশিনের মধ্যে সহযোগিতা।</li>
+              <li><strong>মূলমন্ত্র:</strong> Tech for Humanity।</li>
+              <li><strong>৩টি স্তম্ভ:</strong> Human-centric, Resilience, Sustainability।</li>
+            </ul>
+          </div>
+        `
+      },
+      {
+        id: 'french',
+        mcqTopic: 'french',
+        mcqCount: 38,
+        title: '২. ফরাসি বিপ্লব (French Revolution)',
+        badge: '★★★ হট',
+        badgeClass: 'badge-hot',
+        html: `
+          <div class="bcs-highlight">⭐ ফরাসি বিপ্লবের ব্যাকগ্রাউন্ড থেকে ৫টি বিসিএসে ৫টি প্রশ্ন এসেছে। আন্তর্জাতিক রাজনীতির জন্য ফরাসি বিপ্লব অত্যন্ত গুরুত্বপূর্ণ।</div>
+
+          <div class="note-section-title">📜 প্রেক্ষাপট</div>
+          <p>
+            ১৭৭৬ সালে যুক্তরাষ্ট্রের স্বাধীনতা সংগ্রাম শুরু হলে ফরাসি রাজা ষোড়শ লুই যুক্তরাষ্ট্রকে সমর্থন করে। ফলে ফরাসি কোষাগার শূন্য হয়ে পড়ে। তাই রাজা ধনীদের কাছ থেকে ঋণ নেয় এবং উচ্চ কর আরোপ করে। ধনীরা এর বিনিময়ে রাজ্যের অংশ দাবি করে। রাজা দিতে অস্বীকৃতি জানালে ধনীরা গরিবদের নিয়ে <strong>১৭৮৯ সালের ১৪ জুলাই</strong> প্যারিসে অবস্থিত <strong>বাস্তিল দুর্গের</strong> (তৎকালীন কারাগার, বর্তমানে জাদুঘর) পতন ঘটায় এবং বিপ্লবের সূত্রপাত ঘটে। ধনীদের বিপ্লব হওয়ায় এই বিপ্লবের অপর নাম <strong>বুর্জোয়া বিপ্লব বা Elite Revolution</strong>। ১৭৯৯ সালে নেপোলিয়ন ৩০ বছর বয়সে ফ্রান্সের ক্ষমতা গ্রহণ করলে বিপ্লবের সমাপ্তি ঘটে।
+          </p>
+
+          <div class="note-section-title">📌 মূল তথ্যসমূহ</div>
+          <ul class="note-list">
+            <li><strong>সময়কাল:</strong> ১৭৮৯–১৭৯৯</li>
+            <li><strong>তাত্ত্বিক পথিকৃৎ:</strong> ফরাসি দার্শনিক জ্যাঁ জ্যাক রুশো ও ভলতেয়ার</li>
+            <li><strong>বিপ্লবের নেতা:</strong> রোবসপিয়র [জ্যাকোবিন ক্লাবের সদস্য ছিলেন]</li>
+            <li><strong>জ্যাকোবিন ক্লাব (Jacobin Club):</strong> ১৭৮৯ সালে ভার্সাইতে প্রতিষ্ঠিত হয়। এটি একটি রাজনৈতিক সভ্য গোষ্ঠী। এটি রাজতন্ত্রের বিরুদ্ধে গঠিত হয়েছিল।</li>
+            <li><strong>বিপ্লবের শিশু বলা হয়:</strong> নেপোলিয়নকে</li>
+            <li><strong>স্লোগান:</strong> “স্বাধীনতা, সাম্য ও ভ্রাতৃত্ব [Liberty, Equality and Fraternity]” (রচয়িতা: জ্যাঁ জ্যাক রুশো)</li>
+            <li><strong>পতন হয়:</strong> রাজা ষোড়শ লুইয়ের; ষোড়শ লুইকে <strong>‘গিলোটিনে’</strong> শিরোচ্ছেদ করা হয় <strong>২১ জানুয়ারি, ১৭৯৩ সালে</strong></li>
+            <li><strong>ফলাফল:</strong> ফ্রান্সে সামন্তবাদের অবসান, পুঁজিবাদের যাত্রা শুরু হয় এবং ফ্রান্স প্রজাতন্ত্র হয়</li>
+            <li><strong>সমাপ্তি:</strong> ১৭৯৯ সালে নেপোলিয়নের ক্ষমতা গ্রহণের মাধ্যমে</li>
+            <li><strong>বিপ্লবের স্মৃতি বহন করে:</strong> আইফেল টাওয়ার (১৮৮৯) [ফরাসি বিপ্লবের শতবর্ষে নির্মিত]</li>
+          </ul>
+
+          <div class="callout-box">
+            <div class="callout-title">👑 নেপোলিয়ন বোনাপার্ট (Napoleon Bonaparte) [***]</div>
+            <ul class="note-list" style="margin-bottom:0;">
+              <li>ফ্রান্সের সাবেক জেনারেল ও সম্রাট নেপোলিয়ন <strong>১৭৬৯ সালে</strong> ফ্রান্সের মালিকানার ভূমধ্যসাগরের <strong>কর্সিকা দ্বীপে</strong> জন্মগ্রহণ করেন।</li>
+              <li>তিনি সুইস কনফেডারেশনের মধ্যস্থতাকারী এবং ‘কনফেডারেশন অব রাইন’-এর রক্ষকও ছিলেন।</li>
+              <li>১৭৯৯ সালে ফ্রান্সের ক্ষমতা গ্রহণ করলেও <strong>১৮০৪ সালে</strong> নিজেকে সম্রাট বলে দাবি করেন। তিনি ১৮০৫ থেকে ১৮১৪ পর্যন্ত এবং ১৮১৫ সালে দ্বিতীয় মেয়াদে ফরাসি সম্রাট হন।</li>
+              <li>১৮১৫ সালের ২০ মার্চ থেকে ০৮ জুলাই পর্যন্ত ইতিহাসের বিখ্যাত <strong>Hundred Days</strong> নামক অভিযান পরিচালনা করেন।</li>
+              <li>ইতালিতে <strong>‘লিটল কর্পোরাল’</strong> খেতাবে ভূষিত হন।</li>
+              <li>১৮১৪ সালে ভূমধ্যসাগরের <strong>সেন্ট এলবা দ্বীপে</strong> নির্বাসনে পাঠানো হয়; ১৮১৫ সালের ২০ মার্চ প্যারিসে প্রবেশ করে সিংহাসন দখল করেন। ১৮১৫ সালের ২০ মার্চ থেকে ২৯ জুন পর্যন্ত মোট একশ দিন ক্ষমতায় ছিলেন—যা <strong>একশ দিবসের রাজত্ব (Regime of Hundred days)</strong> নামে পরিচিত।</li>
+              <li>পরে ১৮১৫ সালে <strong>‘ওয়াটার লু’</strong> যুদ্ধে ইংল্যান্ডের ডিউক অব ওয়েলিংটন আর্থার ওয়েলেসলির কাছে পরাজিত হলে ব্রিটিশ মালিকানার আটলান্টিকের দ্বীপ <strong>‘সেন্ট হেলেনায়’</strong> নির্বাসিত হন এবং সেখানেই <strong>১৮২১ সালে</strong> মারা যান।</li>
+              <li><strong>উক্তি:</strong> <em>“Give me a good mother, I will give you a good nation.”</em></li>
+            </ul>
+          </div>
+
+          <div class="note-section-title">📚 বিপ্লবসংশ্লিষ্ট গ্রন্থসমূহ (৫টি)</div>
+          <ul class="note-list">
+            <li>১. <strong>জ্যাঁ জ্যাক রুশো</strong> — <em>The Social Contract</em></li>
+            <li>২. <strong>চার্লস ডিকেন্স</strong> — <em>A Tale of Two Cities</em> [এই উপন্যাসে ২টি শহরের নাম উল্লেখ আছে: London ও Paris]</li>
+            <li>৩. <strong>মন্তেস্কু</strong> — <em>The Spirit of Laws</em></li>
+            <li>৪. <strong>জনাথন ইসরাইল</strong> — <em>Revolutionary Ideas</em></li>
+            <li>৫. <strong>পিটার এমসিফি</strong> — <em>Liberty or Death</em></li>
+          </ul>
+
+          <div class="two-col-sub">
+            <div class="sub-card">
+              <h4>🗼 আইফেল টাওয়ার (Eiffel Tower)</h4>
+              <ul class="note-list" style="margin-bottom:0;">
+                <li><strong>পরিচয়:</strong> ফ্রান্সের সংস্কৃতির প্রতীক</li>
+                <li><strong>অবস্থান:</strong> প্যারিস, ফ্রান্স</li>
+                <li><strong>অর্থায়ন করে:</strong> যুক্তরাষ্ট্র</li>
+                <li><strong>স্থাপিত হয়:</strong> ১৮৮৯ সালে [ফরাসি বিপ্লবের শতবর্ষ উদযাপন উপলক্ষ্যে]</li>
+                <li><strong>নকশাকারী:</strong> গুস্তাভ আইফেল [Gustave Eiffel]</li>
+              </ul>
+            </div>
+            <div class="sub-card">
+              <h4>🗽 স্ট্যাচু অব লিবার্টি (Statue of Liberty) [**]</h4>
+              <ul class="note-list" style="margin-bottom:0;">
+                <li><strong>পরিচয়:</strong> যুক্তরাষ্ট্রের স্বাধীনতার প্রতীক</li>
+                <li><strong>অবস্থান:</strong> নিউইয়র্কের লিবার্টি দ্বীপে</li>
+                <li><strong>প্রদান করে:</strong> ফ্রান্স (১৮৮৬ সালে, মার্কিন স্বাধীনতার শতবর্ষ উদযাপন উপলক্ষ্যে)</li>
+                <li><strong>স্থপতি:</strong> ফ্রেড্রিক বারথোল্ডি এবং গুস্তাভ আইফেল</li>
+                <li><strong>নকশা:</strong> রোমান স্বাধীনতার দেবীর ডান হাতে স্বাধীনতার লাইট এবং বাম হাতে রোমান সংখ্যায় ৪ জুলাই, ১৭৭৬ লেখা, যাকে বলা হয় <strong>Tabula Ansata</strong>।</li>
+              </ul>
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 'russian',
+        mcqTopic: 'russian',
+        mcqCount: 12,
+        title: '৩. রুশ বিপ্লব (October Revolution)',
+        badge: '★★★ হট',
+        badgeClass: 'badge-hot',
+        html: `
+          <div class="bcs-highlight">⭐ রুশ বিপ্লবের ব্যাকগ্রাউন্ড থেকে ২টি বিসিএসে ৩টি প্রশ্ন এসেছে।</div>
+
+          <ul class="note-list">
+            <li><strong>সময়কাল:</strong> জুলিয়ান ক্যালেন্ডারে <strong>২৫ অক্টোবর ১৯১৭</strong> এবং গ্রেগরিয়ান ক্যালেন্ডারে <strong>৭ নভেম্বর ১৯১৭</strong>।</li>
+            <li><strong>বিপ্লবকারী দলের নাম:</strong> বলশেভিক [এর অর্থ সংখ্যাগরিষ্ঠ] (মেনশেভিক = সংখ্যালঘিষ্ঠ)।</li>
+            <li><strong>সরকারের পক্ষে থাকে:</strong> কেরনস্কির দল।</li>
+            <li><strong>অপর নাম:</strong> পৃথিবীর প্রথম সমাজতান্ত্রিক বিপ্লব / অক্টোবর বিপ্লব / বলশেভিক বিপ্লব / ১০ দিনের বিপ্লব।</li>
+            <li><strong>স্থায়িত্বকাল:</strong> ১০ দিন।</li>
+            <li><strong>বিপ্লবের জনক:</strong> ভ্লাদিমির লেনিন (বিপ্লবে যোগ দেন সুইজারল্যান্ড থেকে এসে)।</li>
+            <li><strong>বিপ্লবের সাথে জড়িত জাহাজ:</strong> অরোরা ও ব্যাটলশিপ পটেমকিন।</li>
+            <li><strong>১৯১৭ সালের ২টি বিপ্লব ও Bloody Sunday:</strong> ১৯১৭ সালে বিপ্লব হয় ২টি [মার্চ ও নভেম্বর; জুলিয়ান ক্যালেন্ডারে ফেব্রুয়ারি ও অক্টোবর]। প্রথম বিপ্লবে জার দ্বিতীয় নিকোলাস ও দ্বিতীয় বিপ্লবে কেরনস্কি সরকারের পতন হয়। প্রথম বিপ্লবটি Bloody Sunday নামে পরিচিত। ১৯০৫ সালে রুশ বিপ্লব হয় যা প্রথম রুশ বিপ্লব নামে পরিচিত। Red Sunday বা Bloody Sunday হলো ২২ জানুয়ারি, ১৯০৫ সালে রবিবার সেন্ট পিটার্সবার্গে শ্রমিকদের মিছিলে জার সরকার নির্বিচারে গুলি চালায়।</li>
+            <li><strong>বিপ্লবের কেন্দ্র:</strong> পেট্রোগ্রাড (বর্তমান সেন্ট পিটার্সবার্গ)।</li>
+            <li><strong>সরকার পক্ষ:</strong> ইম্পেরিয়াল সরকার (জার দ্বিতীয় নিকোলাস) ও প্রভিশনাল সরকার (আলেকজান্ডার কেরনস্কি)।</li>
+            <li><strong>বিপ্লবীদের পক্ষ:</strong> বলশেভিকস (লেনিন), পেট্রোগ্রাড সোভিয়েটস (লিওন ট্রটস্কি) ও লেফটিস্ট সোস্যালিস্টস্ (লেভ ক্যামিনেভ)।</li>
+            <li><strong>সরকারের বাহিনীর নাম:</strong> ইম্পেরিয়াল রাশিয়ান আর্মি।</li>
+            <li><strong>বিপ্লবীদের বাহিনীর নাম:</strong> রেড গার্ডস।</li>
+            <li><strong>ফলাফল:</strong> বলশেভিকদের বিজয়, জার সাম্রাজ্যের পতন, সোভিয়েত ইউনিয়নের গঠন (১৯২২)।</li>
+          </ul>
+
+          <div class="callout-box">
+            <div class="callout-title">🚩 ভ্লাদিমির ইলিচ লেনিন [***]</div>
+            <ul class="note-list" style="margin-bottom:0;">
+              <li><strong>পরিচয়:</strong> রুশ কমিউনিস্ট পার্টি ও সোভিয়েত ইউনিয়নের প্রতিষ্ঠাতা।</li>
+              <li><strong>উত্তরসূরী ছিলেন:</strong> মার্কস ও এঙ্গেলসের মতবাদের।</li>
+              <li><strong>বিদেশ থেকে প্রকাশিত তাঁর পত্রিকার নাম:</strong> ইসক্রা।</li>
+              <li><strong>বলশেভিক পার্টির প্রতিষ্ঠা:</strong> ১৯০৩।</li>
+              <li>লেনিনের মরদেহ <strong>১৯২৪ সাল</strong> থেকে মস্কোর রেড স্কোয়ারের একটি সমাধি সৌধে মমিকৃত অবস্থায় আছে।</li>
+              <li><strong>বিখ্যাত গ্রন্থ:</strong> <em>‘Imperialism: The Highest Stage of Capitalism’ (1917)</em>, <em>‘Materialism and Empirio Criticism’</em>, <em>‘Philosophical Notebook’</em> (মার্কসের ‘ডাস ক্যাপিটাল’ গ্রন্থের সমালোচনা), <em>‘State and Revolution’</em>।</li>
+              <li><strong>উক্তি:</strong> সাম্রাজ্যবাদ পুঁজিবাদের সর্বোচ্চ স্তর।</li>
+            </ul>
+          </div>
+        `
+      },
+      {
+        id: 'chinese',
+        mcqTopic: 'chinese',
+        mcqCount: 12,
+        title: '৪. চীনের বিপ্লব (Chinese Revolution)',
+        badge: '★★ গুরুত্বপূর্ণ',
+        badgeClass: 'badge-imp',
+        html: `
+          <div class="note-section-title">১. চীনা জাতীয়তাবাদী বিপ্লব (Chinese Nationalist / Xinhai Revolution)</div>
+          <ul class="note-list">
+            <li><strong>সংঘটিত হয়:</strong> ১৯১১–১৯১২</li>
+            <li><strong>অপর নাম:</strong> চীনা বিপ্লব / চীনের জাতীয়তাবাদী বিপ্লব / চীনের প্রজাতান্ত্রিক বিপ্লব / সিনহাই বিপ্লব</li>
+            <li><strong>নেতা:</strong> সান ইয়াৎ সিন [প্রজাতান্ত্রিক চীনের প্রথম প্রেসিডেন্ট]</li>
+            <li><strong>পতন হয়:</strong> কিং (Qing) সাম্রাজ্যের রাজা পুইয়ের (Pu Yi); কিং সাম্রাজ্যের অপর নাম মাঞ্চু রাজবংশ</li>
+            <li><strong>ফলাফল:</strong> প্রজাতান্ত্রিক চীনের (Republic of China) যাত্রা</li>
+          </ul>
+
+          <div class="two-col-sub">
+            <div class="sub-card">
+              <h4>২. সমাজতান্ত্রিক বিপ্লব (Chinese Communist Revolution)</h4>
+              <ul class="note-list" style="margin-bottom:0;">
+                <li><strong>সংঘটিত হয়:</strong> ১ অক্টোবর, ১৯৪৯</li>
+                <li><strong>নেতা:</strong> কমিউনিস্ট পার্টি অব চায়নার নেতা মাও সে তুং</li>
+                <li><strong>পতন হয়:</strong> কুওমিংটাং দলের নেতা চিয়াং কাইশেকের</li>
+                <li><strong>ফলাফল:</strong> পুঁজিবাদী শাসন ব্যবস্থার অবসান এবং সমাজতান্ত্রিক শাসনব্যবস্থা চালু</li>
+                <li><strong>গণপ্রজাতন্ত্রী চীনের প্রথম চেয়ারম্যান:</strong> মাও সে তুং</li>
+              </ul>
+            </div>
+            <div class="sub-card">
+              <h4>৩. সাংস্কৃতিক বিপ্লব (Cultural Revolution)</h4>
+              <ul class="note-list" style="margin-bottom:0;">
+                <li><strong>সংঘটিত হয়:</strong> ১৯৬৬–১৯৭৬</li>
+                <li><strong>লক্ষ্য:</strong> কমিউনিস্ট পার্টি পরিশুদ্ধ [সমাজতন্ত্রের মধ্যে পুঁজিবাদী ধ্যানধারণা পোষণকারীদের দমন]</li>
+                <li><strong>নেতৃত্ব দেন:</strong> মাও সে তুং</li>
+                <li><strong>অংশ নেয়:</strong> তরুণদের জোট ‘রেডগার্ড’ এবং লিন বিয়াওয়ের নেতৃত্বাধীন পিপলস লিবারেশন আর্মি</li>
+                <li><strong>মাও সে তুংয়ের বই:</strong> <em>‘Bombard The Headquarters - My First Big-Character Poster’</em></li>
+                <li><strong>বহিষ্কার করা হয়:</strong> <em>“How to be a Good Communist”</em> গ্রন্থের লেখক <strong>লিউ শিয়াও কি</strong>-কে।</li>
+              </ul>
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 'arab',
+        mcqTopic: 'arab',
+        mcqCount: 6,
+        title: '৫. গণতান্ত্রিক আরব বসন্ত (Arab Spring)',
+        badge: '★★ গুরুত্বপূর্ণ',
+        badgeClass: 'badge-imp',
+        html: `
+          <div class="bcs-highlight">⭐ আরবের বসন্ত বিপ্লব থেকে ৩টি প্রশ্ন ৪টি বিসিএসে এসেছে।</div>
+
+          <ul class="note-list">
+            <li><strong>সূচনা:</strong> ১৭ ডিসেম্বর, ২০১০।</li>
+            <li><strong>সূত্রপাত:</strong> তিউনিসিয়ার তিউনিশে <strong>মোঃ বুয়াজিজি</strong> নামে ২৬ বছরের এক ফল বিক্রেতা প্রশাসনের দুর্নীতি আর বেকারত্বের জীবনে ক্ষুব্ধ হয়ে নিজের গায়ে কেরোসিন ঢেলে আগুন ধরিয়ে দেয়। এই ঘটনার ২৭ দিনের মাথায় প্রেসিডেন্ট জয়নুল আবেদিন বেন আলির ২৩ বছরের স্বৈরশাসনের অবসানের মাধ্যমে সূচনা হয় আরব বসন্তের।</li>
+            <li><strong>নামকরণ:</strong> তখন মধ্যপ্রাচ্য অঞ্চলে বসন্ত ঋতুর আবির্ভাব ছিল।</li>
+            <li><strong>সিরিয়ায় আরব বসন্ত শেষ হয়:</strong> ৮ ডিসেম্বর, ২০২৪ [বাশার আল আসাদের পতন]।</li>
+            <li><strong>বর্তমানে বসন্ত বিপ্লব নামে গণতান্ত্রিক আন্দোলন চলছে:</strong> মিয়ানমারে।</li>
+          </ul>
+
+          <div class="note-section-title">📊 আরব বসন্তের বিভিন্ন দেশে বিপ্লবের নাম</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>দেশ</th><th>বিপ্লবের নাম</th><th>বিক্ষোভস্থল</th></tr></thead>
+              <tbody>
+                <tr><td>তিউনিসিয়া</td><td>জেসমিন / জুঁই বিপ্লব (২০১১)</td><td>তিউনিশ</td></tr>
+                <tr><td>মিশর</td><td>নীল বিপ্লব (২০১১)</td><td>তাহরির স্কয়ার, কায়রো</td></tr>
+                <tr><td>লিবিয়া</td><td>গ্রিন বিপ্লব (২০১১)</td><td>গ্রিন স্কয়ার, ত্রিপলি</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="note-section-title">📊 আরব বসন্তের ফলে পতন হওয়া ৪ আরব শাসক</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>দেশ</th><th>প্রেসিডেন্ট</th><th>ক্ষমতায় ছিলেন</th></tr></thead>
+              <tbody>
+                <tr><td>তিউনিসিয়া</td><td>জয়নুল আবেদিন বেন আলি</td><td>২৩ বছর</td></tr>
+                <tr><td>মিশর</td><td>হোসনি মোবারক</td><td>৩০ বছর</td></tr>
+                <tr><td>লিবিয়া</td><td>মুয়াম্মার গাদ্দাফি</td><td>৪২ বছর</td></tr>
+                <tr><td>ইয়েমেন</td><td>আলি আব্দুল্লাহ সালেহ</td><td>৩৩ বছর</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="callout-box">
+            <div class="callout-title">🔥 সিরিয়ায় বাশার আল-আসাদ সরকারের পতন (২০২৪)</div>
+            <p style="margin-bottom:0;">
+              ১৯৬৩ সালের ৮ মার্চ সামরিক অভ্যুত্থানের মাধ্যমে সিরিয়ায় বাথ পার্টি ক্ষমতায় আসে। বাশার আল-আসাদ ২০০০ সালে প্রেসিডেন্ট হন। তাঁর শাসনামলে ২০১১ সালে শুরু হওয়া সরকারবিরোধী আন্দোলন দীর্ঘস্থায়ী গৃহযুদ্ধে রূপ নেয়। ২৭ নভেম্বর ২০২৪ <strong>হায়াত তাহরির আল-শাম (HTS)</strong>-এর নেতৃত্বাধীন সশস্ত্র বিরোধী গোষ্ঠীগুলো বড় ধরনের সামরিক অভিযান শুরু করে। দ্রুত অগ্রসর হয়ে তারা আলেপ্পো, হামা ও হোমস দখল করে এবং ২০০০ সাল থেকে ক্ষমতায় থাকা বাশার আল আসাদকে <strong>৮ ডিসেম্বর ২০২৪</strong> সালে ক্ষমতাচ্যুত করে; আসাদ রাশিয়ায় আশ্রয় নেন। <strong>২৯ জানুয়ারি ২০২৫</strong> আহমেদ আল-শারা সিরিয়ার অন্তর্বর্তীকালীন প্রেসিডেন্ট হিসেবে নিযুক্ত হন।
+            </p>
+          </div>
+
+          <div class="callout-box" style="border-left-color:#d97706;">
+            <div class="callout-title" style="color:#b45309;">⚡ জেন-জি আন্দোলনে সার্বিয়ার প্রেসিডেন্টের পদত্যাগ (২০২৬)</div>
+            <p style="margin-bottom:0;">
+              <strong>২৭ সেপ্টেম্বর ২০২৬</strong> সার্বিয়ার প্রেসিডেন্ট <strong>আলেকসান্দার ভুচিচ (Aleksandar Vucic)</strong> পদত্যাগ করেন। এর আগে ২০২৪ সালের নভেম্বরে নোভি সাদ রেলস্টেশনের ছাদ ধসে ১৬ জন নিহতের ঘটনার পর দেশটিতে শিক্ষার্থী-নেতৃত্বাধীন বিক্ষোভ শুরু হয়।
+            </p>
+          </div>
+        `
+      },
+      {
+        id: 'bolivarian',
+        mcqTopic: 'others',
+        mcqCount: 20,
+        title: '৬. সমাজতান্ত্রিক বলিভারিয়ান বিপ্লব ও সিমন বলিভার',
+        badge: '★★★ হট',
+        badgeClass: 'badge-hot',
+        html: `
+          <div class="note-section-title">📌 বলিভারিয়ান বিপ্লব (Bolivarian Revolution)</div>
+          <ul class="note-list">
+            <li><strong>সংঘটিত হয়:</strong> ১৯৯২–বর্তমান, ভেনেজুয়েলায়</li>
+            <li><strong>প্রবক্তা:</strong> হুগো শ্যাভেজ (প্রেসিডেন্ট ছিলেন: ১৯৯৯–২০১৩)</li>
+            <li><strong>উদ্দেশ্য:</strong> সাইমন বলিভারের মত রাষ্ট্রীয় সমাজতন্ত্রের মাধ্যমে দরিদ্র জনগণের ক্ষমতায়ন ও জাতীয় সার্বভৌমত্ব রক্ষা</li>
+          </ul>
+
+          <div class="note-section-title">🎖️ সিমন বলিভার (Simon Bolivar)</div>
+          <p>
+            ১৭৮৩ সালে ভেনেজুয়েলার কারাকাসে জন্মগ্রহণ করেন। দক্ষিণ আমেরিকার একজন বিপ্লবী সামরিক ও রাজনৈতিক নেতা ছিলেন। ১৯শ শতকের শুরুতে স্পেনীয় সাম্রাজ্যের বিরুদ্ধে ভেনেজুয়েলা, কলম্বিয়া, ইকুয়েডর, পেরু, পানামা এবং বলিভিয়া রাষ্ট্রগুলির সফল স্বাধীনতা আন্দোলনে নেতৃত্ব দেন।
+          </p>
+          <ul class="note-list">
+            <li><strong>পূর্ণ নাম:</strong> সিমোন হোসে আন্তোনিও দে লা সান্তিসিমা ত্রিনিদাদ বলিভার ই পোন্তে পালাসিওস ই ব্লাংকো (Simón José Antonio de la Santísima Trinidad Bolívar y Ponte Palacios y Blanco)।</li>
+            <li><strong>উপাধি:</strong> স্থানীয়ভাবে <strong>‘এল লিবের্তাদোর’ (“মুক্তিদাতা”)</strong> এবং <strong>“দক্ষিণ আমেরিকার জর্জ ওয়াশিংটন”</strong>।</li>
+          </ul>
+
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>সময়কাল</th><th>গুরুত্বপূর্ণ ঘটনা</th></tr></thead>
+              <tbody>
+                <tr><td><strong>১৮১৩–১৮১৪</strong></td><td>ভেনেজুয়েলার দ্বিতীয় রাষ্ট্রপতি ছিলেন। [ভেনেজুয়েলার প্রথম রাষ্ট্রপতি ছিলেন—ক্রিস্তোবাল মেন্দোসা]</td></tr>
+                <tr><td><strong>১৮১৯–১৮৩০</strong></td><td>গ্রান কলম্বিয়ার রাষ্ট্রপতি। ভেনেজুয়েলা, কলম্বিয়া, ইকুয়েডর ও পানামা মিলে গ্রান কলম্বিয়া গঠিত ছিল।</td></tr>
+                <tr><td><strong>১৮২৩–১৮২৬</strong></td><td>পেরুর একনায়ক রাষ্ট্রপ্রধান ছিলেন।</td></tr>
+                <tr><td><strong>১৮২৫</strong></td><td>বলিভিয়ার প্রথম রাষ্ট্রপতি ছিলেন।</td></tr>
+                <tr><td><strong>১৮৩০</strong></td><td>যক্ষ্মা রোগে আক্রান্ত হয়ে কলম্বিয়ার সান্তা মার্তায় মৃত্যুবরণ করেন।</td></tr>
+                <tr><td><strong>১৮৪২</strong></td><td>তার দেহাবশেষ সান্তা মার্তা থেকে ভেনেজুয়েলার কারাকাসের পেন্থেওন নাসিওনানে সমাধিস্থ করা হয়।</td></tr>
+              </tbody>
+            </table>
+          </div>
+        `
+      },
+      {
+        id: 'color',
+        mcqTopic: 'others',
+        mcqCount: 20,
+        title: '৭. ইরানি বিপ্লব, ইন্তিফাদা ও রঙিন বিপ্লবসমূহ',
+        badge: '★★★ হট',
+        badgeClass: 'badge-hot',
+        html: `
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>বিপ্লবের নাম</th><th>বিস্তারিত তথ্য</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><strong>ইরানি বিপ্লব<br>(Islamic Revolution)</strong></td>
+                  <td>সংঘটিত হয় <strong>১৯৭৯ সালে</strong>; নেতৃত্ব দেয় <strong>আয়াতুল্লাহ রুহুল্লাহ মোসাভি খোমেইনি</strong>; পতন হয় মোহা. রেজা শাহ পাহলভির / পাহলভি বংশের; উদ্দেশ্য শিয়া জাতীয়তাবাদ প্রতিষ্ঠা; ফলাফল ইরান ইসলামিক প্রজাতন্ত্র হয়; প্রতিক্রিয়া <strong>১৯৮০ সালে</strong> যুক্তরাষ্ট্রের সাথে কূটনৈতিক সম্পর্ক ছিন্ন।</td>
+                </tr>
+                <tr>
+                  <td><strong>ইন্তিফাদা<br>(Intifada)</strong></td>
+                  <td><strong>পরিচয়:</strong> পশ্চিম তীর ও গাজা অবরোধের প্রতিবাদে ইসরাইলের বিপক্ষে ফিলিস্তিনি জনগণের অভ্যুত্থান।<br><strong>ভাষা:</strong> আরবি, <strong>অর্থ:</strong> গণঅভ্যুত্থান (uprising)।<br><strong>মোট ৩ বার:</strong> প্রথম (১৯৮৭–১৯৯৩), দ্বিতীয় (২০০০–২০০৫), তৃতীয় (২০১৭ সালে শুরু হয়)।</td>
+                </tr>
+                <tr>
+                  <td><strong>ভেলভেট বিপ্লব (১৯৮৯)</strong></td>
+                  <td>১৯৯৩ সালে <strong>‘ভেলভেট ডিভোর্সের’</strong> মাধ্যমে চেকোস্লোভাকিয়ার পতন হয় এবং চেক প্রজাতন্ত্র ও স্লোভাকিয়া নামে দুটি স্বাধীন দেশ হয়।</td>
+                </tr>
+                <tr>
+                  <td><strong>রোজ বিপ্লব (২০০৩)</strong></td>
+                  <td>জর্জিয়ায় সরকার পতন আন্দোলন; জর্জিয়ার বিখ্যাত ফুল গোলাপ।</td>
+                </tr>
+                <tr>
+                  <td><strong>অরেঞ্জ রেভ্যুলেশন<br>(Orange Revolution)</strong></td>
+                  <td>ইউক্রেনে ভিক্টর ইয়ুশচেঙ্কোর ক্ষমতা গ্রহণের বিপ্লব। ২০০৪–০৫ সালের এই বিপ্লবের নামকরণ হয় ইউক্রেনের জাতীয় ফলের নামানুসারে।</td>
+                </tr>
+                <tr>
+                  <td><strong>টিউলিপ রেভ্যুলেশন<br>(Tulip Revolution)</strong></td>
+                  <td>২০০৫ সালে কিরগিজস্তানের সরকার পতন আন্দোলনের নামকরণ হয় কিরগিজস্তানের জাতীয় ফুল (টিউলিপ)-এর নামানুসারে।</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        `
+      },
+      {
+        id: 'green',
+        mcqTopic: 'others',
+        mcqCount: 20,
+        title: '৮. সবুজ বিপ্লব (Green Revolution)',
+        badge: '★★ গুরুত্বপূর্ণ',
+        badgeClass: 'badge-imp',
+        html: `
+          <ul class="note-list">
+            <li><strong>জনক:</strong> মার্কিন কৃষিবিদ ও মানবাধিকার কর্মী <strong>নরম্যান আর্নেস্ট বোরলগ</strong>।</li>
+            <li><strong>সংজ্ঞা:</strong> উন্নত বীজ, রাসায়নিক সার, কীটনাশক, পানি সেচ ও উন্নত ব্যবস্থাপনার মাধ্যমে কৃষিতে দ্রুত ফসল উৎপাদন বৃদ্ধির কৌশল।</li>
+            <li><strong>সূচনা:</strong> <strong>১৯৪৪ সালে</strong> [মেক্সিকোতে]।</li>
+            <li><strong>যাত্রা ও প্রভাব:</strong> উচ্চ ফলনশীল গম জাত উদ্ভাবনের মাধ্যমে যাত্রা শুরু। <strong>১৯৫০–১৯৫৫</strong> সালে বিশ্বে খাদ্য উৎপাদন বৃদ্ধি পায় <strong>২.৫ গুণ</strong>।</li>
+            <li><strong>নোবেল পুরস্কার:</strong> নরম্যান বোরল্যাগ নোবেল শান্তি পুরস্কার পান <strong>১৯৭০ সালে</strong>।</li>
+          </ul>
+        `
+      }
+    ];
+
+    // =========================================================================
+    // 2. ALL 5 COMPARATIVE TABLES (TAB 2)
+    // =========================================================================
+    const comparativeTables = [
+      {
+        title: 'ছক ১: গুরুত্বপূর্ণ বিপ্লবের নাম, দেশ ও সময়কাল (৮টি)',
+        headers: ['বিপ্লবের নাম', 'দেশ', 'সময়কাল'],
+        rows: [
+          ['শ্রমিক বিপ্লব', 'যুক্তরাষ্ট্র', '১ মে, ১৮৮৬'],
+          ['আগস্ট বিপ্লব', 'ভিয়েতনাম', '১৯৪৫'],
+          ['কিউবা বিপ্লব', 'কিউবা', '১৯৫৯'],
+          ['শ্বেত বিপ্লব', 'ইরান', '১৯৬৩'],
+          ['বলিভিয়ান বিপ্লব', 'ভেনেজুয়েলা', '১৯৯৮'],
+          ['গোলাপ বিপ্লব', 'জর্জিয়া', '২০০৩'],
+          ['সিডার বিপ্লব', 'লেবানন', '২০০৫'],
+          ['বর্ষা/মৌসুমি বিপ্লব', 'বাংলাদেশ', '২০২৪ (৩৬ দিন)']
+        ]
+      },
+      {
+        title: 'ছক ২: বিভিন্ন দেশের শেষ রাজা/স্বৈরশাসক, পতনকাল ও পতনে নেতৃত্ব (৮টি)',
+        headers: ['দেশ', 'শেষ রাজা/স্বৈরশাসক', 'পতনকাল', 'পতনে নেতৃত্ব'],
+        rows: [
+          ['ফ্রান্স', 'ষোড়শ লুই', '১৭৮৯', 'রোবসপিয়র'],
+          ['চীন', 'সম্রাট পুই', '১৯১২', 'সান ইয়াৎ সেন'],
+          ['সোভিয়েত ইউনিয়ন', 'জার ২য় নিকোলাস', '১৯১৭', 'ভ্লাদিমির লেনিন'],
+          ['কিউবা', 'বাতিস্তা', '১৯৫৯', 'ফিদেল ক্যাস্ত্রো'],
+          ['আফগানিস্তান', 'জহির শাহ্', '১৯৭৩', 'দাউদ খান'],
+          ['ইরান', 'শাহ পাহলভি', '১৯৭৯', 'আয়াতুল্লাহ রুহুল্লাহ খোমেনি'],
+          ['নেপাল', 'জ্ঞানেন্দ্র', '২০০৮', 'পুষ্পকমল দাহাল প্রচন্ড'],
+          ['সিরিয়া', 'বাশার আল আসাদ', '২০২৪', 'হায়াত তাহরির আল শাম']
+        ]
+      },
+      {
+        title: 'ছক ৩: বিশ্বের আলোচিত বিপ্লবী ও রাজনৈতিক নেতা এবং দেশ (১৪টি)',
+        headers: ['নেতা', 'দেশ / পরিচিতি'],
+        rows: [
+          ['ফিদেল ক্যাস্ত্রো', 'কিউবা'],
+          ['দুদায়েভ', 'চেচেন, বিদ্রোহী নেতা'],
+          ['হো চি মিন', 'ভিয়েতনাম'],
+          ['ইদি আমিন', 'উগান্ডা'],
+          ['চার্লস টেইলর', 'লাইবেরিয়া (সিয়েরালিওনে RUF গেরিলা কর্তৃক গণহত্যা চালানোর দায়ে অভিযুক্ত)'],
+          ['জুলিয়াস নায়ারে', 'তানজানিয়া'],
+          ['বেঞ্জামিন মোলাইসি', 'দক্ষিণ আফ্রিকা'],
+          ['মি. বেলফোর', 'ব্রিটিশ সাবেক প্রধানমন্ত্রী'],
+          ['চসেস্কু', 'রুমানিয়া'],
+          ['ট্রটস্কি', 'রাশিয়া'],
+          ['সিমন বলিভার', 'বলিভিয়া'],
+          ['পাবলো নেরুদা', 'চিলির জাতীয় কবি ও সমাজতান্ত্রিক নেতা'],
+          ['আনোয়ার হোজ্জা', 'আলবেনিয়া'],
+          ['ফারাহ আইদিদ', 'সোমালিয়া']
+        ]
+      },
+      {
+        title: 'ছক ৪: ক্ষমতায় ছিলেন অধিক পরিচিত যারা (১১টি)',
+        headers: ['নেতা / শাসক', 'ক্ষমতার মেয়াদ ও বিবরণ'],
+        rows: [
+          ['রবার্ট মুগাবে', 'জিম্বাবুয়ের ৩৭ বছর প্রেসিডেন্ট ছিলেন'],
+          ['ড. মোহাম্মদ আল্লি নাশিদ', 'মালদ্বীপের প্রথম গণতান্ত্রিক ও চতুর্থ প্রেসিডেন্ট'],
+          ['হোসনি মোবারক', 'মিশরে ৩০ বছর প্রেসিডেন্ট ছিলেন'],
+          ['মুয়াম্মার গাদ্দাফি', 'লিবিয়ার ৪২ বছর প্রেসিডেন্ট ছিলেন'],
+          ['জয়নুল আবেদিন বেন আলি', 'তিউনিসিয়ার ২৩ বছর প্রেসিডেন্ট ছিলেন'],
+          ['ফিদেল ক্যাস্ত্রো', 'কিউবায় ৪৮ বছর ক্ষমতায় ছিলেন'],
+          ['মামুন আব্দুল গাইয়ুম', 'মালদ্বীপের ৩০ বছর (১৯৭৮–২০০৮) প্রেসিডেন্ট ছিলেন'],
+          ['ওমর আল বশির', 'সুদানের ৩০ বছর (১৯৮৯–২০১৯) পর্যন্ত ক্ষমতায় ছিলেন'],
+          ['মাহাথির মোহাম্মদ', 'মালয়েশিয়ার (২২+২) = ২৪ বছর প্রধানমন্ত্রী ছিলেন'],
+          ['বাশার আল আসাদ', 'সিরিয়ার (২০০০–২০২৪) পর্যন্ত ক্ষমতায় ছিলেন'],
+          ['সাদ্দাম হোসেন', 'ইরাকে (১৬ জুলাই ১৯৭৯ – ০৯ এপ্রিল ২০০৩) পর্যন্ত ক্ষমতায় ছিলেন']
+        ]
+      },
+      {
+        title: 'ছক ৫: সিমন বলিভারের জীবনী ও সময়কাল (৬টি রো)',
+        headers: ['সময়কাল', 'ঘটনা ও পদবি'],
+        rows: [
+          ['১৮১৩–১৮১৪', 'ভেনেজুয়েলার দ্বিতীয় রাষ্ট্রপতি (প্রথম: ক্রিস্তোবাল মেন্দোসা)'],
+          ['১৮১৯–১৮৩০', 'গ্রান কলম্বিয়ার রাষ্ট্রপতি (ভেনেজুয়েলা, কলম্বিয়া, ইকুয়েডর ও পানামা)'],
+          ['১৮২৩–১৮২৬', 'পেরুর একনায়ক রাষ্ট্রপ্রধান'],
+          ['১৮২৫', 'বলিভিয়ার প্রথম রাষ্ট্রপতি'],
+          ['১৮৩০', 'যক্ষ্মা রোগে কলম্বিয়ার সান্তা মার্তায় মৃত্যু'],
+          ['১৮৪২', 'দেহাবশেষ কারাকাসের পেন্থেওন নাসিওনানে সমাধিস্থ']
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 3. ALL 35 FLASHCARDS (TAB 3)
+    // =========================================================================
+    const flashcardsData = [
+      { id: 1, topic: 'industrial', tag: 'শিল্পবিপ্লব', q: '‘শিল্পবিপ্লব’ শব্দটি প্রথম কে এবং কত সালে ব্যবহার করেন?', a: 'অগাস্তে ব্যাংকি (১৮৩৭)', exp: 'ফরাসি সমাজবিদ ও দার্শনিক অগাস্তে ব্যাংকি ১৮৩৭ সালে প্রথম এই শব্দটি ব্যবহার করেন।' },
+      { id: 2, topic: 'industrial', tag: 'শিল্পবিপ্লব', q: 'শিল্পবিপ্লবের ৪টি মূল চালিকাশক্তি কী কী?', a: 'বস্ত্র, লোহা, বাষ্পীয় শক্তি ও সস্তা শ্রমশক্তি', exp: 'ইংল্যান্ডে এই চারটি উপাদানের সহজলভ্যতার কারণে প্রথম শিল্পবিপ্লব শুরু হয়।' },
+      { id: 3, topic: 'industrial', tag: 'শিল্পবিপ্লব', q: 'চতুর্থ শিল্প বিপ্লব (4IR) ধারণাটির প্রবক্তা কে?', a: 'ক্লাউস শোয়াব (২০১৬)', exp: 'WEF-এর প্রতিষ্ঠাতা ক্লাউস শোয়াব ২০১৬ সালে Foreign Affairs ও তাঁর গ্রন্থে 4IR শব্দটি ব্যবহার করেন।' },
+      { id: 4, topic: 'industrial', tag: 'শিল্পবিপ্লব', q: 'পঞ্চম শিল্প বিপ্লব (5IR)-এর মূলমন্ত্র ও ৩টি স্তম্ভ কী?', a: 'মূলমন্ত্র: Tech for Humanity', exp: '৩টি স্তম্ভ: Human-centric, Resilience এবং Sustainability (২০২০–বর্তমান)।' },
+      { id: 5, topic: 'industrial', tag: 'শিল্পবিপ্লব', q: 'কোন দেশকে ‘Workshop of the World’ বলা হতো?', a: 'ব্রিটেনকে', exp: 'শিল্পবিপ্লবের ফলে ব্রিটেন বিশ্বের প্রধান শিল্পপণ্য উৎপাদনকারী দেশে পরিণত হয়েছিল।' },
+      { id: 6, topic: 'french', tag: 'ফরাসি বিপ্লব', q: 'বাস্তিল দুর্গের পতন কবে ঘটে?', a: '১৪ জুলাই, ১৭৮৯', exp: 'প্যারিসে অবস্থিত বাস্তিল দুর্গের পতনের মাধ্যমে ফরাসি বিপ্লবের সূচনা হয়।' },
+      { id: 7, topic: 'french', tag: 'ফরাসি বিপ্লব', q: 'ফরাসি বিপ্লবের অপর নাম কী?', a: 'বুর্জোয়া বিপ্লব বা Elite Revolution', exp: 'ধনীরা গরিবদের সাথে নিয়ে এই বিপ্লব শুরু করায় একে বুর্জোয়া বিপ্লবও বলা হয়।' },
+      { id: 8, topic: 'french', tag: 'ফরাসি বিপ্লব', q: 'ফরাসি বিপ্লবের স্লোগান ও রচয়িতা কে?', a: '“স্বাধীনতা, সাম্য ও ভ্রাতৃত্ব” — জ্যাঁ জ্যাক রুশো', exp: 'Liberty, Equality and Fraternity — ফরাসি বিপ্লবের মূল ভিত্তি।' },
+      { id: 9, topic: 'french', tag: 'ফরাসি বিপ্লব', q: 'রাজা ষোড়শ লুইকে কবে গিলোটিনে শিরোচ্ছেদ করা হয়?', a: '২১ জানুয়ারি, ১৭৯৩', exp: 'ফরাসি বিপ্লবের ফলে রাজতন্ত্রের অবসান ঘটে এবং ফ্রান্স প্রজাতন্ত্রে পরিণত হয়।' },
+      { id: 10, topic: 'french', tag: 'ফরাসি বিপ্লব', q: '‘লিটল কর্পোরাল’ ও ‘ফরাসি বিপ্লবের শিশু’ কাকে বলা হয়?', a: 'নেপোলিয়ন বোনাপার্ট', exp: '১৭৬৯ সালে কর্সিকা দ্বীপে জন্ম; ১৭৯৯ সালে ক্ষমতা গ্রহণ এবং ১৮০৪ সালে সম্রাট হন।' },
+      { id: 11, topic: 'french', tag: 'ফরাসি বিপ্লব', q: 'নেপোলিয়ন কোন যুদ্ধে পরাজিত হয়ে কোথায় নির্বাসিত হন?', a: 'ওয়াটার লু যুদ্ধ (১৮১৫) → সেন্ট হেলেনা দ্বীপ', exp: 'ডিউক অব ওয়েলিংটনের কাছে পরাজিত হয়ে সেন্ট হেলেনায় নির্বাসিত হন এবং ১৮২১ সালে মারা যান।' },
+      { id: 12, topic: 'french', tag: 'ফরাসি বিপ্লব', q: '‘A Tale of Two Cities’ কার রচনা এবং কোন ২টি শহরের কথা আছে?', a: 'চার্লস ডিকেন্স — London ও Paris', exp: 'ফরাসি বিপ্লবকে কেন্দ্র করে রচিত বিশ্ববিখ্যাত উপন্যাস।' },
+      { id: 13, topic: 'french', tag: 'ফরাসি বিপ্লব', q: 'স্ট্যাচু অব লিবার্টির বাম হাতের ফলকটিকে কী বলা হয়?', a: 'Tabula Ansata', exp: 'এতে রোমান সংখ্যায় ৪ জুলাই, ১৭৭৬ লেখা আছে; স্থপতি ফ্রেড্রিক বারথোল্ডি ও গুস্তাভ আইফেল।' },
+      { id: 14, topic: 'french', tag: 'ফরাসি বিপ্লব', q: 'আইফেল টাওয়ার কবে নির্মিত হয় এবং কোন নদীর তীরে অবস্থিত?', a: '১৮৮৯ সালে — সিন (Seine) নদীর তীরে', exp: 'ফরাসি বিপ্লবের শতবর্ষ উদযাপন উপলক্ষ্যে গুস্তাভ আইফেল এটি নির্মাণ করেন।' },
+      { id: 15, topic: 'russian', tag: 'রুশ বিপ্লব', q: 'রুশ বিপ্লব জুলিয়ান ও গ্রেগরিয়ান ক্যালেন্ডারে কবে ঘটে?', a: '২৫ অক্টোবর / ৭ নভেম্বর, ১৯১৭', exp: 'একে বলশেভিক বিপ্লব, অক্টোবর বিপ্লব বা ১০ দিনের বিপ্লবও বলা হয়।' },
+      { id: 16, topic: 'russian', tag: 'রুশ বিপ্লব', q: 'বলশেভিক ও মেনশেভিক শব্দের অর্থ কী?', a: 'বলশেভিক = সংখ্যাগরিষ্ঠ; মেনশেভিক = সংখ্যালঘিষ্ঠ', exp: '১৯০৩ সালে লেনিন বলশেভিক পার্টি প্রতিষ্ঠা করেন।' },
+      { id: 17, topic: 'russian', tag: 'রুশ বিপ্লব', q: 'রুশ বিপ্লবের সাথে জড়িত ২টি যুদ্ধজাহাজের নাম কী?', a: 'অরোরা ও ব্যাটলশিপ পটেমকিন', exp: 'বিপ্লবীদের বাহিনীর নাম ছিল রেড গার্ডস এবং কেন্দ্র ছিল পেট্রোগ্রাড।' },
+      { id: 18, topic: 'russian', tag: 'রুশ বিপ্লব', q: 'বিদেশ থেকে প্রকাশিত লেনিনের পত্রিকার নাম কী?', a: 'ইসক্রা (Iskra)', exp: 'তাঁর বিখ্যাত উক্তি: “সাম্রাজ্যবাদ পুঁজিবাদের সর্বোচ্চ স্তর।”' },
+      { id: 19, topic: 'russian', tag: 'রুশ বিপ্লব', q: 'সোভিয়েত ইউনিয়ন কত সালে গঠিত হয়?', a: '১৯২২ সালে', exp: '১৯১৭ সালের রুশ বিপ্লবের ফলাফল হিসেবে জার সাম্রাজ্যের পতন ঘটে ও ১৯২২ সালে সোভিয়েত ইউনিয়ন গঠিত হয়।' },
+      { id: 20, topic: 'chinese', tag: 'চীনের বিপ্লব', q: 'চীনা জাতীয়তাবাদী / সিনহাই বিপ্লব কবে ও কার নেতৃত্বে হয়?', a: '১৯১১–১৯১২ — সান ইয়াৎ সিন', exp: 'এর ফলে কিং (মাঞ্চু) সাম্রাজ্যের সম্রাট পুইয়ের পতন ঘটে।' },
+      { id: 21, topic: 'chinese', tag: 'চীনের বিপ্লব', q: 'মাও সে তুং কবে গণপ্রজাতন্ত্রী চীন ঘোষণা করেন?', a: '১ অক্টোবর, ১৯৪৯', exp: 'কুওমিংটাং নেতা চিয়াং কাইশেককে পরাজিত করে সমাজতান্ত্রিক শাসনব্যবস্থা চালু করেন।' },
+      { id: 22, topic: 'chinese', tag: 'চীনের বিপ্লব', q: 'চীনের সাংস্কৃতিক বিপ্লবের সময়কাল কত?', a: '১৯৬৬–১৯৭৬', exp: 'এতে তরুণদের জোট ‘রেডগার্ড’ অংশ নেয় এবং লিউ শিয়াও কি-কে পার্টি থেকে বহিষ্কার করা হয়।' },
+      { id: 23, topic: 'chinese', tag: 'চীনের বিপ্লব', q: 'চীনের ‘বাজার নির্ভর সমাজতন্ত্র’-এর ভিত্তি রচনা করেন কে?', a: 'দেং জিয়াও পিং', exp: 'আর Great Leap Forward (1958) নীতিটি ছিল মাও সে তুং-এর।' },
+      { id: 24, topic: 'arab', tag: 'আরব বসন্ত', q: 'আরব বসন্তের সূচনা কবে, কোথায় ও কীভাবে হয়?', a: '১৭ ডিসেম্বর, ২০১০ — তিউনিসিয়া (মোঃ বুয়াজিজির আত্মাহুতি)', exp: '২৭ দিনের মাথায় জয়নুল আবেদিন বেন আলির ২৩ বছরের শাসনের অবসান ঘটে।' },
+      { id: 25, topic: 'arab', tag: 'আরব বসন্ত', q: 'তিউনিসিয়া, মিশর ও লিবিয়ায় আরব বসন্ত কী নামে পরিচিত?', a: 'জুঁই (তিউনিসিয়া), নীল (মিশর), গ্রিন (লিবিয়া)', exp: 'বিক্ষোভস্থল যথাক্রমে তিউনিশ, তাহরির স্কয়ার ও গ্রিন স্কয়ার।' },
+      { id: 26, topic: 'arab', tag: 'আরব বসন্ত', q: 'সিরিয়ায় বাশার আল-আসাদের পতন কবে ঘটে এবং নতুন প্রেসিডেন্ট কে?', a: '৮ ডিসেম্বর, ২০২৪ — আহমেদ আল-শারা (২৯ জানুয়ারি ২০২৫)', exp: 'হায়াত তাহরির আল-শাম (HTS)-এর অভিযানে বাশার আল-আসাদের পতন ঘটে।' },
+      { id: 27, topic: 'arab', tag: 'আরব বসন্ত', q: 'জেন-জি আন্দোলনে সার্বিয়ার কোন প্রেসিডেন্ট কবে পদত্যাগ করেন?', a: 'আলেকসান্দার ভুচিচ — ২৭ সেপ্টেম্বর, ২০২৬', exp: 'নোভি সাদ রেলস্টেশনের ছাদ ধসে ১৬ জন নিহতের পর শিক্ষার্থী-নেতৃত্বাধীন বিক্ষোভ শুরু হয়।' },
+      { id: 28, topic: 'others', tag: 'বলিভারিয়ান বিপ্লব', q: '‘এল লিবের্তাদোর’ ও ‘দক্ষিণ আমেরিকার জর্জ ওয়াশিংটন’ কাকে বলা হয়?', a: 'সিমন বলিভার', exp: 'তিনি ভেনেজুয়েলা, গ্রান কলম্বিয়া, পেরু ও বলিভিয়ার স্বাধীনতা আন্দোলনে নেতৃত্ব দেন।' },
+      { id: 29, topic: 'others', tag: 'ইরানি বিপ্লব', q: 'ইরানে ইসলামী বিপ্লব কবে ও কার নেতৃত্বে হয়?', a: '১৯৭৯ সালে — আয়াতুল্লাহ রুহুল্লাহ খোমেইনি', exp: 'শাহ পাহলভির পতন ঘটে এবং ১৯৮০ সালে যুক্তরাষ্ট্রের সাথে কূটনৈতিক সম্পর্ক ছিন্ন হয়।' },
+      { id: 30, topic: 'others', tag: 'ইন্তিফাদা', q: '‘ইন্তিফাদা’ শব্দের অর্থ কী এবং এটি মোট কতবার হয়েছে?', a: 'অর্থ: গণঅভ্যুত্থান (৩ বার)', exp: '১ম (১৯৮৭–৯৩), ২য় (২০০০–০৫) এবং ৩য় ইন্তিফাদা (২০১৭–চলমান)।' },
+      { id: 31, topic: 'others', tag: 'রঙিন বিপ্লব', q: 'ভেলভেট বিপ্লব (১৯৮৯) ও ভেলভেট ডিভোর্স (১৯৯৩) কোন দেশের?', a: 'চেকোস্লোভাকিয়া (চেক প্রজাতন্ত্র ও স্লোভাকিয়া)', exp: 'শান্তিপূর্ণভাবে চেকোস্লোভাকিয়া ভেঙে দুটি স্বাধীন দেশ হয়।' },
+      { id: 32, topic: 'others', tag: 'রঙিন বিপ্লব', q: 'রোজ, অরেঞ্জ, টিউলিপ ও সিডার বিপ্লব কোন কোন দেশে ঘটে?', a: 'জর্জিয়া, ইউক্রেন, কিরগিজস্তান ও লেবানন', exp: 'রোজ ২০০৩, অরেঞ্জ ২০০৪–০৫, টিউলিপ ২০০৫ এবং সিডার ২০০৫।' },
+      { id: 33, topic: 'others', tag: 'সবুজ বিপ্লব', q: 'সবুজ বিপ্লবের জনক কে এবং এটি কবে কোথায় শুরু হয়?', a: 'নরম্যান আর্নেস্ট বোরলগ (১৯৪৪, মেক্সিকো)', exp: 'তিনি ১৯৭০ সালে নোবেল শান্তি পুরস্কার পান; স্লোগান ছিল ‘অধিক শস্য ফলাও’।' },
+      { id: 34, topic: 'others', tag: 'তুলনামূলক ছক', q: 'বর্ষা/মৌসুমি বিপ্লব কবে, কোথায় এবং কত দিন স্থায়ী ছিল?', a: 'বাংলাদেশ — ২০২৪ (৩৬ দিন)', exp: 'ছক ১ অনুযায়ী: শ্রমিক বিপ্লব ১৮৮৬ (যুক্তরাষ্ট্র), শ্বেত বিপ্লব ১৯৬৩ (ইরান), কিউবা বিপ্লব ১৯৫৯।' },
+      { id: 35, topic: 'others', tag: 'তুলনামূলক ছক', q: 'কিউবা, লিবিয়া ও জিম্বাবুয়েতে কে কত বছর ক্ষমতায় ছিলেন?', a: 'ফিদেল ক্যাস্ত্রো (৪৮), গাদ্দাফি (৪২), মুগাবে (৩৭)', exp: 'হোসনি মোবারক, ওমর আল বশির ও মামুন আব্দুল গাইয়ুম প্রত্যেকে ৩০ বছর ক্ষমতায় ছিলেন।' }
+    ];
+
+    // =========================================================================
+    // 4. ALL 103 MCQs WITH RICH BENGALI EXPLANATIONS (ZERO OMISSIONS)
+    // =========================================================================
+    const mcqData = [
+      // --- GROUP 1: শিল্পবিপ্লব (15 MCQs) ---
+      { id: 1, topic: 'industrial', q: '‘বিদ্যুৎ আবিষ্কারের সাথে কোন শিল্প বিপ্লবের সম্পর্ক আছে?', source: '[বেসিকস: ১৪/RPCL: ২৫/পরমাণু শক্তি কমিশন: ২০২৬]', options: ['২য়', '১ম', '৪র্থ', '৩য়'], ans: 0, exp: 'দ্বিতীয় শিল্পবিপ্লব (১৮৭০–১৯১৪)-এর প্রধান আবিষ্কার হলো বিদ্যুৎ। প্রথম শিল্পবিপ্লবে বাষ্পীয় ইঞ্জিন এবং তৃতীয় শিল্পবিপ্লবে ইন্টারনেট আবিষ্কৃত হয়।' },
+      { id: 2, topic: 'industrial', q: 'AI এর সঙ্গে কোনটি সম্পর্কযুক্ত?', source: '[প্রাথমিক শিক্ষা অধিদপ্তর (সহকারী শিক্ষক): ২০২৪]', options: ['4IR', 'Digital device', 'Cloud server', 'সবগুলোই'], ans: 3, exp: 'কৃত্রিম বুদ্ধিমত্তা (AI) চতুর্থ শিল্পবিপ্লব (4IR), ডিজিটাল ডিভাইস এবং ক্লাউড সার্ভার—সবগুলোর সাথেই সরাসরি সম্পর্কযুক্ত।' },
+      { id: 3, topic: 'industrial', q: 'ইন্টারনেট কোন শিল্প বিপ্লব যুগের আবিষ্কার?', source: '[পশ্চিমাঞ্চল গ্যাস কো. লি. (টেকনিশিয়ান): ২০২৩]', options: ['শিল্প বিপ্লব- ০৩', 'শিল্প বিপ্লব- ০২', 'শিল্প বিপ্লব- ০১', 'শিল্প বিপ্লব- ০৪'], ans: 0, exp: 'তৃতীয় শিল্পবিপ্লব (১৯৬০–১৯৯০)-এর প্রধান আবিষ্কার ট্রানজিস্টর ও ইন্টারনেট; একে কম্পিউটার বিপ্লবও বলা হয়।' },
+      { id: 4, topic: 'industrial', q: 'Which of the following terms can be related with the fourth Industrial revolution?', source: '[Titas Gas, AM: 21]', options: ['Artificial Intelligence', 'Internet of Things', 'Robotics', 'সবগুলো'], ans: 3, exp: 'চতুর্থ শিল্পবিপ্লবের (4IR) মূল প্রযুক্তিগুলোর মধ্যে AI, IoT, Robotics, ন্যানো-টেকনোলজি ও 5G সবগুলোই অন্তর্ভুক্ত।' },
+      { id: 5, topic: 'industrial', q: 'বাষ্পীয় ইঞ্জিনের আবিষ্কারক কে?', source: '[সমাজসেবা অধি.: ১৩/সড়ক অধি.: ১০]', options: ['নিউটন', 'জেমস ওয়াট', 'কেপলার', 'হাইগ্রেন'], ans: 1, exp: 'জেমস ওয়াট ১৭৬৪ সালে আধুনিক বাষ্পীয় ইঞ্জিন আবিষ্কার করেন, যা প্রথম শিল্পবিপ্লবের গতি বহুগুণ বাড়িয়ে দেয়।' },
+      { id: 6, topic: 'industrial', q: 'ইউরোপে শিল্প বিপ্লব সংঘটিত হয় কোন শতাব্দীতে?', source: '[BREB: ২০২৪/মাদকদ্রব্য: ২০২৫/পরমাণু শক্তি: ২০২৬]', options: ['চতুর্দশ শতাব্দীতে', 'পঞ্চদশ শতাব্দীতে', 'অষ্টাদশ শতাব্দীতে', 'ঊনবিংশ শতাব্দীতে'], ans: 2, exp: '১৭৫০ সালের দিকে ইংল্যান্ডে শিল্পবিপ্লবের সূচনা হয়, যা অষ্টাদশ শতাব্দী (১৮শ শতক)।' },
+      { id: 7, topic: 'industrial', q: 'ইংল্যান্ডের শিল্প বিপ্লবের ফলে উপমহাদেশের কোন শিল্পের ধ্বংস হয়?', source: '[মাধ্যমিক সহকারী শিক্ষক: ০১]', options: ['বস্ত্র শিল্প', 'কুটির শিল্প', 'কাগজ শিল্প', 'পাট শিল্প'], ans: 1, exp: 'ইংল্যান্ডে যন্ত্রচালিত কারখানায় সস্তায় পণ্য উৎপাদিত হওয়ায় ভারত উপমহাদেশের ঐতিহ্যবাহী কুটির শিল্প ধ্বংস হয়ে যায়।' },
+      { id: 8, topic: 'industrial', q: '‘শিল্প বিপ্লব’ শব্দটি প্রথম ব্যবহার করেন?', source: '[রাবি (এ): ১৭-১৮]', options: ['ফরাসি কূটনীতিক', 'জার্মান দার্শনিক', 'ইংরেজ লেখক', 'রুশ রাজনীতিক'], ans: 0, exp: 'ফরাসি সমাজবিদ ও দার্শনিক অগাস্তে ব্যাংকি ১৮৩৭ সালে প্রথম ‘শিল্পবিপ্লব’ শব্দটি ব্যবহার করেন (অপশন অনুযায়ী ফরাসি)।' },
+      { id: 9, topic: 'industrial', q: 'নিচের কোনটি ‘৪র্থ শিল্প বিপ্লব’ এর সাথে সম্পর্কিত?', source: '[চবি (ঘ): ২১-২২/যুব উন্নয়ন: ২০২৬]', options: ['আর্টিফিসিয়াল ইন্টেলিজেন্স', 'ইন্টারনেট অব থিংস', 'রোবটিক্স', 'ওপরের সবগুলো'], ans: 3, exp: 'আর্টিফিসিয়াল ইন্টেলিজেন্স, ইন্টারনেট অব থিংস (IoT) এবং রোবটিক্স—তিনটিই ৪র্থ শিল্পবিপ্লবের মূল উপাদান।' },
+      { id: 10, topic: 'industrial', q: 'শিল্প বিপ্লবের পূর্বে ব্রিটেনের সমাজ ছিল-', source: '[জবি (সি-৩): ১৫-১৬]', options: ['রক্ষণশীল', 'সামন্তবাদী', 'সাম্যবাদী', 'পুঁজিবাদী'], ans: 1, exp: 'শিল্পবিপ্লবের পূর্বে ব্রিটেনসহ ইউরোপের সমাজ ছিল সামন্তবাদী; শিল্পবিপ্লবের মাধ্যমে পুঁজিবাদের উদ্ভব হয়।' },
+      { id: 11, topic: 'industrial', q: 'শিল্প বিপ্লব প্রথম (Industrial Revolution) কোন দেশে প্রথম শুরু হয়?', source: '[BWDB: ১৯/সিনিয়র স্টাফ নার্স: ২৩]', options: ['ইংল্যান্ড', 'জার্মানি', 'যুক্তরাষ্ট্র', 'ফ্রান্স'], ans: 0, exp: 'কয়লা, লোহা, মূলধন ও উপনিবেশের সুবিধার কারণে ইংল্যান্ডে প্রথম শিল্পবিপ্লব শুরু হয়।' },
+      { id: 12, topic: 'industrial', q: 'নিম্নের কোনটি ৪র্থ শিল্প বিপ্লবের অংশ-', source: '[পল্লী উন্নয়ন একাডেমী, সহকারী পরিচালক: ২০২১]', options: ['শিল্পোৎপাদনে স্টিম ইঞ্জিনের ব্যবহার', 'IOT Sensor এর ব্যবহার', 'ইলেকট্রিসিটি চালিত মেট্রোরেল ব্যবস্থা চালুকরণ', 'ইন্টারনেট প্রযুক্তির ব্যবহার'], ans: 1, exp: 'স্টিম ইঞ্জিন ১ম, ইলেকট্রিসিটি ২য়, ইন্টারনেট ৩য় এবং IoT Sensor হলো ৪র্থ শিল্পবিপ্লবের অংশ।' },
+      { id: 13, topic: 'industrial', q: 'Who is the author of the book Principia Mathematica?', source: '[কর্ণফুলী গ্যাস, সহকারী ব্যবস্থাপক: ২০২১]', options: ['Isaac Newton', 'Albert Einstein', 'Galileo', 'Copernicus'], ans: 0, exp: 'স্যার আইজ্যাক নিউটন ১৬৮৭ সালে তাঁর বিখ্যাত গ্রন্থ ‘Principia Mathematica’ প্রকাশ করেন।' },
+      { id: 14, topic: 'industrial', q: 'শিল্প বিপ্লব কখন হয়েছিল?', source: '[ববি (খ): ১৬-১৭]', options: ['১৯০০ - ১৯৫০খ্রি.', '১৭৬০ - ১৮৩০খ্রি.', '১৮৫০ - ১৯২০খ্রি.', '১৫৬০ - ১৭২৯খ্রি.'], ans: 1, exp: 'প্রথম শিল্পবিপ্লবের মূল সময়কাল ধরা হয় ১৭৬০ থেকে ১৮৩০ খ্রিস্টাব্দ (বৃহত্তর অর্থে ১৭৫০–১৮৫০)।' },
+      { id: 15, topic: 'industrial', q: '‘Workshop of the World’ বলা হতো-', source: '[জবি (সি-৩): ১৫-১৬]', options: ['ব্রিটেনকে', 'ফ্রান্সকে', 'জার্মানিকে', 'রাশিয়াকে'], ans: 0, exp: 'শিল্পবিপ্লবের পর বিশ্ববাজারে একচেটিয়া শিল্পপণ্য সরবরাহ করায় ব্রিটেনকে ‘Workshop of the World’ বলা হতো।' },
+
+      // --- GROUP 2: ফরাসি বিপ্লব (38 MCQs) ---
+      { id: 16, topic: 'french', q: 'কোন বিপ্লবের মধ্য দিয়ে বাস্তিল দুর্গের পতন ঘটে?', source: '[বিএমইটি: ২০২৩/স্বাস্থ্য মন্ত্রণালয়: ২৫/চবি (গ): ০৫-০৬]', options: ["Napoleon's war", 'Thirty year war', 'French Revolution', 'Hundred Year war'], ans: 2, exp: '১৭৮৯ সালের ১৪ জুলাই প্যারিসে বাস্তিল দুর্গের পতনের মধ্য দিয়ে ফরাসি বিপ্লব (French Revolution) শুরু হয়।' },
+      { id: 17, topic: 'french', q: 'কোন দুইজন দার্শনিক লেখনীর মাধ্যমে ফরাসি বিপ্লবের অনুপ্রেরণা জুগিয়েছিলেন?', source: '[মাদকদ্রব্য: ১৯/প্রাথমিক শিক্ষক: ২০২৪]', options: ['প্লেটো ও রুশো', 'রুশো ও ভলতেয়ার', 'প্লেটো ও এরিস্টটল', 'শেক্সপিয়ার ও ভলতেয়ার'], ans: 1, exp: 'ফরাসি দার্শনিক জ্যাঁ জ্যাক রুশো এবং ভলতেয়ার ছিলেন ফরাসি বিপ্লবের প্রধান তাত্ত্বিক পথিকৃৎ।' },
+      { id: 18, topic: 'french', q: 'বাস্তিল দুর্গের পতন ঘটেছিল- / ‘Fall of the Bastille’ is associated with-', source: '[ঢাবি অধিভুক্ত ৭ কলেজ: ২১ / BRC: 07]', options: ['ভারতে', 'রাশিয়ায়', 'ফ্রান্সে', 'জার্মানিতে'], ans: 2, exp: 'বাস্তিল দুর্গ ফ্রান্সের প্যারিসে অবস্থিত ছিল, যা তৎকালীন রাজতন্ত্রের অত্যাচারের প্রতীক কারাগার ছিল।' },
+      { id: 19, topic: 'french', q: '‘স্ট্যাচু অব লিবার্টি’ কোথায় অবস্থিত?', source: '[পায়রা বন্দর: ১৯/পল্লী বিদ্যুতায়ন বোর্ড: ২০২৩]', options: ['ক্যালিফোর্নিয়ায়', 'ওয়াশিংটন', 'নিউইয়র্কে', 'টেক্সাসে'], ans: 2, exp: 'স্ট্যাচু অব লিবার্টি যুক্তরাষ্ট্রের নিউইয়র্কের লিবার্টি দ্বীপে অবস্থিত; ১৮৮৬ সালে ফ্রান্স এটি উপহার দেয়।' },
+      { id: 20, topic: 'french', q: '‘আইফেল টাওয়ার’ এর উচ্চতা কত?', source: '[বাণিজ্য মন্ত্রণালয়: ০৭]', options: ['১০৮২ ফুট', '৮৮৫ ফুট', '৯৮৫ ফুট', '৭৮৫ ফুট'], ans: 0, exp: 'প্যারিসে অবস্থিত আইফেল টাওয়ারের উচ্চতা অ্যান্টেনাসহ প্রায় ১০৮২ ফুট (৩৩০ মিটার)।' },
+      { id: 21, topic: 'french', q: 'Who is the architect of the Statue of Liberty?', source: '[PKSF Asst. Manager: 16]', options: ['Stephen Sauvestre', 'Antoic Pedock', 'Barnard Tschumi', 'Frederic Bartholdi'], ans: 3, exp: 'স্ট্যাচু অব লিবার্টির মূল ভাস্কর ফ্রেড্রিক অগাস্ট বারথোল্ডি এবং অভ্যন্তরীণ ধাতব কাঠামোর নকশাকার গুস্তাভ আইফেল।' },
+      { id: 22, topic: 'french', q: '‘Eiffel Tower’ এর পাশ দিয়ে কোন নদী প্রবাহিত হয়েছে?', source: '[Agrani Bank Ltd. Officer (Cash): 15]', options: ['Saar', 'Daniub', 'Rhine', 'Seine'], ans: 3, exp: 'ফ্রান্সের রাজধানী প্যারিস ও আইফেল টাওয়ার সিন (Seine) নদীর তীরে অবস্থিত।' },
+      { id: 23, topic: 'french', q: '‘Eiffel Tower’ এর পাশ দিয়ে কোন নদী প্রবাহিত হয়েছে? (সেট-২)', source: '[অগ্রণী ব্যাংক লি. অফিসার (ক্যাশ): ১৫]', options: ['Saar', 'Seine', 'Daniub', 'Rhine'], ans: 1, exp: 'প্যারিস শহরটি সিন (Seine) নদীর তীরে অবস্থিত এবং আইফেল টাওয়ারের পাশ দিয়েই এই নদী প্রবাহিত।' },
+      { id: 24, topic: 'french', q: 'ফরাসি বিপ্লবের মেয়াদকাল?', source: '[চবি (ডি) ১৯-২০/ঢাবি (খ): ১০-১১]', options: ['১৮৮৯-১৮৯৯', '১৭৮৯-১৭৯৯', '১৭৭৬-১৭৮৬', '১৮৮৬-১৮৯৬'], ans: 1, exp: '১৭৮৯ সালে বাস্তিল দুর্গের পতন থেকে ১৭৯৯ সালে নেপোলিয়নের ক্ষমতা গ্রহণ পর্যন্ত ১০ বছর ফরাসি বিপ্লবের মেয়াদকাল।' },
+      { id: 25, topic: 'french', q: '‘স্বাধীনতা, সাম্য ও ভ্রাতৃত্ব’ কোন বিপ্লবের ভিত্তি ছিল?', source: '[ঢাবি (ঘ): ১৫-১৬]', options: ['চীন বিপ্লব', 'মার্কিন বিপ্লব', 'রুশ বিপ্লব', 'ফরাসি বিপ্লব'], ans: 3, exp: '‘Liberty, Equality and Fraternity’ ছিল ফরাসি বিপ্লবের মূল স্লোগান ও আদর্শিক ভিত্তি।' },
+      { id: 26, topic: 'french', q: 'ফ্রান্সে নেপোলিয়ন বোনাপার্ট ক্ষমতায় এসেছিলেন?', source: '[ঢাবি (খ): ০৯-১০]', options: ['১৭৮৯', '১৭৯৯', '১৮০২', '১৭৫৪'], ans: 1, exp: '১৭৯৯ সালে ৩০ বছর বয়সে নেপোলিয়ন ফ্রান্সের ক্ষমতা গ্রহণ করেন এবং ১৮০৪ সালে নিজেকে সম্রাট ঘোষণা করেন।' },
+      { id: 27, topic: 'french', q: '‘সামাজিক চুক্তি’ মতবাদের সমর্থক?', source: '[জাবি (বি): ১৬-১৭]', options: ['হবস ও ভলতেয়ার', 'লক ও বেন্থাম', 'রুশো ও ওয়েবার', 'হবস, লক ও রুশো'], ans: 3, exp: 'রাষ্ট্রবিজ্ঞানে টমাস হবস, জন লক ও জ্যাঁ জ্যাক রুশো—এই তিনজনকে সামাজিক চুক্তি (Social Contract) মতবাদের প্রবক্তা বলা হয়।' },
+      { id: 28, topic: 'french', q: '‘টাওয়ার অব লন্ডন’ কত সালে নির্মিত হয়-', source: '[ঢাবি (খ): ০৪-০৫]', options: ['১১৭৮', '১০৭৮', '৯৭৮', '১২৭৮'], ans: 1, exp: 'উইলিয়াম দ্য কনকারার ১০৭৮ সালে টেমস নদীর তীরে ঐতিহাসিক ‘টাওয়ার অব লন্ডন’ নির্মাণ শুরু করেন।' },
+      { id: 29, topic: 'french', q: '‘কুবে প্যালেস’ কোথায় অবস্থিত-', source: '[রাবি (ই): ১৭-১৮]', options: ['প্যারিসে', 'কায়রোতে', 'এথেন্সে', 'রোমে'], ans: 1, exp: 'কুবে প্যালেস (Qubba Palace) মিশরের রাজধানী কায়রোতে অবস্থিত দেশটির বৃহত্তম রাজপ্রাসাদ।' },
+      { id: 30, topic: 'french', q: '‘ইন্ডিয়া হাউস’ কোথায় অবস্থিত?', source: '[RAKUB ক্যাশিয়ার: ১৫]', options: ['লন্ডন', 'দিল্লী', 'নিউইয়র্ক', 'করাচি'], ans: 0, exp: '‘ইন্ডিয়া হাউস’ যুক্তরাজ্যের লন্ডনে অবস্থিত (ভারতীয় হাইকমিশনের সদর দপ্তর)।' },
+      { id: 31, topic: 'french', q: 'Statue of Liberty-এর স্থপতির (architect) নাম কী?', source: '[শিক্ষা মন্ত্রণালয়ের এস্টিমেটর: ২২]', options: ['ফ্রেডেরিক অগাস্ট', 'দ্য গল', 'গুস্তাভ আইফেল', 'দা জোঁ পেঁ'], ans: 0, exp: 'স্ট্যাচু অব লিবার্টির মূল স্থপতি বা ভাস্কর হলেন ফ্রেডেরিক অগাস্ট বারথোল্ডি।' },
+      { id: 32, topic: 'french', q: 'ফরাসি বিপ্লবের সময় ফ্রান্সের রাজা কে ছিলেন?', source: '[শ্রম ও কর্মসংস্থান মন্ত্রণালয়: ০৯]', options: ['দ্বাদশ লুই', 'ষোড়শ লুই', 'নেপোলিয়ন', 'ফিলিপস'], ans: 1, exp: 'ফরাসি বিপ্লবের সময় রাজা ছিলেন ষোড়শ লুই; ১৭৯৩ সালের ২১ জানুয়ারি তাঁকে গিলোটিনে শিরোচ্ছেদ করা হয়।' },
+      { id: 33, topic: 'french', q: 'ফরাসি বিপ্লবের মূল স্লোগান কী ছিল?', source: '[মহিলা ও শিশু বিষয়ক মন্ত্রণালয়: ০৭]', options: ['One nation, one leader and one Flag', 'Government by the people, of the people and for the people', 'Liberty, Equality and Fraternity', 'Workers of the world unite'], ans: 2, exp: 'ফরাসি বিপ্লবের মূল স্লোগান ছিল ‘Liberty, Equality and Fraternity’ (স্বাধীনতা, সাম্য ও ভ্রাতৃত্ব)।' },
+      { id: 34, topic: 'french', q: '‘লিটল কর্পোরাল’ কার উপাধি?', source: '[পুলিশ সহকারী রাসায়নিক: ০২]', options: ['লাল বাহাদুর শাস্ত্রী', 'সাদা বাহাদুর শাস্ত্রী', 'আল খাওয়াজমি', 'নেপোলিয়ন বোনাপার্ট'], ans: 3, exp: 'ইতালি অভিযানে অসামান্য বীরত্বের জন্য সৈন্যরা নেপোলিয়ন বোনাপার্টকে ‘লিটল কর্পোরাল’ উপাধি দেয়।' },
+      { id: 35, topic: 'french', q: 'ফরাসি বিপ্লব মতবাদ বা স্লোগানের প্রবক্তা কে ছিলেন?', source: '[মাধ্যমিক সহকারী শিক্ষক: ০০]', options: ['মোপাসো', 'ভলতেয়ার', 'বার্ট্রান্ড রাসেল', 'রুশো'], ans: 3, exp: 'ফরাসি দার্শনিক জ্যাঁ জ্যাক রুশো ফরাসি বিপ্লবের স্লোগান ও মতবাদের প্রধান প্রবক্তা ছিলেন।' },
+      { id: 36, topic: 'french', q: 'The Social Contract is written by-', source: '[প্রধানমন্ত্রীর কার্যালয় সহকারী পরিচালক: ১৩]', options: ['Voltaire', 'Plato', 'Jean-jacques Rousseau', 'Aristotle'], ans: 2, exp: '১৭৬২ সালে জ্যাঁ জ্যাক রুশো তাঁর কালজয়ী গ্রন্থ ‘The Social Contract’ রচনা করেন।' },
+      { id: 37, topic: 'french', q: '‘Give me good mother, I will give you good nation’ was the observation of-', source: '[বিআরডিবি: ১৪]', options: ['Abraham Lincon', 'Hitler', 'Sk Mujib', 'Napoleon'], ans: 3, exp: 'জাতি গঠনে মায়ের ভূমিকা তুলে ধরে ফরাসি সম্রাট নেপোলিয়ন বোনাপার্ট এই বিখ্যাত উক্তিটি করেন।' },
+      { id: 38, topic: 'french', q: '“Impossible is a word to be found in a fool’s dictionary” was the observation of-', source: '[Midland Bank MTO: 18-19]', options: ['Che guevara', 'Plato', 'Einstein', 'Napoleon'], ans: 3, exp: '‘অসম্ভব শব্দটি কেবল মূর্খের অভিধানেই পাওয়া যায়’—এই বিখ্যাত উক্তিটি নেপোলিয়ন বোনাপার্টের।' },
+      { id: 39, topic: 'french', q: '‘Man is born free and everywhere is in chains’ was quoted by- / ‘মানুষ স্বাধীন হয়ে জন্মায় কিন্তু সর্বত্র সে থাকে শৃঙ্খলিত’ উক্তিটি কার?', source: '[জাতীয় বিশ্ববিদ্যালয়: ১৭ / চবি: ১২-১৩]', options: ['Aristotle', 'Thomas Aquinas', 'Jonathan Swift', 'Jean-jacques Rousseau'], ans: 3, exp: 'জ্যাঁ জ্যাক রুশো তাঁর ‘The Social Contract’ গ্রন্থের শুরুতেই এই বিখ্যাত উক্তিটি লিখেছেন।' },
+      { id: 40, topic: 'french', q: 'জিরন্ডিনদের উত্থান ঘটেছিল-', source: '[জাবি (সি৩): ১৫-১৬]', options: ['ইংল্যান্ডে', 'স্পেনে', 'ফ্রান্সে', 'জার্মানিতে'], ans: 2, exp: 'ফরাসি বিপ্লবের সময় ফ্রান্সে জ্যাকোবিনদের পাশাপাশি ‘জিরন্ডিন’ (Girondins) নামক একটি মধ্যপন্থী রাজনৈতিক গোষ্ঠীর উত্থান ঘটে।' },
+      { id: 41, topic: 'french', q: 'দান্তে কোন বিপ্লবের নেতা ছিলেন?', source: '[জাবি (গ): ১৮-১৯]', options: ['ফরাসি', 'জুলাই', 'আগস্ট', 'অক্টোবর'], ans: 0, exp: 'জর্জ দান্তোঁ (Georges Danton) ছিলেন ফরাসি বিপ্লবের অন্যতম শীর্ষ নেতা ও বক্তা।' },
+      { id: 42, topic: 'french', q: 'ফরাসি বিপ্লবের সূত্রে আবির্ভূত হয়েছিল?', source: '[ঢাবি (খ): ১৪-১৫]', options: ['পুঁজিবাদ', 'জাতীয়তাবাদ', 'সমাজতন্ত্র', 'বিশ্বায়ন'], ans: 0, exp: 'বইয়ের নোট অনুযায়ী ফরাসি বিপ্লবের ফলে ফ্রান্সে সামন্তবাদের অবসান ঘটে এবং পুঁজিবাদের যাত্রা শুরু হয়।' },
+      { id: 43, topic: 'french', q: 'ফরাসি বিপ্লব ও ভিয়েনা কংগ্রেস-', source: '[রাবি (এ): ১২-১৩]', options: ['১৭৮৯ ও ১৭৯০ সালে', '১৭৮৯ ও ১৮১৫ সালে', '১৭৭৯ ও ১৮১৫ সালে', '১৭৮৯ ও ১৯১১ সালে'], ans: 1, exp: 'ফরাসি বিপ্লব ১৭৮৯ সালে শুরু হয় এবং নেপোলিয়নের পতনের পর ১৮১৫ সালে ভিয়েনা কংগ্রেস অনুষ্ঠিত হয়।' },
+      { id: 44, topic: 'french', q: '‘জনসাধারণই সার্বভৌম ক্ষমতার অধিকারী’ উক্তিটি কার?', source: '[ঢাবি (খ): ০৬-০৭ / দুদক উপসহকারী পরিচালক: ২০২৬]', options: ['কার্ল মার্কস', 'হিটলার', 'রুশো', 'প্লেটো'], ans: 2, exp: 'জ্যাঁ জ্যাক রুশো তাঁর ‘সাধারণ ইচ্ছা’ (General Will) তত্ত্বে বলেছেন যে জনসাধারণই সার্বভৌম ক্ষমতার প্রকৃত অধিকারী।' },
+      { id: 45, topic: 'french', q: 'বিশ্ব ইতিহাস ১৭৮৯ খ্রিষ্টাব্দে কেন বিখ্যাত?', source: '[চবি (ঘ): ২০২৫-২৬]', options: ['গৌরবময় ব্রিটিশ বিপ্লব', 'আমেরিকার বিপ্লব', 'ফরাসি বিপ্লব', 'বাংলাদেশ বিপ্লব'], ans: 2, exp: '১৭৮৯ সালের ১৪ জুলাই ফরাসি বিপ্লব শুরু হওয়ায় বছরটি বিশ্ব ইতিহাসে অবিস্মরণীয়।' },
+      { id: 46, topic: 'french', q: 'রোবসপিয়র-', source: '[ঢাবি (খ): ১৩-১৪]', options: ['আমেরিকান লেখক', 'স্পেনের গেরিলা যোদ্ধা', 'চলচ্চিত্র অভিনেতা', 'ফরাসি বিপ্লবের নেতা'], ans: 3, exp: 'ম্যাক্সিমিলিয়ান রোবসপিয়র ছিলেন ফরাসি বিপ্লবের অন্যতম প্রধান নেতা এবং জ্যাকোবিন ক্লাবের সদস্য।' },
+      { id: 47, topic: 'french', q: 'সামাজিক চুক্তি মতবাদের প্রবক্তা কে?', source: '[ইবি (সি): ১১-১২]', options: ['প্লেটো', 'এরিস্টটল', 'সক্রেটিস', 'রুশো'], ans: 3, exp: 'প্রদত্ত অপশনগুলোর মধ্যে জ্যাঁ জ্যাক রুশো হলেন সামাজিক চুক্তি মতবাদের প্রবক্তা।' },
+      { id: 48, topic: 'french', q: 'Who said the words, “I disapprove of What you say, but I will defend to death your right to say it”?', source: '[NBL PO: 13]', options: ['G. B. Shaw', 'Vladimir Lenin', 'Voltaire', 'Rousseau'], ans: 2, exp: 'মতপ্রকাশের স্বাধীনতার পক্ষে এই বিখ্যাত উক্তিটি ফরাসি দার্শনিক ভলতেয়ারের দর্শন হিসেবে সুপরিচিত।' },
+      { id: 49, topic: 'french', q: 'জ্যাকোবিনদের উত্থান ঘটেছিল-', source: '[জাবি (সি৪৩): ১৫-১৬]', options: ['ইংল্যান্ডে', 'স্পেনে', 'ফ্রান্সে', 'জার্মানিতে'], ans: 2, exp: '১৭৮৯ সালে ফ্রান্সের ভার্সাইতে রাজতন্ত্রবিরোধী জ্যাকোবিন ক্লাব প্রতিষ্ঠিত হয়।' },
+      { id: 50, topic: 'french', q: 'ফরাসি বিপ্লবের শিশু বলা হয়?', source: '[রাবি (রাষ্ট্রবিজ্ঞান): ০৫-০৬]', options: ['রুশোকে', 'জন লককে', 'ভলতেয়ারকে', 'নেপোলিয়নকে'], ans: 3, exp: 'ফরাসি বিপ্লবের প্রেক্ষাপটে উত্থান হওয়ায় নেপোলিয়ন বোনাপার্টকে ‘ফরাসি বিপ্লবের শিশু’ বলা হয়।' },
+      { id: 51, topic: 'french', q: 'নেপোলিয়ন কোথায় জন্মগ্রহণ করেন?', source: '[জবি (খ): ১০-১১]', options: ['সিসিলি', 'মাল্টা', 'কর্সিকা', 'সার্দিনিয়া'], ans: 2, exp: '১৭৬৯ সালে ভূমধ্যসাগরের কর্সিকা দ্বীপে নেপোলিয়ন বোনাপার্ট জন্মগ্রহণ করেন।' },
+      { id: 52, topic: 'french', q: 'I am the Revolution উক্তিটি করেছিলেন?', source: '[জাবি (সি৩): ১৫-১৬]', options: ['এডলফ হিটলার', 'বেনিটো মুসোলিনি', 'নেপোলিয়ন বোনাপার্ট', 'অটোভন বিসমার্ক'], ans: 2, exp: '‘আমিই বিপ্লব’ (I am the Revolution)—এই দম্ভোক্তি করেছিলেন ফরাসি সম্রাট নেপোলিয়ন বোনাপার্ট।' },
+      { id: 53, topic: 'french', q: 'জেকোবিন কী?', source: '[স্বরাষ্ট্র মন্ত্রণালয় কারা তত্ত্বাবধায়ক: ১০]', options: ['আমেরিকার বর্ণবাদী সন্ত্রাসী সংগঠন', 'ফরাসি বিপ্লবের অগ্রনায়ক ক্লাব', 'বিখ্যাত বেহালাবাদক', 'ইউরোপিয়ান নাইট'], ans: 1, exp: 'জ্যাকোবিন ক্লাব ছিল ফরাসি বিপ্লবের অগ্রনায়ক ও সবচেয়ে প্রভাবশালী রাজতন্ত্রবিরোধী রাজনৈতিক গোষ্ঠী।' },
+
+      // --- GROUP 3: রুশ বিপ্লব (12 MCQs) ---
+      { id: 54, topic: 'russian', q: 'রুশ বিপ্লবের নেতৃত্বদানকারী দল কোনটি?', source: '[কারিগরি ও মাদ্রাসা শিক্ষা বিভাগ: ২০২১]', options: ['নাৎসি পার্টি', 'রুশ সমাজতান্ত্রিক দল', 'বলশেভিক পার্টি', 'রুশ রেভুল্যুশন ফ্রন্ট'], ans: 2, exp: 'লেনিনের নেতৃত্বাধীন বলশেভিক পার্টি ১৯১৭ সালের রুশ বিপ্লবে নেতৃত্ব দেয়।' },
+      { id: 55, topic: 'russian', q: '‘একেডেমি অব সায়েন্স’ কোন দেশের বিখ্যাত লাইব্রেরী?', source: '[খাদ্য অধিদপ্তর: ২০২১]', options: ['যুক্তরাজ্য', 'ফ্রান্স', 'রাশিয়া', 'জার্মানি'], ans: 2, exp: 'রাশিয়ার সেন্ট পিটার্সবার্গে অবস্থিত ‘রাশিয়ান একাডেমি অব সায়েন্সেস লাইব্রেরি’ বিশ্বের অন্যতম প্রাচীন ও বৃহৎ গ্রন্থাগার।' },
+      { id: 56, topic: 'russian', q: 'Gogland Island belongs to which country?', source: '[বিসিআইসি ক্যাশিয়ার: ২০২১]', options: ['Estonia', 'Sweden', 'Russia', 'Finland'], ans: 2, exp: 'ফিনল্যান্ড উপসাগরে অবস্থিত গগল্যান্ড (Gogland) দ্বীপটি রাশিয়ার মালিকানাধীন।' },
+      { id: 57, topic: 'russian', q: '‘অক্টোবর বিপ্লব’ কোন দেশে সংঘটিত হয়েছিল?', source: '[মাধ্যমিক সহকারী শিক্ষক: ১৯]', options: ['জার্মানি', 'ফ্রান্স', 'রাশিয়া', 'যুক্তরাষ্ট্র'], ans: 2, exp: 'জুলিয়ান ক্যালেন্ডার অনুযায়ী ২৫ অক্টোবর ১৯১৭ রাশিয়ায় সংঘটিত হওয়ায় রুশ বিপ্লবকে ‘অক্টোবর বিপ্লব’ বলা হয়।' },
+      { id: 58, topic: 'russian', q: '১৯১৮ সালের পূর্বে রাশিয়ার রাজধানী কোথায় ছিল?', source: '[থানা সহকারী শিক্ষা অফিসার: ৯৯]', options: ['সুরগুভ', 'কোটলাস', 'পেট্রোগ্রাড', 'ভলগাদা'], ans: 2, exp: '১৯১৮ সালের পূর্বে রাশিয়ার রাজধানী ছিল পেট্রোগ্রাড (বর্তমান সেন্ট পিটার্সবার্গ); পরে মস্কোকে রাজধানী করা হয়।' },
+      { id: 59, topic: 'russian', q: 'রুশ বিপ্লব/বলশেভিক বিপ্লব কোন সালে সংঘটিত হয়?', source: '[প্রত্নতত্ত্ব: ১৯ / দুদক: ২০২৬]', options: ['১৯১৫', '১৯১৭', '১৯১৮', '১৯২৫'], ans: 1, exp: '১৯১৭ সালে রাশিয়ায় বলশেভিক বিপ্লব সংঘটিত হয়।' },
+      { id: 60, topic: 'russian', q: 'রাশিয়ায় জারতন্ত্রের অবসান ঘটে কবে?', source: '[জাবি (ইতিহাস): ০৯-১০]', options: ['১৯১৫ খ্রিষ্টাব্দে', '১৯১৭ খ্রিষ্টাব্দে', '১৯২০ খ্রিষ্টাব্দে', '১৯২৭ খ্রিষ্টাব্দে'], ans: 1, exp: '১৯১৭ সালের বিপ্লবের মাধ্যমে শেষ জার দ্বিতীয় নিকোলাসের পতন ও জারতন্ত্রের অবসান ঘটে।' },
+      { id: 61, topic: 'russian', q: 'অক্টোবর বা সমাজতান্ত্রিক বিপ্লব কত খ্রিষ্টাব্দে সংঘটিত হয়?', source: '[চবি (বি): ১৭-১৮]', options: ['১৯১৭ খ্রিষ্টাব্দে', '১৮৫৭ খ্রিষ্টাব্দে', '১৮৪৯ খ্রিষ্টাব্দে', '১৭৫৭ খ্রিষ্টাব্দে'], ans: 0, exp: '১৯১৭ খ্রিস্টাব্দে লেনিনের নেতৃত্বে পৃথিবীর প্রথম সমাজতান্ত্রিক বিপ্লব সংঘটিত হয়।' },
+      { id: 62, topic: 'russian', q: 'রুশ বিপ্লবে নেতৃত্বদানকারী দল?', source: '[ববি (ঘ): ১৪-১৫]', options: ['নাৎসি পার্টি', 'বলশেভিক পার্টি', 'মিনশেভিক পার্টি', 'কমিউনিস্ট পার্টি'], ans: 1, exp: '১৯০৩ সালে প্রতিষ্ঠিত বলশেভিক পার্টি (অর্থ: সংখ্যাগরিষ্ঠ) রুশ বিপ্লবে নেতৃত্ব দেয়।' },
+      { id: 63, topic: 'russian', q: 'পৃথিবীর প্রথম সমাজতান্ত্রিক দেশের নাম কী?', source: '[চবি (খ): ০৮-০৯]', options: ['ভিয়েতনাম', 'সোভিয়েত রাশিয়া', 'ফ্রান্স', 'চীন'], ans: 1, exp: '১৯১৭ সালের রুশ বিপ্লবের মাধ্যমে সোভিয়েত রাশিয়া বিশ্বের প্রথম সমাজতান্ত্রিক রাষ্ট্রে পরিণত হয়।' },
+      { id: 64, topic: 'russian', q: 'কোন বিখ্যাত নেতার মরদেহ এখনো সংরক্ষণ করা আছে?', source: '[ঢাবি (খ): ১৭-১৮]', options: ['কার্ল মার্কস', 'উড্রো উইলসন', 'হো চি মিন', 'ভ্লাদিমির ইলিচ লেনিন'], ans: 3, exp: '১৯২৪ সাল থেকে মস্কোর রেড স্কোয়ারের সমাধি সৌধে ভ্লাদিমির ইলিচ লেনিনের মরদেহ মমিকৃত অবস্থায় সংরক্ষিত আছে।' },
+      { id: 65, topic: 'russian', q: 'বিপ্লবী লেনিনের কেন্দ্র ছিল-', source: '[আন্তর্জাতিক বিষয়াবলি]', options: ['পিস প্রাসাদ', 'ভারখয়ান প্রাসাদ', 'সেমালিন প্রাসাদ', 'চেচেন প্যালেস'], ans: 2, exp: 'বইয়ের তথ্য অনুযায়ী উত্তর ‘সেমালিন প্রাসাদ’ (মূল নাম স্মোলনি প্রাসাদ বা Smolny Institute, যেখান থেকে লেনিন বিপ্লব পরিচালনা করেন)।' },
+
+      // --- GROUP 4: চীনের বিপ্লব (12 MCQs) ---
+      { id: 66, topic: 'chinese', q: 'মাও সেতুং চীনকে বিপ্লবে সমাজতান্ত্রিক রাষ্ট্র ঘোষণা করেন কবে?', source: '[সামরিক ভূমি ও ক্যান্টনমেন্ট অধি.: ২০২৩]', options: ['১৯৪৯', '১৯৪১', '১৯৪২', '১৯৪৫'], ans: 0, exp: '১৯৪৯ সালের ১ অক্টোবর মাও সে তুং চীনকে সমাজতান্ত্রিক রাষ্ট্র ঘোষণা করেন। উল্লেখ্য: বিশ্বে বর্তমানে কমিউনিস্ট মতাদর্শের রাষ্ট্র চীন, কিউবা, উত্তর কোরিয়া, লাওস ও ভিয়েতনাম।' },
+      { id: 67, topic: 'chinese', q: 'চীনে সাংস্কৃতিক বিপ্লব শুরু হয় কত সালে?', source: '[শিক্ষা ও প্রকৌশল অধিদপ্তর: ২১]', options: ['১৯৪৯', '১৯৬২', '১৯৬৬', '১৯৫০'], ans: 2, exp: '১৯৬৬ থেকে ১৯৭৬ সাল পর্যন্ত মাও সে তুং-এর নেতৃত্বে চীনে সাংস্কৃতিক বিপ্লব চলে।' },
+      { id: 68, topic: 'chinese', q: 'চীনা কমিউনিস্ট পার্টির প্রতিষ্ঠা হয়-', source: '[আন্তর্জাতিক বিষয়াবলি]', options: ['১৯৩৪ সালে', '১৯৩৩ সালে', '১৯২১ সালে', '১৯৩১ সালে'], ans: 2, exp: '১৯২১ সালে চীনা কমিউনিস্ট পার্টি (CCP) প্রতিষ্ঠিত হয়।' },
+      { id: 69, topic: 'chinese', q: 'চীনের সাংস্কৃতিক বিপ্লবের নেতৃত্ব দিয়েছিলেন কে?', source: '[আন্তর্জাতিক বিষয়াবলি]', options: ['চিয়াং কাইশেক', 'মাও সে তুং', 'হু জিন তাও', 'সি চিন পিং'], ans: 1, exp: 'কমিউনিস্ট পার্টিকে পরিশুদ্ধ করার লক্ষ্যে মাও সে তুং সাংস্কৃতিক বিপ্লবের নেতৃত্ব দেন।' },
+      { id: 70, topic: 'chinese', q: 'কুওমিংটাং রাজনৈতিক দলের অস্তিত্ব পাওয়া যায়-', source: '[আন্তর্জাতিক বিষয়াবলি]', options: ['হংকংয়ে', 'তাইওয়ানে', 'ম্যাকাওয়ে', 'তিব্বতে'], ans: 1, exp: '১৯৪৯ সালে মূল ভূখণ্ডে পরাজিত হয়ে চিয়াং কাইশেকের কুওমিংটাং দল তাইওয়ানে চলে যায়।' },
+      { id: 71, topic: 'chinese', q: 'শিল্প ও কৃষিতে উৎপাদন বৃদ্ধির জন্য চালু করা Great Leap Forward (1958) কার নীতি?', source: '[ঢাবি (ঘ): ২০১২]', options: ['হু চিন মিং', 'মাও সে তুং', 'চিয়াং কাইশেক', 'লি-কেকিয়াং'], ans: 1, exp: '১৯৫৮ সালে চীনের দ্রুত শিল্প ও কৃষি উন্নয়নের লক্ষ্যে মাও সে তুং ‘Great Leap Forward’ নীতি গ্রহণ করেন।' },
+      { id: 72, topic: 'chinese', q: 'কখন চীনের সমাজতান্ত্রিক বিপ্লব/কমিউনিস্ট বিপ্লব সংঘটিত হয়েছিল?', source: '[জাবি (IR): ২০০৯-২০১০]', options: ['১৯১৭ সালে', '১৯২৫ সালে', '১৯৪৯ সালে', '১৯৫০ সালে'], ans: 2, exp: '১৯৪৯ সালের ১ অক্টোবর চীনের সমাজতান্ত্রিক/কমিউনিস্ট বিপ্লব সম্পন্ন হয়।' },
+      { id: 73, topic: 'chinese', q: 'Republic of China-', source: '[আন্তর্জাতিক বিষয়াবলি]', options: ['চীন', 'তাইওয়ান', 'ম্যাকাও', 'হংকং'], ans: 1, exp: 'তাইওয়ানের সরকারি নাম ‘Republic of China (ROC)’; আর মূল চীনের নাম ‘People’s Republic of China (PRC)’।' },
+      { id: 74, topic: 'chinese', q: 'চীনের বর্তমান “বাজার নির্ভর সমাজতন্ত্র” এর ভিত্তি রচনা করেন কে?', source: '[আন্তর্জাতিক বিষয়াবলি]', options: ['দেং জিয়াও পিং', 'মাও সে তুং', 'চিয়াং কাইশেক', 'সি চিন পিং'], ans: 0, exp: '১৯৭৮ সালে অর্থনৈতিক সংস্কারের মাধ্যমে দেং জিয়াও পিং চীনের ‘বাজার নির্ভর সমাজতন্ত্র’-এর ভিত্তি গড়েন।' },
+      { id: 75, topic: 'chinese', q: 'চীনকে প্রজাতন্ত্র ঘোষণা করা হয় কবে?', source: '[আন্তর্জাতিক বিষয়াবলি]', options: ['০১ আগস্ট, ১৯৪৯', '০১ অক্টোবর, ১৯৪৯', '০১ অক্টোবর, ১৯৫০', '০১ অক্টোবর, ১৯৫১'], ans: 1, exp: '১৯৪৯ সালের ১ অক্টোবর মাও সে তুং গণপ্রজাতন্ত্রী চীন ঘোষণা করেন।' },
+      { id: 76, topic: 'chinese', q: '‘কুওমিংটাং’ রাজনৈতিক দলটি কত সালে প্রতিষ্ঠিত?', source: '[আন্তর্জাতিক বিষয়াবলি]', options: ['১৯১১', '১৯১২', '১৯১৮', '১৯৪৯'], ans: 1, exp: '১৯১২ সালে সান ইয়াৎ সিন চীনের জাতীয়তাবাদী দল ‘কুওমিংটাং’ প্রতিষ্ঠা করেন।' },
+      { id: 77, topic: 'chinese', q: 'Which of the following is a communist state?', source: '[২০১৪-২০]', options: ['South korea', 'China', 'Brazil', 'Poland'], ans: 1, exp: 'প্রদত্ত দেশগুলোর মধ্যে চীন (China) হলো কমিউনিস্ট মতাদর্শের রাষ্ট্র।' },
+
+      // --- GROUP 5: আরব বসন্ত (6 MCQs) ---
+      { id: 78, topic: 'arab', q: '২০১০ সালের ১৭ ডিসেম্বর তিউনিসিয়ায় কোন বিপ্লবের পরে ‘আরব বসন্তের’ (গণতান্ত্রিক বিপ্লব) সূচনা হয়?', source: '[আন্তর্জাতিক বিষয়াবলি]', options: ['ইয়েলো বিপ্লব', 'গ্রিন বিপ্লব', 'জুঁই বিপ্লব', 'নীল বিপ্লব'], ans: 2, exp: 'তিউনিসিয়ায় ফল বিক্রেতা মোঃ বুয়াজিজির আত্মাহুতির পর ‘জেসমিন বা জুঁই বিপ্লব’-এর মাধ্যমে আরব বসন্ত শুরু হয়।' },
+      { id: 79, topic: 'arab', q: '২০১১ সালের ১১ ফেব্রুয়ারি কোন বিপ্লবের মাধ্যমে মিশরে হোসনি মোবারক সরকারের পতন ঘটে?', source: '[আন্তর্জাতিক বিষয়াবলি]', options: ['গ্রিন বিপ্লব', 'নীল বিপ্লব', 'জুঁই বিপ্লব', 'রোজ বিপ্লব'], ans: 1, exp: 'মিশরের তাহরির স্কয়ারে অনুষ্ঠিত ‘নীল বিপ্লব’-এর মাধ্যমে ৩০ বছর ক্ষমতায় থাকা হোসনি মোবারকের পতন ঘটে।' },
+      { id: 80, topic: 'arab', q: 'আরব বসন্তের সূচনা কোথায় হয়?', source: '[সংস্কৃতি বিষয়ক মন্ত্রণালয়: ১৯]', options: ['তিউনিসিয়া', 'সিরিয়া', 'ইরান', 'মিশর'], ans: 0, exp: 'উত্তর আফ্রিকার দেশ তিউনিসিয়ায় আরব বসন্তের সূচনা হয়।' },
+      { id: 81, topic: 'arab', q: 'আরব বসন্তের সূচনা হয়-', source: '[ঢাবি (ঘ): ১৩-১৪]', options: ['মার্চ ২০১১, মরক্কো', 'ডিসেম্বর ২০১০, তিউনিসিয়া', 'জানুয়ারি ২০১২, মিশর', 'জুন ২০১২, বাহরাইন'], ans: 1, exp: '১৭ ডিসেম্বর, ২০১০ সালে তিউনিসিয়ায় আরব বসন্তের সূচনা হয়।' },
+      { id: 82, topic: 'arab', q: 'মুয়াম্মার গাদ্দাফি কত বছর লিবিয়া শাসন করেন?', source: '[ঢাবি (খ): ১১-১২]', options: ['২৬', '৪২', '৩৪', '৪৫'], ans: 1, exp: 'কর্নেল মুয়াম্মার গাদ্দাফি ১৯৬৯ থেকে ২০১১ সাল পর্যন্ত টানা ৪২ বছর লিবিয়া শাসন করেন।' },
+      { id: 83, topic: 'arab', q: 'নিম্নলিখিত কোন স্থানটি গাদ্দাফি-বিরোধী আন্দোলনের জন্য বিখ্যাত?', source: '[ঢাবি (খ): ১৭-১৮]', options: ['গ্রিন স্কয়ার', 'ব্লু স্কয়ার', 'রাসেল স্কয়ার', 'তাহরির স্কয়ার'], ans: 0, exp: 'লিবিয়ার ত্রিপলির ‘গ্রিন স্কয়ার’ গাদ্দাফি-বিরোধী গ্রিন বিপ্লবের কেন্দ্রস্থল ছিল।' },
+
+      // --- GROUP 6: ইন্তিফাদা, রঙিন ও সবুজ বিপ্লব (20 MCQs) ---
+      { id: 84, topic: 'others', q: 'ইন্তিফাদা বলতে কী বোঝায়?', source: '[গণপূর্ত: ১১/তুলা উন্নয়ন: ১৮/ডাক বিভাগ: ২০২৬]', options: ['অভ্যুত্থান', 'কূটনীতি', 'শান্তি', 'যুদ্ধ'], ans: 0, exp: '‘ইন্তিফাদা’ আরবি শব্দ, যার অর্থ গণঅভ্যুত্থান বা Uprising।' },
+      { id: 85, topic: 'others', q: 'Orange Revolution বা ‘কমলা বিপ্লব’ কোথায় সংঘটিত হয়েছিল?', source: '[পরিবার কল্যাণ: ১৭/বিসিআইসি: ২৫/সমরাস্ত্র কারখানা: ২০২৬]', options: ['যুক্তরাষ্ট্রে', 'ইউক্রেনে', 'জার্মানিতে', 'পূর্ব ইউরোপে'], ans: 1, exp: '২০০৪–০৫ সালে ইউক্রেনে ভিক্টর ইয়ুশচেঙ্কোর ক্ষমতা গ্রহণের বিপ্লবটি ‘অরেঞ্জ রেভ্যুলেশন’ নামে পরিচিত।' },
+      { id: 86, topic: 'others', q: 'হুদায়বিয়ার সন্ধি কবে স্বাক্ষরিত হয়?', source: '[গণপূর্ত অধিদপ্তর: ২০২৫]', options: ['৬২৮ খ্রি.', '৬৩০ খ্রি.', '৬৩২ খ্রি.', '৬৩৪ খ্রি.'], ans: 0, exp: '৬২৮ খ্রিস্টাব্দে (৬ষ্ঠ হিজরি) মদিনার মুসলিম ও মক্কার কুরাইশদের মধ্যে ঐতিহাসিক হুদায়বিয়ার সন্ধি স্বাক্ষরিত হয়।' },
+      { id: 87, topic: 'others', q: 'Which of the following revolutions is related to Egg production?', source: '[প্রিমিয়ার ব্যাংক: ২৩/বাংলাদেশ ব্যাংক এডি: ২৩]', options: ['Round Revolution', 'Yellow Revolution', 'Red Revolution', 'Silver Revolution'], ans: 3, exp: 'Silver Revolution ডিম ও পোল্ট্রি উৎপাদনের সাথে জড়িত (Round = আলু, Yellow = তৈলবীজ, Red = মাংস/টমেটো)।' },
+      { id: 88, topic: 'others', q: 'ইন্তিফাদা কী?', source: '[সঞ্চয় অধি.: ১৭/সংস্থাপন মন্ত্রণালয়: ১৭]', options: ['প্যালেস্টাইন শান্তি বাহিনী', 'প্যালেস্টাইন ইসরাইল চুক্তি', 'প্যালেস্টাইন জাগরণ', 'প্যালেস্টাইন সামরিক ঘাঁটি'], ans: 2, exp: 'ইসরায়েলি দখলদারিত্বের বিরুদ্ধে ফিলিস্তিনিদের গণজাগরণ বা অভ্যুত্থানকে ইন্তিফাদা বলা হয়।' },
+      { id: 89, topic: 'others', q: 'ফিলিস্তিনে দ্বিতীয় ইন্তিফাদার সময়কাল কত সাল পর্যন্ত?', source: '[জনশক্তি ব্যুরো: ১৬/সমাজসেবা: ১৮]', options: ['১৯৯৫-২০০০', '২০০০-২০০৫', '২০০৬-২০১০', '২০১০-২০১৫'], ans: 1, exp: '১ম ইন্তিফাদা ১৯৮৭–১৯৯৩, ২য় ইন্তিফাদা ২০০০–২০০৫ এবং ৩য় ইন্তিফাদা ২০১৭ সালে শুরু হয়।' },
+      { id: 90, topic: 'others', q: 'ইরানে ইসলামী বিপ্লব সংঘটিত হয় কবে?', source: '[সংস্থাপন মন্ত্রণালয়: ২০১৭]', options: ['১৯৮০', '১৯৭৯', '১৯৭৮', '১৯৭৭'], ans: 1, exp: '১৯৭৯ সালে আয়াতুল্লাহ রুহুল্লাহ খোমেইনির নেতৃত্বে ইরানে ইসলামী বিপ্লব সংঘটিত হয়।' },
+      { id: 91, topic: 'others', q: 'ইরানের ইসলামি বিপ্লবের নায়ক কে?', source: '[প্রাথমিক সহকারী শিক্ষক: ২০১২]', options: ['রুহুল্লাহ আয়াতুল্লাহ খোমেনি', 'আয়াতুল্লাহ আলী খামেনি', 'মোহাম্মদ রেজা পাহলভি', 'আহমাদিনেজাদ'], ans: 0, exp: 'আয়াতুল্লাহ রুহুল্লাহ মোসাভি খোমেইনি ১৯৭৯ সালের ইরানি বিপ্লবের নায়ক ছিলেন।' },
+      { id: 92, topic: 'others', q: '১৯৯৩ সালের ভেলভেট ডিভোর্সের মাধ্যমে কোন দুটি দেশ বিভক্ত হয়?', source: '[আন্তর্জাতিক বিষয়াবলি]', options: ['চেক প্রজাতন্ত্র ও স্লোভাকিয়া', 'ইথিওপিয়া ও ইরিত্রিয়া', 'সুদান ও লিবিয়া', 'ইরাক ও ইরান'], ans: 0, exp: '১৯৯৩ সালে শান্তিপূর্ণ ‘ভেলভেট ডিভোর্সের’ মাধ্যমে চেকোস্লোভাকিয়া ভেঙে চেক প্রজাতন্ত্র ও স্লোভাকিয়া গঠিত হয়।' },
+      { id: 93, topic: 'others', q: 'Velvet Revolution কি?', source: '[সহকারী শ্রম পরিচালক: ১৬/প্রতিরক্ষা মন্ত্রণালয়: ২০২৩]', options: ['Velvet সামগ্রীর উৎপাদন', 'সাবেক চেকোস্লোভাকিয়ার সমাজতন্ত্র বিরোধী আন্দোলন', 'গর্বাচেভের কর্মসূচি', 'এর কোন অস্তিত্ব নেই'], ans: 1, exp: '১৯৮৯ সালে সাবেক চেকোস্লোভাকিয়ায় সংঘটিত শান্তিপূর্ণ সমাজতন্ত্রবিরোধী আন্দোলনকে ‘ভেলভেট বিপ্লব’ বলা হয়।' },
+      { id: 94, topic: 'others', q: 'টিউলিপ বিপ্লব কোথায় ঘটেছিল?', source: '[আন্তর্জাতিক বিষয়াবলি]', options: ['কাজাখস্তানে', 'নেদারল্যান্ডসে', 'জর্ডানে', 'কিরগিজস্তানে'], ans: 3, exp: '২০০৫ সালে কিরগিজস্তানে জাতীয় ফুল টিউলিপের নামে ‘টিউলিপ বিপ্লব’ সংঘটিত হয়।' },
+      { id: 95, topic: 'others', q: '“গোলাপ বিপ্লব” কোথায় সংঘটিত হয়েছিল?', source: '[আন্তর্জাতিক বিষয়াবলি]', options: ['জর্জিয়ায়', 'জর্ডানে', 'আফগানিস্তানে', 'নেদারল্যান্ডসে'], ans: 0, exp: '২০০৩ সালে জর্জিয়ায় সরকার পতন আন্দোলনকে ‘গোলাপ বিপ্লব’ (Rose Revolution) বলা হয়।' },
+      { id: 96, topic: 'others', q: 'ইন্তিফাদা কী?', source: '[ঢাবি (খ): ২০২১-২২]', options: ['ইসরায়েলি দখলদারিত্বের বিরুদ্ধে ফিলিস্তিনি গণজাগরণ', 'স্পেনীয় শাসনের বিরুদ্ধে বলিভিয়ার জাতীয়তাবাদী আন্দোলন', 'ফরাসি কৃষক বিদ্রোহ', 'যুক্তরাষ্ট্রের স্বাধীনতা যুদ্ধ'], ans: 0, exp: 'পশ্চিম তীর ও গাজা অবরোধের প্রতিবাদে ইসরায়েলি দখলদারিত্বের বিরুদ্ধে ফিলিস্তিনি গণজাগরণই ইন্তিফাদা।' },
+      { id: 97, topic: 'others', q: 'সবুজ বিপ্লবের জনক-', source: '[আন্তর্জাতিক বিষয়াবলি]', options: ['নরম্যান বোরলগ, যুক্তরাষ্ট্র', 'পন্ডিত নেহেরু, ভারত', 'স্টিভ জবস, যুক্তরাষ্ট্র', 'ওয়ানগিরি মাথাই, কেনিয়া'], ans: 0, exp: 'মার্কিন কৃষিবিদ নরম্যান আর্নেস্ট বোরলগকে সবুজ বিপ্লবের জনক বলা হয়; তিনি ১৯৭০ সালে শান্তিতে নোবেল পান।' },
+      { id: 98, topic: 'others', q: 'কিয়েভের ইন্ডিপেন্ডেন্ট স্কয়ার যে বিপ্লবের সাথে জড়িত-', source: '[আন্তর্জাতিক বিষয়াবলি]', options: ['অরেঞ্জ বিপ্লব', 'জুঁই বিপ্লব', 'গ্রিন বিপ্লব', 'টিউলিপ বিপ্লব'], ans: 0, exp: 'ইউক্রেনের রাজধানী কিয়েভের ইন্ডিপেন্ডেন্ট স্কয়ার (ময়দান) ২০০৪–০৫ সালের অরেঞ্জ বিপ্লবের কেন্দ্রস্থল ছিল।' },
+      { id: 99, topic: 'others', q: 'শ্রমিক বিপ্লবের সাথে জড়িত শহর কোনটি?', source: '[আন্তর্জাতিক বিষয়াবলি]', options: ['নিউইয়র্ক', 'ভার্জিনিয়া', 'শিকাগো', 'ম্যারিল্যান্ড'], ans: 2, exp: '১৮৮৬ সালের ১ মে যুক্তরাষ্ট্রের শিকাগো শহরের হে মার্কেটে ঐতিহাসিক শ্রমিক বিপ্লব সংঘটিত হয়।' },
+      { id: 100, topic: 'others', q: '১৯১৬ সালের ৬ দিনের ‘ইস্টার বিদ্রোহের’ মাধ্যমে ব্রিটেনের কাছ থেকে কোন দেশটি স্বাধীনতা লাভ করে?', source: '[আন্তর্জাতিক বিষয়াবলি]', options: ['নিউজিল্যান্ড', 'বারমুডা', 'ওয়েলস', 'আয়ারল্যান্ড'], ans: 3, exp: '১৯১৬ সালে ডাবলিনে সংঘটিত ৬ দিনের ‘ইস্টার বিদ্রোহ’ (Easter Rising) আয়ারল্যান্ডের স্বাধীনতার পথ প্রশস্ত করে।' },
+      { id: 101, topic: 'others', q: 'সবুজ বিপ্লবের স্লোগান- (সূচনা-১৯৪৪ সালে, মেক্সিকোয়)', source: '[আন্তর্জাতিক বিষয়াবলি]', options: ['সতেজ খাবার, সুস্থ দেহ', 'গাছ লাগান, পরিবেশ বাঁচান', 'প্রকৃতিই প্রকৃত বন্ধু', 'অধিক শস্য ফলাও'], ans: 3, exp: 'উন্নত বীজ ও প্রযুক্তির মাধ্যমে খাদ্য উৎপাদন বাড়াতে সবুজ বিপ্লবের স্লোগান ছিল ‘অধিক শস্য ফলাও’।' },
+      { id: 102, topic: 'others', q: 'কত সাল থেকে ‘১ মে’ কে শ্রমিক দিবস হিসেবে পালনের সিদ্ধান্ত হয়?', source: '[আন্তর্জাতিক বিষয়াবলি]', options: ['১৮৯০', '১৮৮৬', '১৮৮৯', '১৮৮৭'], ans: 2, exp: '১৮৮৯ সালে প্যারিসে অনুষ্ঠিত দ্বিতীয় আন্তর্জাতিক সম্মেলনে ১ মে আন্তর্জাতিক শ্রমিক দিবস পালনের সিদ্ধান্ত হয়।' },
+      { id: 103, topic: 'others', q: 'ইরানে ইসলামিক বিপ্লব কখন সংঘটিত হয়?', source: '[রাবি: ০৭-০৮ / জাবি: ১৫-১৬]', options: ['১৮৫৭', '১৯৭৯', '১৯৮২', '১৭৭৬'], ans: 1, exp: '১৯৭৯ সালে ইরানে ইসলামিক বিপ্লব সংঘটিত হয় এবং ইরান ইসলামিক প্রজাতন্ত্রে পরিণত হয়।' }
+    ];
+
+    // =========================================================================
+    // 5. STATE & HELPERS
+    // =========================================================================
+    const optionLabels = ['ক', 'খ', 'গ', 'ঘ'];
+    const STORAGE_BM = 'global_rev_bookmarks_v2';
+    const STORAGE_KNOWN = 'global_rev_known_fc_v2';
+
+    let bookmarks = new Set(JSON.parse(localStorage.getItem(STORAGE_BM) || '[]'));
+    let knownCards = new Set(JSON.parse(localStorage.getItem(STORAGE_KNOWN) || '[]'));
+
+    let showBookmarksOnly = false;
+    let mcqMode = 'practice';
+    let examSubmitted = false;
+    let userAnswers = {};
+    let currentMcqOrder = [...mcqData];
+
+    let fcList = [...flashcardsData];
+    let fcIndex = 0;
+
+    function toBn(num) {
+      const bn = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
+      return String(num).replace(/\d/g, d => bn[d]);
+    }
+
+    function saveBookmarks() {
+      localStorage.setItem(STORAGE_BM, JSON.stringify([...bookmarks]));
+      document.getElementById('bookmark-count').textContent = toBn(bookmarks.size);
+    }
+
+    function saveKnownCards() {
+      localStorage.setItem(STORAGE_KNOWN, JSON.stringify([...knownCards]));
+      document.getElementById('fc-known-count').textContent = toBn(knownCards.size);
+    }
+
+    // =========================================================================
+    // 6. TAB NAVIGATION
+    // =========================================================================
+    function switchTab(tabName) {
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.tab === tabName);
+      });
+      document.querySelectorAll('.tab-section').forEach(sec => {
+        sec.classList.toggle('active', sec.id === `tab-${tabName}`);
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    document.querySelectorAll('.nav-btn').forEach(btn => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+    });
+
+    document.getElementById('jump-all-mcq').addEventListener('click', () => {
+      document.getElementById('mcq-topic').value = 'all';
+      showBookmarksOnly = false;
+      document.getElementById('bookmark-filter-btn').classList.remove('active');
+      renderMcqs();
+      switchTab('mcq');
+    });
+
+    document.getElementById('jump-charts').addEventListener('click', () => switchTab('charts'));
+
+    // =========================================================================
+    // 7. RENDER TAB 1: NOTES
+    // =========================================================================
+    function renderNotes() {
+      const query = document.getElementById('note-search').value.trim().toLowerCase();
+      const cat = document.getElementById('note-category').value;
+      const grid = document.getElementById('notes-grid');
+
+      const filtered = notesData.filter(n => {
+        if (cat !== 'all' && n.id !== cat) return false;
+        if (!query) return true;
+        const plain = (n.title + ' ' + n.html.replace(/<[^>]+>/g, ' ')).toLowerCase();
+        return plain.includes(query);
+      });
+
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1;">কোনো নোট পাওয়া যায়নি। অন্য শব্দ দিয়ে খুঁজুন।</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(n => `
+        <article class="note-card">
+          <div class="note-header">
+            <h2 class="note-title">${n.title}</h2>
+            <span class="badge ${n.badgeClass}">${n.badge}</span>
+          </div>
+          <div class="note-body">${n.html}</div>
+          <div class="note-footer">
+            <button class="btn-outline" onclick="openTopicMcq('${n.mcqTopic}')">
+              📝 এই টপিকের প্রশ্ন (${toBn(n.mcqCount)}টি) →
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    window.openTopicMcq = function(topic) {
+      document.getElementById('mcq-topic').value = topic;
+      showBookmarksOnly = false;
+      document.getElementById('bookmark-filter-btn').classList.remove('active');
+      renderMcqs();
+      switchTab('mcq');
+    };
+
+    document.getElementById('note-search').addEventListener('input', renderNotes);
+    document.getElementById('note-category').addEventListener('change', renderNotes);
+
+    // =========================================================================
+    // 8. RENDER TAB 2: COMPARATIVE CHARTS
+    // =========================================================================
+    function renderCharts() {
+      const q = document.getElementById('chart-search').value.trim().toLowerCase();
+      const container = document.getElementById('charts-container');
+
+      let html = '';
+      comparativeTables.forEach(tbl => {
+        const matchedRows = tbl.rows.filter(row =>
+          !q || row.join(' ').toLowerCase().includes(q)
+        );
+        if (q && matchedRows.length === 0) return;
+
+        html += `
+          <div class="chart-card">
+            <div class="chart-card-head">
+              <h2>${tbl.title}</h2>
+              <span class="stat-pill">${toBn(matchedRows.length)}টি সারি</span>
+            </div>
+            <div class="table-wrap" style="margin:0;">
+              <table>
+                <thead>
+                  <tr>${tbl.headers.map(h => `<th>${h}</th>`).join('')}</tr>
+                </thead>
+                <tbody>
+                  ${matchedRows.map(r => `<tr>${r.map((cell, i) => `<td>${i === 0 ? `<strong>${cell}</strong>` : cell}</td>`).join('')}</tr>`).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `;
+      });
+
+      container.innerHTML = html || `<div class="empty-state">কোনো ছকে এই তথ্য পাওয়া যায়নি।</div>`;
+    }
+
+    document.getElementById('chart-search').addEventListener('input', renderCharts);
+
+    // =========================================================================
+    // 9. RENDER TAB 3: FLASHCARDS (35 CARDS)
+    // =========================================================================
+    function renderFlashcard() {
+      const card = document.getElementById('fc-card');
+      card.classList.remove('flipped');
+      const knownBtn = document.getElementById('fc-known-btn');
+
+      if (!fcList.length) {
+        document.getElementById('fc-q').textContent = 'এই টপিকে কোনো ফ্ল্যাশকার্ড নেই।';
+        document.getElementById('fc-counter').textContent = '০ / ০';
+        return;
+      }
+
+      const item = fcList[fcIndex];
+      document.getElementById('fc-tag').textContent = item.tag;
+      document.getElementById('fc-tag-back').textContent = item.tag + ' — উত্তর';
+      document.getElementById('fc-q').textContent = item.q;
+      document.getElementById('fc-a').textContent = item.a;
+      document.getElementById('fc-exp').textContent = item.exp;
+      document.getElementById('fc-counter').textContent = `${toBn(fcIndex + 1)} / ${toBn(fcList.length)}`;
+
+      const isKnown = knownCards.has(item.id);
+      knownBtn.classList.toggle('known', isKnown);
+      knownBtn.textContent = isKnown ? '✅ জানা আছে (চিহ্নিত)' : '✅ জানা আছে';
+    }
+
+    document.getElementById('fc-card').addEventListener('click', () => {
+      document.getElementById('fc-card').classList.toggle('flipped');
+    });
+    document.getElementById('fc-flip-btn').addEventListener('click', () => {
+      document.getElementById('fc-card').classList.toggle('flipped');
+    });
+    document.getElementById('fc-prev').addEventListener('click', () => {
+      if (!fcList.length) return;
+      fcIndex = (fcIndex - 1 + fcList.length) % fcList.length;
+      renderFlashcard();
+    });
+    document.getElementById('fc-next').addEventListener('click', () => {
+      if (!fcList.length) return;
+      fcIndex = (fcIndex + 1) % fcList.length;
+      renderFlashcard();
+    });
+    document.getElementById('fc-shuffle').addEventListener('click', () => {
+      fcList.sort(() => Math.random() - 0.5);
+      fcIndex = 0;
+      renderFlashcard();
+    });
+    document.getElementById('fc-known-btn').addEventListener('click', () => {
+      if (!fcList.length) return;
+      const id = fcList[fcIndex].id;
+      if (knownCards.has(id)) knownCards.delete(id);
+      else knownCards.add(id);
+      saveKnownCards();
+      renderFlashcard();
+    });
+    document.getElementById('fc-topic').addEventListener('change', (e) => {
+      const val = e.target.value;
+      fcList = val === 'all' ? [...flashcardsData] : flashcardsData.filter(f => f.topic === val);
+      fcIndex = 0;
+      renderFlashcard();
+    });
+
+    // Keyboard shortcuts for Flashcards
+    document.addEventListener('keydown', (e) => {
+      if (!document.getElementById('tab-flashcards').classList.contains('active')) return;
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
+      if (e.code === 'Space') {
+        e.preventDefault();
+        document.getElementById('fc-card').classList.toggle('flipped');
+      } else if (e.code === 'ArrowRight') {
+        document.getElementById('fc-next').click();
+      } else if (e.code === 'ArrowLeft') {
+        document.getElementById('fc-prev').click();
+      }
+    });
+
+    // =========================================================================
+    // 10. RENDER TAB 4: ALL 103 MCQs ENGINE
+    // =========================================================================
+    function getFilteredMcqs() {
+      const topic = document.getElementById('mcq-topic').value;
+      const query = document.getElementById('mcq-search').value.trim().toLowerCase();
+
+      return currentMcqOrder.filter(m => {
+        if (topic !== 'all' && m.topic !== topic) return false;
+        if (showBookmarksOnly && !bookmarks.has(m.id)) return false;
+        if (query) {
+          const txt = (m.q + ' ' + m.source + ' ' + m.options.join(' ') + ' ' + m.exp).toLowerCase();
+          if (!txt.includes(query)) return false;
+        }
+        return true;
+      });
+    }
+
+    function updateStats() {
+      const filtered = getFilteredMcqs();
+      const useNeg = document.getElementById('mcq-negative').checked;
+      let correct = 0, wrong = 0;
+      const showResults = mcqMode === 'practice' || examSubmitted;
+
+      if (showResults) {
+        filtered.forEach(m => {
+          if (userAnswers[m.id] !== undefined) {
+            if (userAnswers[m.id] === m.ans) correct++;
+            else wrong++;
+          }
+        });
+      }
+
+      const raw = useNeg ? (correct - wrong * 0.5) : correct;
+      document.getElementById('stat-total').textContent = toBn(filtered.length);
+      document.getElementById('stat-correct').textContent = toBn(correct);
+      document.getElementById('stat-wrong').textContent = toBn(wrong);
+      document.getElementById('stat-score').textContent = toBn(raw % 1 === 0 ? raw : raw.toFixed(1));
+    }
+
+    function renderMcqs() {
+      const listEl = document.getElementById('mcq-list');
+      const filtered = getFilteredMcqs();
+      const submitBar = document.getElementById('exam-submit-bar');
+
+      submitBar.classList.toggle('show', mcqMode === 'exam' && !examSubmitted && filtered.length > 0);
+      updateStats();
+
+      if (!filtered.length) {
+        listEl.innerHTML = `<div class="empty-state">কোনো প্রশ্ন পাওয়া যায়নি। ফিল্টার বা বুকমার্ক পরিবর্তন করে দেখুন।</div>`;
+        return;
+      }
+
+      const revealAll = mcqMode === 'exam' && examSubmitted;
+
+      listEl.innerHTML = filtered.map((m, idx) => {
+        const chosen = userAnswers[m.id];
+        const isAnswered = chosen !== undefined;
+        const showFeedback = (mcqMode === 'practice' && isAnswered) || revealAll;
+        const isStarred = bookmarks.has(m.id);
+
+        return `
+          <div class="mcq-card">
+            <div class="mcq-head">
+              <div class="mcq-q-text">
+                ${toBn(idx + 1)}. ${m.q}
+                <span class="mcq-source">${m.source}</span>
+              </div>
+              <button class="star-btn ${isStarred ? 'bookmarked' : ''}" onclick="toggleBookmark(${m.id})" title="বুকমার্ক করুন">
+                ${isStarred ? '★' : '☆'}
+              </button>
+            </div>
+            <div class="options-grid">
+              ${m.options.map((opt, optIdx) => {
+                let cls = 'opt-btn';
+                if (showFeedback) {
+                  if (optIdx === m.ans) cls += ' correct-ans';
+                  else if (chosen === optIdx && chosen !== m.ans) cls += ' wrong-ans';
+                } else if (chosen === optIdx) {
+                  cls += ' selected';
+                }
+                const disabled = (mcqMode === 'practice' && isAnswered) || examSubmitted ? 'disabled' : '';
+                return `
+                  <button class="${cls}" ${disabled} onclick="selectOption(${m.id}, ${optIdx})">
+                    <strong>${optionLabels[optIdx]}.</strong> ${opt}
+                  </button>
+                `;
+              }).join('')}
+            </div>
+            <div class="mcq-exp ${showFeedback ? 'show' : ''}">
+              <strong>💡 ব্যাখ্যা:</strong> ${m.exp}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    window.selectOption = function(mcqId, optIdx) {
+      if (mcqMode === 'practice' && userAnswers[mcqId] !== undefined) return;
+      if (mcqMode === 'exam' && examSubmitted) return;
+      userAnswers[mcqId] = optIdx;
+      renderMcqs();
+    };
+
+    window.toggleBookmark = function(mcqId) {
+      if (bookmarks.has(mcqId)) bookmarks.delete(mcqId);
+      else bookmarks.add(mcqId);
+      saveBookmarks();
+      renderMcqs();
+    };
+
+    document.getElementById('mcq-topic').addEventListener('change', renderMcqs);
+    document.getElementById('mcq-search').addEventListener('input', renderMcqs);
+    document.getElementById('mcq-negative').addEventListener('change', updateStats);
+
+    document.getElementById('mcq-shuffle').addEventListener('change', (e) => {
+      currentMcqOrder = e.target.checked
+        ? [...mcqData].sort(() => Math.random() - 0.5)
+        : [...mcqData];
+      renderMcqs();
+    });
+
+    document.getElementById('mcq-mode').addEventListener('change', (e) => {
+      mcqMode = e.target.value;
+      examSubmitted = false;
+      userAnswers = {};
+      renderMcqs();
+    });
+
+    document.getElementById('bookmark-filter-btn').addEventListener('click', (e) => {
+      showBookmarksOnly = !showBookmarksOnly;
+      e.currentTarget.classList.toggle('active', showBookmarksOnly);
+      renderMcqs();
+    });
+
+    document.getElementById('mcq-reset-btn').addEventListener('click', () => {
+      userAnswers = {};
+      examSubmitted = false;
+      renderMcqs();
+    });
+
+    document.getElementById('exam-submit-btn').addEventListener('click', () => {
+      examSubmitted = true;
+      renderMcqs();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // =========================================================================
+    // 11. INITIALIZE ALL TABS
+    // =========================================================================
+    saveBookmarks();
+    saveKnownCards();
+    renderNotes();
+    renderCharts();
+    renderFlashcard();
+    renderMcqs();
+  </script>
+</body>
+</html>
