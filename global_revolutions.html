@@ -95,6 +95,21 @@
       box-shadow: 0 4px 14px rgba(37, 99, 235, 0.28);
     }
 
+    .home-btn {
+      text-decoration: none;
+      background: #f1f5f9;
+      color: #334155;
+      border: 1px solid var(--border);
+      flex: 0 1 auto;
+      min-width: 165px;
+    }
+
+    .home-btn:hover {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-color: #bfdbfe;
+    }
+
     .tab-section {
       display: none;
       animation: fadeIn 0.22s ease;
@@ -864,9 +879,9 @@
   </style>
 </head>
 <body>
-  <div class="container">
-    <!-- Top Pill Navigation (4 Tabs) -->
+    <!-- Top Pill Navigation (4 Tabs + Home Link) -->
     <nav class="top-nav" aria-label="প্রধান নেভিগেশন">
+      <a href="index.html" class="nav-btn home-btn">⬅️ বিশ্ব সভ্যতা (হোম)</a>
       <button class="nav-btn active" data-tab="notes">📚 বিপ্লব নোটস (সম্পূর্ণ)</button>
       <button class="nav-btn" data-tab="charts">📊 তুলনামূলক চার্ট ও ছক (৫টি ছক)</button>
       <button class="nav-btn" data-tab="flashcards">🎴 ফ্ল্যাশকার্ড রিভিশন (৩৫টি)</button>
